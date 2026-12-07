@@ -1,6 +1,12 @@
 # CLAUDE.md : contexte du projet pour un agent
 
-Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau collaborateur. Lis-le avant de modifier quoi que ce soit. Mets-le à jour quand une décision ou une structure change.
+Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau collaborateur.
+
+## Règles sur ce fichier (obligatoires)
+
+1. **Lis ce fichier en priorité**, en entier, au début de chaque session et avant toute modification du projet.
+2. **Mets-le à jour à chaque modification du projet**, dans le même commit que le changement : nouveau fichier, décision, comportement modifié, problème résolu ou ouvert, piste abandonnée. Un changement qui n'y figure pas est considéré comme incomplet.
+3. **Il doit rester dans le dépôt GitHub**, à la racine (`CLAUDE.md`), pour être partagé avec tous les collaborateurs. Ne le déplace pas, ne le renomme pas et ne l'ajoute pas au `.gitignore`.
 
 ## En bref
 
@@ -81,7 +87,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
   - Le premier chargement peut prendre des heures.
   - Sur iPhone, il faut activer l'agenda dans calendar.google.com/calendar/syncselect.
   - Google ignore les `VALARM` des agendas abonnés. Haytham l'a accepté.
-- **Problème ouvert (décembre 2026).** Haytham dit que l'ajout sur Google Agenda « n'importe rien ». Le fichier est valide (910 événements lus sans erreur par la bibliothèque Python `icalendar`) et servi en `text/calendar`. La cause la plus probable est un ajout depuis le téléphone ou le délai de Google. Il n'a pas encore précisé.
+- **Résolu (décembre 2026).** L'ajout sur Google Agenda « n'importait rien » parce qu'il était fait depuis le téléphone. Fait depuis un ordinateur, il fonctionne. L'aide du site le précise maintenant dans les trois langues.
 
 ## Annonces de début de mois (Nuit du doute)
 
