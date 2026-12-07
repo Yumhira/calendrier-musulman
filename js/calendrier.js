@@ -144,7 +144,7 @@
 
     function ics(from, n, op = {}) {
       const G = groups(from, n, op.on, op.hebdo), st = op.stamp || new Date();
-      const stamp = ymd(st) + "T" + String(st.getHours()).padStart(2, "0") + String(st.getMinutes()).padStart(2, "0") + "00";
+      const stamp = st.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, ""); // UTC, ex. 20260101T000000Z
       const esc = s => s.replace(/\\/g, "\\\\").replace(/[,;]/g, c => "\\" + c).replace(/\n/g, "\\n");
       const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Haytham//Calendrier musulman//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
         "X-WR-CALNAME:" + esc(op.nom || "Calendrier musulman"), "X-PUBLISHED-TTL:PT12H", "REFRESH-INTERVAL;VALUE=DURATION:PT12H"];
