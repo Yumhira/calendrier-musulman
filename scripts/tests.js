@@ -58,6 +58,7 @@ for (const hebdo of [false, true]) {
   const uids = ics.match(/^UID:.*$/gm);
   assert.strictEqual(new Set(uids).size, uids.length, "UID uniques" + (hebdo ? " avec lundis et jeudis" : ""));
   assert.strictEqual(/Jeûne du lundi/.test(ics), hebdo, "lundis seulement si demandés");
+  assert.strictEqual(/Joumou'a/.test(ics), hebdo, "vendredis seulement si demandés");
 }
 
 console.log("Tous les tests passent.");

@@ -126,13 +126,13 @@
     }
 
     // Regroupe les jours consécutifs d'un même événement (ex. tout le Ramadan).
-    // Les jours de la semaine (lundi, jeudi) ne sont gardés que si hebdo est vrai.
+    // Les jours de la semaine (lundi, jeudi, vendredi) ne sont gardés que si hebdo est vrai.
     function groups(from, n, on, hebdo) {
       const G = new Map(), out = [];
       for (let i = 0; i < n; i++) {
         const dt = add(from, i);
         for (const x of evs(dt, on)) {
-          if (x.cat === "heb" && !(hebdo && x.jeune)) continue;
+          if (x.cat === "heb" && !hebdo) continue;
           let g = G.get(x.g);
           if (g && days(g.end, dt) === 1) g.end = dt;
           else { g = { x, start: dt, end: dt }; G.set(x.g, g); out.push(g); }
@@ -154,7 +154,7 @@
         L.push("BEGIN:VEVENT", "UID:" + uid + "@calendrier-musulman", "DTSTAMP:" + stamp,
           "DTSTART;VALUE=DATE:" + ymd(g.start), "DTEND;VALUE=DATE:" + ymd(add(g.end, 1)),
           "SUMMARY:" + esc(g.x.gt), "DESCRIPTION:" + esc(g.x.desc + "\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
-        if (op.rappel && (!g.x.minor || g.x.cat === "heb") && g.x.cat !== "int")
+        if (op.rappel && (!g.x.minor || g.x.jeune) && g.x.cat !== "int")
           L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:-PT4H", "END:VALARM");
         L.push("END:VEVENT");
       }

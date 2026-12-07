@@ -4,8 +4,8 @@
  * Lancé par GitHub Actions à chaque modification de js/ajustements.js
  * et chaque mois. Usage local : node scripts/generer-ics.js
  *
- * Pour chaque pays d'annonce : ics/<pays>.ics, <pays>-rappels.ics,
- * <pays>-lundi-jeudi.ics et <pays>-lundi-jeudi-rappels.ics.
+ * Pour chaque pays d'annonce : ics/<pays>.ics et ics/<pays>-rappels.ics,
+ * avec tous les événements (lundis, jeudis et vendredis compris).
  * Les fichiers ne changent que si les dates changent (période fixée à
  * l'année civile), pour éviter un commit à chaque exécution.
  */
@@ -36,14 +36,15 @@ function ecrire(fichier, txt) {
 for (const pays of Object.keys(ANNONCES)) {
   const C = CM.creer({ ajustements: ANNONCES[pays], langue: "fr" });
   const nom = "Calendrier musulman";
-  for (const [suffixe, op] of [["", {}], ["-rappels", { rappel: true }], ["-lundi-jeudi", { hebdo: true }], ["-lundi-jeudi-rappels", { hebdo: true, rappel: true }]]) {
-    ecrire(pays + suffixe + ".ics", C.ics(debut, n, Object.assign({ stamp, on: tout, nom }, op)));
+  // Tous les événements, jours de la semaine compris ; avec ou sans rappel la veille.
+  for (const [suffixe, op] of [["", {}], ["-rappels", { rappel: true }]]) {
+    ecrire(pays + suffixe + ".ics", C.ics(debut, n, Object.assign({ stamp, on: tout, nom, hebdo: true }, op)));
   }
   if (pays === "calcul") {
     // Anciennes adresses, gardées pour les abonnements déjà en place.
-    ecrire("calendrier-musulman.ics", C.ics(debut, n, { stamp, on: tout, nom }));
-    ecrire("calendrier-musulman-rappels.ics", C.ics(debut, n, { stamp, on: tout, nom, rappel: true }));
-    ecrire("calendrier-musulman-sans-commemorations.ics", C.ics(debut, n, { stamp, on: essentiel, nom }));
+    ecrire("calendrier-musulman.ics", C.ics(debut, n, { stamp, on: tout, nom, hebdo: true }));
+    ecrire("calendrier-musulman-rappels.ics", C.ics(debut, n, { stamp, on: tout, nom, hebdo: true, rappel: true }));
+    ecrire("calendrier-musulman-sans-commemorations.ics", C.ics(debut, n, { stamp, on: essentiel, nom, hebdo: true }));
   }
 }
 console.log(total + " fichier(s) mis à jour, période " + debut.getFullYear() + "–" + (fin.getFullYear() - 1) + ", calendrier " + CM.calendrier);

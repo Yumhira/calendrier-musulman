@@ -322,7 +322,10 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:3px;border-radius:14px;background:var(--soft);gap:3px}
 .seg button{min-height:42px;border:0;border-radius:11px;background:none;font-size:14px;font-weight:500;color:var(--mut);padding:0 4px}
 .seg button[aria-pressed=true]{background:var(--raise);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
-.url{display:flex;gap:8px;margin-top:10px}
+.abo{display:grid;gap:8px;margin-top:10px}
+.abo .btn{display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:48px}
+.sb .abo a.btn{color:#fff}.sb .abo a.btn.g{color:var(--ink)}
+.url{display:flex;gap:8px;margin-top:8px}
 .url input{flex:1;font-size:14px;direction:ltr}
 .sb a{color:var(--cob)}
 .lien{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
@@ -353,14 +356,15 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
   </div>
   <div class="grp">
    <h3 data-t="agenda">Agenda du téléphone</h3>
-   <label class="sw nb"><span data-t="inclureLj">Inclure les lundis et jeudis</span><input type="checkbox" id="hebdo"></label>
+   <p style="margin-top:0" data-t="agendaAide"></p>
    <label class="sw nb"><span data-t="rappel">Rappel la veille à 20 h</span><input type="checkbox" id="alm" checked></label>
-   <p data-t="agendaAide"></p>
+   <div class="abo">
+    <a class="btn" id="aboApple" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg><span data-t="abonnerApple">Ajouter à mon agenda</span></a>
+    <a class="btn g" id="aboGoogle" href="#" target="_blank" rel="noopener"><span data-t="abonnerGoogle">Ajouter à Google Agenda</span></a>
+   </div>
+   <p data-t="aboAide"></p>
+   <p style="margin-top:14px" data-t="ouCopie"></p>
    <div class="url"><input class="in" id="abo" readonly aria-label="URL"><button class="btn g" id="aboCp" data-t="copier">Copier</button></div>
-   <p style="margin-top:16px" data-t="fichierAide"></p>
-   <label class="lab" for="yrs" data-t="periode">Période</label><select class="sel" id="yrs"></select>
-   <div class="acts"><button class="btn" id="ics" data-t="telecharger">Télécharger le fichier .ics</button></div>
-   <p class="msg" id="ok" aria-live="polite"></p>
   </div>
   <div class="grp">
    <h3 data-t="apropos">À propos</h3>
@@ -436,8 +440,7 @@ function textes(){
  $("lang").innerHTML=Object.entries(LANGUES).map(([k,L])=>`<option value="${k}">${L.nom}</option>`).join("");$("lang").value=lang;
  $("src").innerHTML=Object.keys(CM_AJUSTEMENTS).map(k=>`<option value="${k}">${esc(T.sources[k])}</option>`).join("");$("src").value=src;
  $("cats").innerHTML=CM.CATS.map(k=>`<label class="sw"><i class="${k==="int"?"h":""}" style="--c:var(--${k==="disc"?"nuit":k})"></i><span>${T.cats[k]}</span><input type="checkbox" data-k="${k}"${on[k]?" checked":""}></label>`).join("");
- $("yrs").innerHTML=[1,5,10,20,40].map(n=>`<option value="${n}">${n===1?U.an:fill(U.ans,{n})}</option>`).join("");$("yrs").value=String(LS.get("yrs",20));
- $("regX").setAttribute("aria-label",U.fermer);
+  $("regX").setAttribute("aria-label",U.fermer);
  if(ios&&$("inst"))$("instTxt").textContent=U.instIos,$("instOui").textContent=U.compris;
  $("stripBox").setAttribute("aria-label",U.frise);
 }
@@ -631,14 +634,19 @@ function etat(){
  $("srcInfo").textContent=src==="calcul"?"":A.length?fill(U.nbAnnonces,{n:A.length,m:(()=>{const x=A[A.length-1],[yy,mm]=x.mois.split("-").map(Number);return T.mois[mm-1]+" "+yy+", "+FL.format(parse(x.debut))})()}):U.aucuneAnnonce;
  abonnement();
 }
-function abonnement(){$("abo").value=base+"ics/"+src+($("hebdo").checked?"-lundi-jeudi":"")+($("alm").checked?"-rappels":"")+".ics"}
+// Lien d'abonnement : webcal:// ouvre directement l'abonnement dans Calendrier (iPhone, Mac) et Outlook ;
+// Google Agenda passe par sa propre page d'ajout.
+function abonnement(){
+ const url=base+"ics/"+src+($("alm").checked?"-rappels":"")+".ics",webcal=url.replace(/^https?:/,"webcal:");
+ $("abo").value=url;$("aboApple").href=webcal;
+ $("aboGoogle").href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
+}
 $("lang").onchange=e=>{lang=e.target.value;LS.set("lang",lang);preparer();textes();etat();tout()};
 $("src").onchange=e=>{src=e.target.value;LS.set("src",src);preparer();etat();tout()};
 $("adj").addEventListener("click",e=>{const b=e.target.closest("button[data-a]");if(!b)return;adj=+b.dataset.a;LS.set("adj",adj);preparer();etat();tout()});
 $("cats").addEventListener("change",e=>{const k=e.target.dataset.k;if(!k)return;on[k]=e.target.checked?1:0;LS.set("on",on);tout()});
-$("hebdo").checked=LS.get("hebdo",false);$("alm").checked=LS.get("alm",true);
-$("hebdo").onchange=e=>{LS.set("hebdo",e.target.checked);abonnement()};$("alm").onchange=e=>{LS.set("alm",e.target.checked);abonnement()};
-$("yrs").onchange=e=>LS.set("yrs",+e.target.value);
+$("alm").checked=LS.get("alm",true);
+$("alm").onchange=e=>{LS.set("alm",e.target.checked);abonnement()};
 $("aboCp").onclick=async()=>{try{await navigator.clipboard.writeText($("abo").value);$("aboCp").textContent=U.copiee}catch(e){$("abo").select();$("aboCp").textContent=U.selection}setTimeout(()=>{$("aboCp").textContent=U.copier},2000)};
 
 // ---- Fichiers : agenda et sauvegarde ----
@@ -649,11 +657,6 @@ async function enregistrer(nom,txt,type){
  if(!window.claude){try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=nom;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);return "fichier"}catch(e){}}
  try{await navigator.clipboard.writeText(txt);return "copie"}catch(e){return ""}
 }
-$("ics").onclick=async()=>{
- const txt=C.ics(T0,Math.round(+$("yrs").value*365.25),{on,rappel:$("alm").checked,hebdo:$("hebdo").checked}),n=(txt.match(/BEGIN:VEVENT/g)||[]).length;
- const r=await enregistrer("calendrier-musulman.ics",txt,"text/calendar");
- $("ok").textContent=r==="fichier"?fill(U.evPrets,{n}):r==="copie"?fill(U.evCopies,{n}):U.exportKo;
-};
 
 // ---- Installation (PWA) ----
 const autonome=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;

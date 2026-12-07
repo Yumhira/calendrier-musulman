@@ -78,28 +78,23 @@ Pour ne pas oublier, une issue « Nuit du doute » s'ouvre toute seule le 29 de 
 
 ## L'ajouter à l'agenda du téléphone
 
-### S'abonner (mise à jour automatique)
+Dans les réglages du site, rubrique « Agenda du téléphone » :
+
+- **Ajouter à mon agenda** ouvre directement l'abonnement dans Calendrier (iPhone, iPad, Mac) ou dans Outlook ;
+- **Ajouter à Google Agenda** ouvre Google Agenda, qui demande de confirmer l'ajout. L'agenda apparaît ensuite sur le téléphone Android.
+
+C'est un abonnement, pas un import : l'agenda reste relié au calendrier. Il contient **tous les événements**, lundis, jeudis et vendredis compris, et les dates corrigées après l'observation du croissant y arrivent toutes seules. L'option « Rappel la veille à 20 h » choisit la version avec rappels.
 
 Les adresses suivent ce modèle, `<pays>` étant `calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie` ou `tunisie` :
 
 | Agenda | Contenu |
 |---|---|
 | `ics/<pays>.ics` | Tous les événements |
-| `ics/<pays>-rappels.ics` | Pareil, avec un rappel la veille à 20 h |
-| `ics/<pays>-lundi-jeudi.ics` | Avec en plus les jeûnes du lundi et du jeudi |
-| `ics/<pays>-lundi-jeudi-rappels.ics` | Les deux |
+| `ics/<pays>-rappels.ics` | Pareil, avec un rappel la veille à 20 h pour les jours de jeûne et les grands événements |
 
-Le plus simple est de copier l'adresse depuis les réglages du site, qui la compose selon tes choix. Exemple : `https://yumhira.github.io/calendrier-musulman/ics/france-rappels.ics`.
+Exemple pour une autre application : `https://yumhira.github.io/calendrier-musulman/ics/france-rappels.ics`. Les anciennes adresses (`ics/calendrier-musulman.ics`…) restent valables.
 
-- **iPhone** : Réglages → Calendrier → Comptes → Ajouter un compte → Autre → « Ajouter un calendrier avec abonnement », puis colle l'adresse.
-- **Android / Google Agenda** : sur ordinateur, ouvre Google Agenda, puis « Autres agendas » → « + » → « À partir de l'URL », et colle l'adresse. L'agenda apparaît ensuite sur le téléphone.
-- **Outlook** : Ajouter un calendrier → « S'abonner à partir du web ».
-
-Google Agenda relit les abonnements de lui-même, parfois avec plusieurs heures de retard. Les anciennes adresses (`ics/calendrier-musulman.ics`…) restent valables.
-
-### Importer une fois
-
-Depuis les réglages du site, « Télécharger le fichier .ics » crée un fichier de 1 à 40 ans, selon tes filtres. Il ne recevra pas les corrections annoncées.
+Google Agenda relit les abonnements de lui-même, parfois avec plusieurs heures de retard, et n'affiche pas les rappels des agendas auxquels on s'abonne.
 
 ## Relecture des textes religieux
 
