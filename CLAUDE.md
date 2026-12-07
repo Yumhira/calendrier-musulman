@@ -21,7 +21,7 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 ### Équipe
 
 - **Haytham** (GitHub : `Yumhira`) : créateur et propriétaire du dépôt. Il valide les annonces (label `validée`) et les choix du projet.
-- **Diae** : collaborateur. Il est à l'origine des listes « À faire » et du contexte ajouté à chaque événement.
+- **Diae** (GitHub : `DiCR77`) : collaborateur, avec accès en écriture au dépôt. Il est à l'origine des listes « À faire » et du contexte ajouté à chaque événement.
 
 ### Ce qui est volontairement exclu
 
