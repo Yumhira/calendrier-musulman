@@ -1,12 +1,13 @@
 {
   "name": "calendrier-musulman",
   "version": "1.0.0",
-  "description": "Calendrier musulman : dates hégiriennes, fêtes, jours de jeûne obligatoires et recommandés, agenda .ics auquel s'abonner.",
+  "description": "Calendrier musulman en français, anglais et arabe : dates hégiriennes, fêtes, jours de jeûne, suivi des jeûnes, agendas .ics par pays.",
   "private": true,
   "license": "MIT",
   "scripts": {
-    "ics": "node scripts/generer-ics.js",
     "test": "node scripts/tests.js",
+    "ics": "node scripts/generer-ics.js",
+    "relecture": "node scripts/relecture.js",
     "audit": "python3 scripts/audit.py"
   },
   "engines": {

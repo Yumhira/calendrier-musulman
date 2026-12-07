@@ -1,16 +1,16 @@
 # Calendrier musulman
 
-Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman : le Ramadan, les fêtes, les jours de jeûne recommandés, les jours où le jeûne est interdit et les nuits importantes.
+Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman : le Ramadan, les fêtes, les jours de jeûne recommandés, les jours où le jeûne est interdit et les nuits importantes. Il permet aussi de noter ses jeûnes et de suivre les jours de Ramadan à rattraper.
 
-Ce calendrier tient en une seule page web : pas de compte à créer, pas de publicité, aucun traceur. Tout est calculé dans le navigateur.
+Ce calendrier tient en une seule page web, en français, en anglais et en arabe : pas de compte à créer, pas de publicité, aucun traceur. Tout est calculé et enregistré dans le navigateur.
 
-**Site :** `https://yumhira.github.io/calendrier-musulman/`
+**Site :** https://yumhira.github.io/calendrier-musulman/
 
 ## Ce qu'il contient
 
 | Catégorie | Événements |
 |---|---|
-| Ramadan | Le mois entier ; les nuits impaires des dix derniers jours (Laylat al-Qadr) |
+| Ramadan | Le mois entier ; les dix dernières nuits et les nuits impaires (Laylat al-Qadr) |
 | Fêtes | Aïd al-Fitr, Aïd al-Adha |
 | Jeûnes recommandés | 6 jours de Chawwal, dix premiers jours de Dhou al-hijja, jour de Arafat, Tassou'a et Achoura, jours blancs (13, 14, 15 de chaque mois) |
 | Jeûne interdit | Les deux Aïds, les jours de Tachriq (11, 12, 13 Dhou al-hijja) |
@@ -20,70 +20,96 @@ Ce calendrier tient en une seule page web : pas de compte à créer, pas de publ
 
 Pour chaque jour, le calendrier montre :
 
-- sa date hégirienne, en français et en arabe, avec la phase de la lune ;
+- sa date hégirienne, avec la phase de la lune ;
 - une frise du mois lunaire, où les jours importants ressortent en couleur ;
-- une courte explication de chaque événement, avec sa source (Boukhari, Muslim…).
+- une courte explication de chaque événement, avec sa source (Boukhari, Muslim…) ;
+- un bouton pour noter son jeûne, et un bouton Partager qui envoie la date avec un lien direct vers ce jour.
+
+## Suivre ses jeûnes
+
+Sur chaque jour passé, un bouton « J'ai jeûné » et un bouton « Rattrapage du Ramadan ». Pendant le Ramadan, le second devient « Pas jeûné, à rattraper ». L'onglet **Jeûnes** affiche :
+
+- le nombre de **jours de Ramadan à rattraper**, avec + et − pour reporter ceux des années précédentes ;
+- le bilan de l'année hégirienne : lundis et jeudis, jours blancs, Chawwal sur 6, dix premiers jours, Arafat, Achoura et Tassou'a ;
+- l'export et l'import d'une sauvegarde, pour garder ses données ou changer de téléphone.
+
+Ces données restent sur l'appareil. Rien n'est envoyé nulle part.
 
 ## L'installer comme une application
 
 Le site est une application web installable (PWA). Elle s'ouvre en plein écran depuis l'écran d'accueil et marche même sans connexion.
 
-- **Android, Chrome, Edge (ordinateur)** : une fenêtre « Installer le calendrier » apparaît en bas de la page. Il suffit d'appuyer sur « Installer ». Le bouton « Installer l'application » en haut de la page permet de le faire plus tard.
+- **Android, Chrome, Edge (ordinateur)** : une fenêtre « Installer le calendrier » apparaît en bas de la page. Le bouton « Installer » en haut de la page permet de le faire plus tard.
 - **iPhone, iPad** : Safari n'autorise pas l'installation en un clic. La fenêtre explique la marche à suivre : bouton Partager, puis « Sur l'écran d'accueil ».
 
-Si la fenêtre est fermée avec « Plus tard », elle ne réapparaît pas pendant 14 jours.
+## Choisir l'annonce que l'on suit
+
+Le calendrier calcule les dates avec le calendrier **Umm al-Qura**. Dans beaucoup de pays, le début du Ramadan, de Chawwal et de Dhou al-hijja est fixé par l'**observation du croissant**, annoncée la veille au soir.
+
+Dans les réglages, « Annonces suivies » permet de choisir son pays : Arabie saoudite, France, Belgique, Maroc, Algérie, Tunisie, ou le calcul seul. Chaque pays a sa liste d'annonces dans [`js/ajustements.js`](js/ajustements.js). Tant qu'aucune annonce n'est enregistrée pour un pays, ses dates suivent le calcul.
+
+Le réglage « Décalage personnel » (un jour avant ou après) reste disponible pour suivre sa mosquée.
+
+### Enregistrer une annonce
+
+- **Le plus simple :** le formulaire [Annonce d'un début de mois](https://github.com/Yumhira/calendrier-musulman/issues/new?template=annonce.yml), avec la source.
+- **Directement :** une ligne dans la liste du pays, dans `js/ajustements.js` :
+
+  ```js
+  france: [
+    { mois: "1448-09", debut: "2027-02-09", source: "Grande Mosquée de Paris, Nuit du doute, https://…" },
+  ],
+  ```
+
+Dès que la modification arrive sur `main`, GitHub Actions régénère les agendas `.ics` : les abonnés reçoivent la correction, et le site l'affiche aussitôt.
+
+Pour ne pas oublier, une issue « Nuit du doute » s'ouvre toute seule le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da.
 
 ## L'ajouter à l'agenda du téléphone
 
 ### S'abonner (mise à jour automatique)
 
-Les agendas du dossier `ics/` sont régénérés automatiquement à chaque nouvelle annonce. Un abonnement suffit donc à recevoir les corrections, sans rien réimporter.
+Les adresses suivent ce modèle, `<pays>` étant `calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie` ou `tunisie` :
 
 | Agenda | Contenu |
 |---|---|
-| `ics/calendrier-musulman.ics` | Tout (sans les lundis, jeudis et vendredis) |
-| `ics/calendrier-musulman-rappels.ics` | Pareil, avec un rappel la veille à 20 h |
-| `ics/calendrier-musulman-sans-commemorations.ics` | Sans Mawlid, Isra wal-Mi'raj ni mi-Cha'bane |
+| `ics/<pays>.ics` | Tous les événements |
+| `ics/<pays>-rappels.ics` | Pareil, avec un rappel la veille à 20 h |
+| `ics/<pays>-lundi-jeudi.ics` | Avec en plus les jeûnes du lundi et du jeudi |
+| `ics/<pays>-lundi-jeudi-rappels.ics` | Les deux |
 
-- **iPhone** : Réglages → Calendrier → Comptes → Ajouter un compte → Autre → « Ajouter un calendrier avec abonnement », puis colle l'adresse `https://yumhira.github.io/calendrier-musulman/ics/calendrier-musulman.ics`.
-- **Android / Google Agenda** : sur ordinateur, ouvre Google Agenda, puis « Autres agendas » → « + » → « À partir de l'URL », et colle la même adresse. L'agenda apparaît ensuite sur le téléphone.
+Le plus simple est de copier l'adresse depuis les réglages du site, qui la compose selon tes choix. Exemple : `https://yumhira.github.io/calendrier-musulman/ics/france-rappels.ics`.
+
+- **iPhone** : Réglages → Calendrier → Comptes → Ajouter un compte → Autre → « Ajouter un calendrier avec abonnement », puis colle l'adresse.
+- **Android / Google Agenda** : sur ordinateur, ouvre Google Agenda, puis « Autres agendas » → « + » → « À partir de l'URL », et colle l'adresse. L'agenda apparaît ensuite sur le téléphone.
 - **Outlook** : Ajouter un calendrier → « S'abonner à partir du web ».
 
-Google Agenda relit les abonnements de lui-même, parfois avec plusieurs heures de retard.
+Google Agenda relit les abonnements de lui-même, parfois avec plusieurs heures de retard. Les anciennes adresses (`ics/calendrier-musulman.ics`…) restent valables.
 
 ### Importer une fois
 
-Depuis le site, le bouton « Ajouter à mon agenda (.ics) » crée un fichier qui couvre 1 à 40 ans, selon tes filtres. C'est pratique, mais il ne recevra pas les corrections annoncées.
+Depuis les réglages du site, « Télécharger le fichier .ics » crée un fichier de 1 à 40 ans, selon tes filtres. Il ne recevra pas les corrections annoncées.
 
-## Pourquoi les dates peuvent bouger d'un jour
+## Relecture des textes religieux
 
-Le calendrier calcule les dates avec le calendrier **Umm al-Qura**, celui de l'Arabie saoudite. Dans beaucoup de pays, le début du Ramadan, de Chawwal et de Dhou al-hijja est fixé par l'**observation du croissant**, et n'est annoncé que la veille au soir.
-
-Il y a deux façons de corriger :
-
-1. **Pour soi** : le réglage « Ajustement » (−1 ou +1 jour) décale toutes les dates dans son navigateur.
-2. **Pour tout le monde** : on ajoute l'annonce dans [`js/ajustements.js`](js/ajustements.js) :
-
-   ```js
-   { mois: "1448-09", debut: "2027-02-09", source: "Grande Mosquée de Paris, Nuit du doute" },
-   ```
-
-   Dès que la modification arrive sur `main`, GitHub Actions régénère les agendas `.ics`. Les abonnés reçoivent la correction, et le site l'affiche aussitôt.
+Toutes les explications, dans les trois langues, sont rassemblées dans [`docs/relecture-textes.md`](docs/relecture-textes.md), avec ce qu'il faut vérifier pour chacune. Si tu as la formation pour le faire (imam, enseignant, étudiant en sciences islamiques), ta relecture est la contribution la plus utile au projet.
 
 ## Contribuer
 
 Les contributions sont les bienvenues, en particulier :
 
-- **les annonces** du début des mois (Ramadan, Chawwal, Dhou al-hijja), toujours avec leur source ;
-- **des corrections** sur les textes ou les sources ;
-- des traductions.
+- **les annonces** du début des mois, toujours avec leur source ;
+- **la relecture** des textes religieux ;
+- **des traductions** : copier le bloc `fr` de [`js/langues.js`](js/langues.js) et traduire chaque valeur ;
+- des corrections et des idées, par les Issues.
 
 Avant d'ouvrir une pull request :
 
 ```sh
-npm test        # vérifie les dates et le format .ics
-npm run audit   # vérifie l'interface : textes coupés, débordements, erreurs (serveur local sur le port 8765 et Playwright requis)
-npm run ics     # régénère les agendas en local
+npm test            # dates, traductions complètes, format .ics
+npm run ics         # régénère les agendas
+npm run relecture   # régénère docs/relecture-textes.md après un changement de texte
+npm run audit       # interface : textes coupés, débordements, erreurs (serveur local sur le port 8765 et Playwright requis)
 ```
 
 Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
@@ -91,27 +117,29 @@ Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
 ## Organisation du code
 
 ```
-index.html               la page (interface)
-manifest.webmanifest     description de l'application installable
-sw.js                    fonctionnement hors ligne (pense à changer VERSION si tu ajoutes un fichier)
-icones/                  icônes de l'application
-js/calendrier.js         dates hégiriennes, événements, export .ics
-js/ajustements.js        débuts de mois annoncés
-scripts/generer-ics.js   génère les agendas du dossier ics/
-scripts/tests.js         tests
-scripts/audit.py         audit de l'interface sur plusieurs largeurs d'écran
-.github/workflows/       régénération automatique des agendas
-ics/                     agendas générés (ne pas modifier à la main)
+index.html                 la page (interface)
+manifest.webmanifest       description de l'application installable
+sw.js                      fonctionnement hors ligne (change VERSION si tu ajoutes un fichier)
+icones/                    icônes de l'application
+js/langues.js              textes en français, anglais et arabe
+js/calendrier.js           dates hégiriennes, événements, export .ics
+js/ajustements.js          débuts de mois annoncés, par pays
+scripts/generer-ics.js     génère les agendas du dossier ics/
+scripts/rappel-annonce.js  détecte les veilles de Nuit du doute
+scripts/relecture.js       génère docs/relecture-textes.md
+scripts/tests.js           tests
+scripts/audit.py           audit de l'interface (largeurs, thèmes, langues)
+docs/                      document de relecture
+.github/                   formulaire d'annonce, régénération des agendas, rappels
+ics/                       agendas générés (ne pas modifier à la main)
 ```
 
 Les modules `js/*.js` fonctionnent à la fois dans le navigateur et dans Node.
 
 ## Publier le site
 
-1. Pousse le dépôt sur GitHub.
-2. Settings → Pages → « Deploy from a branch » → branche `main`, dossier `/ (root)`.
-3. Settings → Actions → General → Workflow permissions → « Read and write permissions », pour que l'action puisse enregistrer les agendas.
-
+1. Settings → Pages → « Deploy from a branch » → branche `main`, dossier `/ (root)`.
+2. Settings → Actions → General → Workflow permissions → « Read and write permissions », pour que les actions puissent enregistrer les agendas et ouvrir les rappels.
 
 ## Avertissement
 

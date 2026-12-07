@@ -1,0 +1,62 @@
+name: Annonce d'un début de mois
+description: Signaler la date officielle du début d'un mois hégirien (Ramadan, Chawwal, Dhou al-hijja…) annoncée dans un pays.
+title: "Annonce : début de [mois] [année] en [pays]"
+labels: ["annonce"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Chaque annonce est vérifiée avant d'être ajoutée. Indique toujours d'où vient l'information : une annonce sans source ne peut pas être retenue.
+  - type: dropdown
+    id: pays
+    attributes:
+      label: Pays
+      options:
+        - Arabie saoudite
+        - France
+        - Belgique
+        - Maroc
+        - Algérie
+        - Tunisie
+        - Autre (préciser dans les remarques)
+    validations:
+      required: true
+  - type: dropdown
+    id: mois
+    attributes:
+      label: Mois
+      options:
+        - Ramadan (09)
+        - Chawwal, Aïd al-Fitr (10)
+        - Dhou al-hijja, Arafat et Aïd al-Adha (12)
+        - Mouharram, nouvel an (01)
+        - Autre (préciser dans les remarques)
+    validations:
+      required: true
+  - type: input
+    id: annee
+    attributes:
+      label: Année hégirienne
+      placeholder: "1448"
+    validations:
+      required: true
+  - type: input
+    id: debut
+    attributes:
+      label: Date du 1er jour du mois
+      description: Date grégorienne, au format AAAA-MM-JJ.
+      placeholder: "2027-02-08"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source de l'annonce
+      description: Qui l'a annoncé, avec un lien vers le communiqué si possible.
+      placeholder: "Grande Mosquée de Paris, communiqué de la Nuit du doute, https://…"
+    validations:
+      required: true
+  - type: textarea
+    id: remarques
+    attributes:
+      label: Remarques

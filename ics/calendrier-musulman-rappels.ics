@@ -7,7 +7,7 @@ X-WR-CALNAME:Calendrier musulman
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1446-7@calendrier-musulman
+UID:bid-1446-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250113
 DTEND;VALUE=DATE:20250116
@@ -18,12 +18,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isra-wal-mi-raj-1446-7@calendrier-musulman
+UID:isra-1446-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250127
 DTEND;VALUE=DATE:20250128
@@ -33,12 +33,12 @@ DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
+DESCRIPTION:Isra wal-Mi'raj
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1446-8@calendrier-musulman
+UID:bid-1446-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250212
 DTEND;VALUE=DATE:20250215
@@ -49,12 +49,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mi-cha-bane-1446-8@calendrier-musulman
+UID:bara-1446-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250214
 DTEND;VALUE=DATE:20250215
@@ -65,12 +65,12 @@ DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
+DESCRIPTION:Mi-Cha'bane
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ramadan-1446-1446-9@calendrier-musulman
+UID:ram-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250330
@@ -81,12 +81,12 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
+DESCRIPTION:Ramadan
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bataille-de-badr-1446-9@calendrier-musulman
+UID:badr-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250317
 DTEND;VALUE=DATE:20250318
@@ -96,7 +96,7 @@ DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-derni-res-nuits-1446-9@calendrier-musulman
+UID:dixn-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250321
 DTEND;VALUE=DATE:20250330
@@ -108,12 +108,12 @@ DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
+DESCRIPTION:Dix dernières nuits
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-21-1446-9@calendrier-musulman
+UID:nuit-21-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250321
 DTEND;VALUE=DATE:20250322
@@ -124,7 +124,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-23-1446-9@calendrier-musulman
+UID:nuit-23-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250323
 DTEND;VALUE=DATE:20250324
@@ -135,7 +135,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-25-1446-9@calendrier-musulman
+UID:nuit-25-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250325
 DTEND;VALUE=DATE:20250326
@@ -146,7 +146,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1446-9@calendrier-musulman
+UID:qadr27-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250327
 DTEND;VALUE=DATE:20250328
@@ -157,12 +157,12 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
+DESCRIPTION:27e nuit\, Laylat al-Qadr ?
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-29-1446-9@calendrier-musulman
+UID:nuit-29-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250329
 DTEND;VALUE=DATE:20250330
@@ -173,7 +173,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-fitr-1446-10@calendrier-musulman
+UID:fitr-1446-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
@@ -183,7 +183,7 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
+DESCRIPTION:Aïd al-Fitr
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -192,13 +192,13 @@ UID:interdit-fitr-1446-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
-SUMMARY:Interdit Fitr
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
  la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-jours-de-chawwal-1446-10@calendrier-musulman
+UID:chaw-1446-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250331
 DTEND;VALUE=DATE:20250406
@@ -209,12 +209,12 @@ DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
+DESCRIPTION:6 jours de Chawwal
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1446-10@calendrier-musulman
+UID:bid-1446-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250411
 DTEND;VALUE=DATE:20250414
@@ -225,12 +225,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1446-11@calendrier-musulman
+UID:bid-1446-11@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250514
@@ -241,12 +241,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-premiers-jours-1446-12@calendrier-musulman
+UID:dix-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250528
 DTEND;VALUE=DATE:20250605
@@ -257,12 +257,12 @@ DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
+DESCRIPTION:Dix premiers jours
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yawm-at-tarwiya-1446-12@calendrier-musulman
+UID:tarw-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250604
 DTEND;VALUE=DATE:20250605
@@ -273,7 +273,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jour-de-arafat-1446-12@calendrier-musulman
+UID:arafa-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250605
 DTEND;VALUE=DATE:20250606
@@ -284,12 +284,12 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
+DESCRIPTION:Jour de Arafat
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-adha-1446-12@calendrier-musulman
+UID:adha-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250606
 DTEND;VALUE=DATE:20250607
@@ -300,7 +300,7 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
+DESCRIPTION:Aïd al-Adha
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -309,14 +309,14 @@ UID:interdit-adha-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250606
 DTEND;VALUE=DATE:20250607
-SUMMARY:Interdit Adha
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
  \n10 Dhou al-hijja 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-de-tachriq-1446-12@calendrier-musulman
+UID:tach-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250607
 DTEND;VALUE=DATE:20250610
@@ -327,7 +327,7 @@ DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1446-12@calendrier-musulman
+UID:bid-1446-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250610
 DTEND;VALUE=DATE:20250612
@@ -338,12 +338,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nouvel-an-h-girien-1447-1447-1@calendrier-musulman
+UID:nouv-1447-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250626
 DTEND;VALUE=DATE:20250627
@@ -354,12 +354,12 @@ DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
+DESCRIPTION:Nouvel an hégirien
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tassou-a-1447-1@calendrier-musulman
+UID:tasua-1447-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250704
 DTEND;VALUE=DATE:20250705
@@ -379,12 +379,12 @@ DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
+DESCRIPTION:Achoura
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-1@calendrier-musulman
+UID:bid-1447-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250708
 DTEND;VALUE=DATE:20250711
@@ -395,12 +395,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-2@calendrier-musulman
+UID:bid-1447-2@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250807
 DTEND;VALUE=DATE:20250810
@@ -411,7 +411,7 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -427,12 +427,12 @@ DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
+DESCRIPTION:Mawlid
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-3@calendrier-musulman
+UID:bid-1447-3@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250905
 DTEND;VALUE=DATE:20250908
@@ -443,12 +443,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-4@calendrier-musulman
+UID:bid-1447-4@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20251005
 DTEND;VALUE=DATE:20251008
@@ -459,12 +459,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-5@calendrier-musulman
+UID:bid-1447-5@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20251104
 DTEND;VALUE=DATE:20251107
@@ -475,12 +475,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-6@calendrier-musulman
+UID:bid-1447-6@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251207
@@ -491,12 +491,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-7@calendrier-musulman
+UID:bid-1447-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260105
@@ -507,12 +507,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isra-wal-mi-raj-1447-7@calendrier-musulman
+UID:isra-1447-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
@@ -522,12 +522,12 @@ DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
+DESCRIPTION:Isra wal-Mi'raj
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-8@calendrier-musulman
+UID:bid-1447-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260204
@@ -538,12 +538,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mi-cha-bane-1447-8@calendrier-musulman
+UID:bara-1447-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
@@ -554,12 +554,12 @@ DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
+DESCRIPTION:Mi-Cha'bane
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ramadan-1447-1447-9@calendrier-musulman
+UID:ram-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260320
@@ -570,12 +570,12 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
+DESCRIPTION:Ramadan
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bataille-de-badr-1447-9@calendrier-musulman
+UID:badr-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
@@ -585,7 +585,7 @@ DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-derni-res-nuits-1447-9@calendrier-musulman
+UID:dixn-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260320
@@ -597,12 +597,12 @@ DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
+DESCRIPTION:Dix dernières nuits
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-21-1447-9@calendrier-musulman
+UID:nuit-21-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
@@ -613,7 +613,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-23-1447-9@calendrier-musulman
+UID:nuit-23-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
@@ -624,7 +624,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-25-1447-9@calendrier-musulman
+UID:nuit-25-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
@@ -635,7 +635,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1447-9@calendrier-musulman
+UID:qadr27-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
@@ -646,12 +646,12 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
+DESCRIPTION:27e nuit\, Laylat al-Qadr ?
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-29-1447-9@calendrier-musulman
+UID:nuit-29-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
@@ -662,7 +662,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-fitr-1447-10@calendrier-musulman
+UID:fitr-1447-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
@@ -672,7 +672,7 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
+DESCRIPTION:Aïd al-Fitr
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -681,13 +681,13 @@ UID:interdit-fitr-1447-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
-SUMMARY:Interdit Fitr
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
  la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-jours-de-chawwal-1447-10@calendrier-musulman
+UID:chaw-1447-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260327
@@ -698,12 +698,12 @@ DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
+DESCRIPTION:6 jours de Chawwal
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-10@calendrier-musulman
+UID:bid-1447-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260404
@@ -714,12 +714,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-11@calendrier-musulman
+UID:bid-1447-11@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260503
@@ -730,12 +730,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-premiers-jours-1447-12@calendrier-musulman
+UID:dix-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260526
@@ -746,12 +746,12 @@ DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
+DESCRIPTION:Dix premiers jours
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yawm-at-tarwiya-1447-12@calendrier-musulman
+UID:tarw-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
@@ -762,7 +762,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jour-de-arafat-1447-12@calendrier-musulman
+UID:arafa-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
@@ -773,12 +773,12 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
+DESCRIPTION:Jour de Arafat
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-adha-1447-12@calendrier-musulman
+UID:adha-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
@@ -789,7 +789,7 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
+DESCRIPTION:Aïd al-Adha
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -798,14 +798,14 @@ UID:interdit-adha-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Interdit Adha
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
  \n10 Dhou al-hijja 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-de-tachriq-1447-12@calendrier-musulman
+UID:tach-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260531
@@ -816,7 +816,7 @@ DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1447-12@calendrier-musulman
+UID:bid-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260602
@@ -827,12 +827,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nouvel-an-h-girien-1448-1448-1@calendrier-musulman
+UID:nouv-1448-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
@@ -843,12 +843,12 @@ DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
+DESCRIPTION:Nouvel an hégirien
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tassou-a-1448-1@calendrier-musulman
+UID:tasua-1448-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
@@ -868,12 +868,12 @@ DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
+DESCRIPTION:Achoura
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-1@calendrier-musulman
+UID:bid-1448-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260701
@@ -884,12 +884,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-2@calendrier-musulman
+UID:bid-1448-2@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260727
 DTEND;VALUE=DATE:20260730
@@ -900,7 +900,7 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -916,12 +916,12 @@ DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
+DESCRIPTION:Mawlid
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-3@calendrier-musulman
+UID:bid-1448-3@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260829
@@ -932,12 +932,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-4@calendrier-musulman
+UID:bid-1448-4@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260927
@@ -948,12 +948,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-5@calendrier-musulman
+UID:bid-1448-5@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261027
@@ -964,12 +964,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-6@calendrier-musulman
+UID:bid-1448-6@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261126
@@ -980,12 +980,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-7@calendrier-musulman
+UID:bid-1448-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261225
@@ -996,12 +996,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isra-wal-mi-raj-1448-7@calendrier-musulman
+UID:isra-1448-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -1011,12 +1011,12 @@ DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
+DESCRIPTION:Isra wal-Mi'raj
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-8@calendrier-musulman
+UID:bid-1448-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
@@ -1027,12 +1027,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mi-cha-bane-1448-8@calendrier-musulman
+UID:bara-1448-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -1043,12 +1043,12 @@ DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
+DESCRIPTION:Mi-Cha'bane
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ramadan-1448-1448-9@calendrier-musulman
+UID:ram-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270309
@@ -1059,12 +1059,12 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
+DESCRIPTION:Ramadan
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bataille-de-badr-1448-9@calendrier-musulman
+UID:badr-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
@@ -1074,7 +1074,7 @@ DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-derni-res-nuits-1448-9@calendrier-musulman
+UID:dixn-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270309
@@ -1086,12 +1086,12 @@ DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
+DESCRIPTION:Dix dernières nuits
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-21-1448-9@calendrier-musulman
+UID:nuit-21-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
@@ -1102,7 +1102,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-23-1448-9@calendrier-musulman
+UID:nuit-23-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
@@ -1113,7 +1113,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-25-1448-9@calendrier-musulman
+UID:nuit-25-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
@@ -1124,7 +1124,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1448-9@calendrier-musulman
+UID:qadr27-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
@@ -1135,12 +1135,12 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
+DESCRIPTION:27e nuit\, Laylat al-Qadr ?
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-29-1448-9@calendrier-musulman
+UID:nuit-29-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
@@ -1151,7 +1151,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-fitr-1448-10@calendrier-musulman
+UID:fitr-1448-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
@@ -1161,7 +1161,7 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
+DESCRIPTION:Aïd al-Fitr
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -1170,13 +1170,13 @@ UID:interdit-fitr-1448-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Interdit Fitr
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
  la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-jours-de-chawwal-1448-10@calendrier-musulman
+UID:chaw-1448-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270316
@@ -1187,12 +1187,12 @@ DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
+DESCRIPTION:6 jours de Chawwal
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-10@calendrier-musulman
+UID:bid-1448-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270324
@@ -1203,12 +1203,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-11@calendrier-musulman
+UID:bid-1448-11@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
@@ -1219,12 +1219,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-premiers-jours-1448-12@calendrier-musulman
+UID:dix-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270515
@@ -1235,12 +1235,12 @@ DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
+DESCRIPTION:Dix premiers jours
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yawm-at-tarwiya-1448-12@calendrier-musulman
+UID:tarw-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
@@ -1251,7 +1251,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jour-de-arafat-1448-12@calendrier-musulman
+UID:arafa-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
@@ -1262,12 +1262,12 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
+DESCRIPTION:Jour de Arafat
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-adha-1448-12@calendrier-musulman
+UID:adha-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
@@ -1278,7 +1278,7 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
+DESCRIPTION:Aïd al-Adha
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -1287,14 +1287,14 @@ UID:interdit-adha-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:Interdit Adha
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
  \n10 Dhou al-hijja 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-de-tachriq-1448-12@calendrier-musulman
+UID:tach-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270520
@@ -1305,7 +1305,7 @@ DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1448-12@calendrier-musulman
+UID:bid-1448-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270522
@@ -1316,12 +1316,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nouvel-an-h-girien-1449-1449-1@calendrier-musulman
+UID:nouv-1449-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
@@ -1332,12 +1332,12 @@ DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
+DESCRIPTION:Nouvel an hégirien
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tassou-a-1449-1@calendrier-musulman
+UID:tasua-1449-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
@@ -1357,12 +1357,12 @@ DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
+DESCRIPTION:Achoura
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-1@calendrier-musulman
+UID:bid-1449-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
@@ -1373,12 +1373,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-2@calendrier-musulman
+UID:bid-1449-2@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270720
@@ -1389,7 +1389,7 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -1405,12 +1405,12 @@ DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
+DESCRIPTION:Mawlid
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-3@calendrier-musulman
+UID:bid-1449-3@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270818
@@ -1421,12 +1421,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-4@calendrier-musulman
+UID:bid-1449-4@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
@@ -1437,12 +1437,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-5@calendrier-musulman
+UID:bid-1449-5@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271016
@@ -1453,12 +1453,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-6@calendrier-musulman
+UID:bid-1449-6@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271115
@@ -1469,12 +1469,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-7@calendrier-musulman
+UID:bid-1449-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271214
@@ -1485,12 +1485,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isra-wal-mi-raj-1449-7@calendrier-musulman
+UID:isra-1449-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
@@ -1500,12 +1500,12 @@ DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
+DESCRIPTION:Isra wal-Mi'raj
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-8@calendrier-musulman
+UID:bid-1449-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280110
 DTEND;VALUE=DATE:20280113
@@ -1516,12 +1516,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mi-cha-bane-1449-8@calendrier-musulman
+UID:bara-1449-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280113
@@ -1532,12 +1532,12 @@ DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
+DESCRIPTION:Mi-Cha'bane
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ramadan-1449-1449-9@calendrier-musulman
+UID:ram-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280226
@@ -1548,12 +1548,12 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
+DESCRIPTION:Ramadan
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bataille-de-badr-1449-9@calendrier-musulman
+UID:badr-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280213
 DTEND;VALUE=DATE:20280214
@@ -1563,7 +1563,7 @@ DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-derni-res-nuits-1449-9@calendrier-musulman
+UID:dixn-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280217
 DTEND;VALUE=DATE:20280226
@@ -1575,12 +1575,12 @@ DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
+DESCRIPTION:Dix dernières nuits
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-21-1449-9@calendrier-musulman
+UID:nuit-21-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280217
 DTEND;VALUE=DATE:20280218
@@ -1591,7 +1591,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-23-1449-9@calendrier-musulman
+UID:nuit-23-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280219
 DTEND;VALUE=DATE:20280220
@@ -1602,7 +1602,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-25-1449-9@calendrier-musulman
+UID:nuit-25-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280221
 DTEND;VALUE=DATE:20280222
@@ -1613,7 +1613,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1449-9@calendrier-musulman
+UID:qadr27-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
@@ -1624,12 +1624,12 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
+DESCRIPTION:27e nuit\, Laylat al-Qadr ?
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-29-1449-9@calendrier-musulman
+UID:nuit-29-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280225
 DTEND;VALUE=DATE:20280226
@@ -1640,7 +1640,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-fitr-1449-10@calendrier-musulman
+UID:fitr-1449-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280226
 DTEND;VALUE=DATE:20280227
@@ -1650,7 +1650,7 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
+DESCRIPTION:Aïd al-Fitr
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -1659,13 +1659,13 @@ UID:interdit-fitr-1449-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280226
 DTEND;VALUE=DATE:20280227
-SUMMARY:Interdit Fitr
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
  la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-jours-de-chawwal-1449-10@calendrier-musulman
+UID:chaw-1449-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280227
 DTEND;VALUE=DATE:20280304
@@ -1676,12 +1676,12 @@ DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
+DESCRIPTION:6 jours de Chawwal
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-10@calendrier-musulman
+UID:bid-1449-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280309
 DTEND;VALUE=DATE:20280312
@@ -1692,12 +1692,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-11@calendrier-musulman
+UID:bid-1449-11@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280408
 DTEND;VALUE=DATE:20280411
@@ -1708,12 +1708,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-premiers-jours-1449-12@calendrier-musulman
+UID:dix-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280426
 DTEND;VALUE=DATE:20280504
@@ -1724,12 +1724,12 @@ DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
+DESCRIPTION:Dix premiers jours
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yawm-at-tarwiya-1449-12@calendrier-musulman
+UID:tarw-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280503
 DTEND;VALUE=DATE:20280504
@@ -1740,7 +1740,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jour-de-arafat-1449-12@calendrier-musulman
+UID:arafa-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280504
 DTEND;VALUE=DATE:20280505
@@ -1751,12 +1751,12 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
+DESCRIPTION:Jour de Arafat
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-adha-1449-12@calendrier-musulman
+UID:adha-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280506
@@ -1767,7 +1767,7 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
+DESCRIPTION:Aïd al-Adha
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -1776,14 +1776,14 @@ UID:interdit-adha-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280506
-SUMMARY:Interdit Adha
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
  \n10 Dhou al-hijja 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-de-tachriq-1449-12@calendrier-musulman
+UID:tach-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280506
 DTEND;VALUE=DATE:20280509
@@ -1794,7 +1794,7 @@ DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1449-12@calendrier-musulman
+UID:bid-1449-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280509
 DTEND;VALUE=DATE:20280511
@@ -1805,12 +1805,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nouvel-an-h-girien-1450-1450-1@calendrier-musulman
+UID:nouv-1450-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280525
 DTEND;VALUE=DATE:20280526
@@ -1821,12 +1821,12 @@ DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
+DESCRIPTION:Nouvel an hégirien
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tassou-a-1450-1@calendrier-musulman
+UID:tasua-1450-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280602
 DTEND;VALUE=DATE:20280603
@@ -1846,12 +1846,12 @@ DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
+DESCRIPTION:Achoura
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-1@calendrier-musulman
+UID:bid-1450-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280606
 DTEND;VALUE=DATE:20280609
@@ -1862,12 +1862,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-2@calendrier-musulman
+UID:bid-1450-2@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280706
 DTEND;VALUE=DATE:20280709
@@ -1878,7 +1878,7 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -1894,12 +1894,12 @@ DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
+DESCRIPTION:Mawlid
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-3@calendrier-musulman
+UID:bid-1450-3@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280804
 DTEND;VALUE=DATE:20280807
@@ -1910,12 +1910,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-4@calendrier-musulman
+UID:bid-1450-4@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280903
 DTEND;VALUE=DATE:20280906
@@ -1926,12 +1926,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-5@calendrier-musulman
+UID:bid-1450-5@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20281002
 DTEND;VALUE=DATE:20281005
@@ -1942,12 +1942,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-6@calendrier-musulman
+UID:bid-1450-6@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20281031
 DTEND;VALUE=DATE:20281103
@@ -1958,12 +1958,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-7@calendrier-musulman
+UID:bid-1450-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20281130
 DTEND;VALUE=DATE:20281203
@@ -1974,12 +1974,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isra-wal-mi-raj-1450-7@calendrier-musulman
+UID:isra-1450-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20281214
 DTEND;VALUE=DATE:20281215
@@ -1989,12 +1989,12 @@ DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
+DESCRIPTION:Isra wal-Mi'raj
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-8@calendrier-musulman
+UID:bid-1450-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20281229
 DTEND;VALUE=DATE:20290101
@@ -2005,12 +2005,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mi-cha-bane-1450-8@calendrier-musulman
+UID:bara-1450-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
@@ -2021,12 +2021,12 @@ DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
+DESCRIPTION:Mi-Cha'bane
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ramadan-1450-1450-9@calendrier-musulman
+UID:ram-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290116
 DTEND;VALUE=DATE:20290214
@@ -2037,12 +2037,12 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
+DESCRIPTION:Ramadan
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bataille-de-badr-1450-9@calendrier-musulman
+UID:badr-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290201
 DTEND;VALUE=DATE:20290202
@@ -2052,7 +2052,7 @@ DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-derni-res-nuits-1450-9@calendrier-musulman
+UID:dixn-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290205
 DTEND;VALUE=DATE:20290214
@@ -2064,12 +2064,12 @@ DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
+DESCRIPTION:Dix dernières nuits
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-21-1450-9@calendrier-musulman
+UID:nuit-21-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290205
 DTEND;VALUE=DATE:20290206
@@ -2080,7 +2080,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-23-1450-9@calendrier-musulman
+UID:nuit-23-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290207
 DTEND;VALUE=DATE:20290208
@@ -2091,7 +2091,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-25-1450-9@calendrier-musulman
+UID:nuit-25-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290209
 DTEND;VALUE=DATE:20290210
@@ -2102,7 +2102,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1450-9@calendrier-musulman
+UID:qadr27-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290211
 DTEND;VALUE=DATE:20290212
@@ -2113,12 +2113,12 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
+DESCRIPTION:27e nuit\, Laylat al-Qadr ?
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nuit-du-29-1450-9@calendrier-musulman
+UID:nuit-29-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290213
 DTEND;VALUE=DATE:20290214
@@ -2129,7 +2129,7 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-fitr-1450-10@calendrier-musulman
+UID:fitr-1450-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290214
 DTEND;VALUE=DATE:20290215
@@ -2139,7 +2139,7 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
+DESCRIPTION:Aïd al-Fitr
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -2148,13 +2148,13 @@ UID:interdit-fitr-1450-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290214
 DTEND;VALUE=DATE:20290215
-SUMMARY:Interdit Fitr
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
  la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-jours-de-chawwal-1450-10@calendrier-musulman
+UID:chaw-1450-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290215
 DTEND;VALUE=DATE:20290221
@@ -2165,12 +2165,12 @@ DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
+DESCRIPTION:6 jours de Chawwal
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-10@calendrier-musulman
+UID:bid-1450-10@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290226
 DTEND;VALUE=DATE:20290301
@@ -2181,12 +2181,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-11@calendrier-musulman
+UID:bid-1450-11@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290328
 DTEND;VALUE=DATE:20290331
@@ -2197,12 +2197,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dix-premiers-jours-1450-12@calendrier-musulman
+UID:dix-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290415
 DTEND;VALUE=DATE:20290423
@@ -2213,12 +2213,12 @@ DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
+DESCRIPTION:Dix premiers jours
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yawm-at-tarwiya-1450-12@calendrier-musulman
+UID:tarw-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290422
 DTEND;VALUE=DATE:20290423
@@ -2229,7 +2229,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jour-de-arafat-1450-12@calendrier-musulman
+UID:arafa-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290423
 DTEND;VALUE=DATE:20290424
@@ -2240,12 +2240,12 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
+DESCRIPTION:Jour de Arafat
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a-d-al-adha-1450-12@calendrier-musulman
+UID:adha-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290424
 DTEND;VALUE=DATE:20290425
@@ -2256,7 +2256,7 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
+DESCRIPTION:Aïd al-Adha
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -2265,14 +2265,14 @@ UID:interdit-adha-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290424
 DTEND;VALUE=DATE:20290425
-SUMMARY:Interdit Adha
+SUMMARY:Jeûne interdit
 DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
  \n10 Dhou al-hijja 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-de-tachriq-1450-12@calendrier-musulman
+UID:tach-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290425
 DTEND;VALUE=DATE:20290428
@@ -2283,7 +2283,7 @@ DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1450-12@calendrier-musulman
+UID:bid-1450-12@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290428
 DTEND;VALUE=DATE:20290430
@@ -2294,12 +2294,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nouvel-an-h-girien-1451-1451-1@calendrier-musulman
+UID:nouv-1451-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290514
 DTEND;VALUE=DATE:20290515
@@ -2310,12 +2310,12 @@ DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
+DESCRIPTION:Nouvel an hégirien
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tassou-a-1451-1@calendrier-musulman
+UID:tasua-1451-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290522
 DTEND;VALUE=DATE:20290523
@@ -2335,12 +2335,12 @@ DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
+DESCRIPTION:Achoura
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-1@calendrier-musulman
+UID:bid-1451-1@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290526
 DTEND;VALUE=DATE:20290529
@@ -2351,12 +2351,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-2@calendrier-musulman
+UID:bid-1451-2@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290625
 DTEND;VALUE=DATE:20290628
@@ -2367,7 +2367,7 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -2383,12 +2383,12 @@ DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
+DESCRIPTION:Mawlid
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-3@calendrier-musulman
+UID:bid-1451-3@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290725
 DTEND;VALUE=DATE:20290728
@@ -2399,12 +2399,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-4@calendrier-musulman
+UID:bid-1451-4@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290824
 DTEND;VALUE=DATE:20290827
@@ -2415,12 +2415,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-5@calendrier-musulman
+UID:bid-1451-5@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290922
 DTEND;VALUE=DATE:20290925
@@ -2431,12 +2431,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-6@calendrier-musulman
+UID:bid-1451-6@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20291021
 DTEND;VALUE=DATE:20291024
@@ -2447,12 +2447,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-7@calendrier-musulman
+UID:bid-1451-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20291120
 DTEND;VALUE=DATE:20291123
@@ -2463,12 +2463,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isra-wal-mi-raj-1451-7@calendrier-musulman
+UID:isra-1451-7@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20291204
 DTEND;VALUE=DATE:20291205
@@ -2478,12 +2478,12 @@ DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
+DESCRIPTION:Isra wal-Mi'raj
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-8@calendrier-musulman
+UID:bid-1451-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20291219
 DTEND;VALUE=DATE:20291222
@@ -2494,12 +2494,12 @@ DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Jours blancs (13\, 14\, 15)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mi-cha-bane-1451-8@calendrier-musulman
+UID:bara-1451-8@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20291221
 DTEND;VALUE=DATE:20291222
@@ -2510,3101 +2510,7 @@ DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1451-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300105
-DTEND;VALUE=DATE:20300204
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300121
-DTEND;VALUE=DATE:20300122
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300125
-DTEND;VALUE=DATE:20300204
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300125
-DTEND;VALUE=DATE:20300126
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300127
-DTEND;VALUE=DATE:20300128
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300129
-DTEND;VALUE=DATE:20300130
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300131
-DTEND;VALUE=DATE:20300201
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1451-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300202
-DTEND;VALUE=DATE:20300203
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1451-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300204
-DTEND;VALUE=DATE:20300205
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1451-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300204
-DTEND;VALUE=DATE:20300205
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1451-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300205
-DTEND;VALUE=DATE:20300211
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300216
-DTEND;VALUE=DATE:20300219
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-11@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300318
-DTEND;VALUE=DATE:20300321
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Dhou al-qi'da 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-premiers-jours-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300404
-DTEND;VALUE=DATE:20300412
-SUMMARY:Dix premiers jours
-DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
- s de l'année pour les bonnes œuvres (Boukhari). Jeûne recommandé du 1e
- r au 9 \; on multiplie le takbir et le dhikr.\n1 Dhou al-hijja 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yawm-at-tarwiya-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300411
-DTEND;VALUE=DATE:20300412
-SUMMARY:Yawm at-Tarwiya
-DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
- tres\, jour de jeûne recommandé parmi les dix premiers jours.\n8 Dhou al
- -hijja 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jour-de-arafat-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300412
-DTEND;VALUE=DATE:20300413
-SUMMARY:Jour de Arafat
-DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
- s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
-  l'invocation.\n9 Dhou al-hijja 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-adha-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300413
-DTEND;VALUE=DATE:20300414
-SUMMARY:Aïd al-Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-adha-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300413
-DTEND;VALUE=DATE:20300414
-SUMMARY:Interdit Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-de-tachriq-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300414
-DTEND;VALUE=DATE:20300417
-SUMMARY:Jours de Tachriq
-DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
- lah » (Muslim). Jeûne interdit. Takbir après les prières.\n11 Dhou al-
- hijja 1451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1451-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300417
-DTEND;VALUE=DATE:20300419
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n14 Dhou al-hijja 1451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-h-girien-1452-1452-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300504
-DTEND;VALUE=DATE:20300505
-SUMMARY:Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n1 Mouharram 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tassou-a-1452-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300512
-DTEND;VALUE=DATE:20300513
-SUMMARY:Tassou'a
-DESCRIPTION:Tassou'a : il est recommandé de jeûner le 9 avec Achoura\, po
- ur se distinguer (Muslim).\n9 Mouharram 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:achoura-1452-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300513
-DTEND;VALUE=DATE:20300514
-SUMMARY:Achoura
-DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
- lim). Jour où Allah sauva Moïse de Pharaon.\n10 Mouharram 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300516
-DTEND;VALUE=DATE:20300519
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Mouharram 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-2@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300615
-DTEND;VALUE=DATE:20300618
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Safar 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mawlid-1452-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300713
-DTEND;VALUE=DATE:20300714
-SUMMARY:Mawlid
-DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date 
- et la célébration font l'objet de divergences entre savants.\n12 Rabi' a
- l-awwal 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300714
-DTEND;VALUE=DATE:20300717
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' al-awwal 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-4@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300813
-DTEND;VALUE=DATE:20300816
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' ath-thani 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-5@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20300912
-DTEND;VALUE=DATE:20300915
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada al-oula 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-6@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20301011
-DTEND;VALUE=DATE:20301014
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada ath-thania 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20301109
-DTEND;VALUE=DATE:20301112
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rajab 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isra-wal-mi-raj-1452-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20301123
-DTEND;VALUE=DATE:20301124
-SUMMARY:Isra wal-Mi'raj
-DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
- te n'est pas établie \; commémorée par certains.\n27 Rajab 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20301209
-DTEND;VALUE=DATE:20301212
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Cha'bane 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-cha-bane-1452-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20301211
-DTEND;VALUE=DATE:20301212
-SUMMARY:Mi-Cha'bane
-DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
- rtains. Les avis divergent sur ses mérites particuliers.\n15 Cha'bane 145
- 2
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1452-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20301226
-DTEND;VALUE=DATE:20310124
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310111
-DTEND;VALUE=DATE:20310112
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310115
-DTEND;VALUE=DATE:20310124
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310115
-DTEND;VALUE=DATE:20310116
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310117
-DTEND;VALUE=DATE:20310118
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310119
-DTEND;VALUE=DATE:20310120
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310121
-DTEND;VALUE=DATE:20310122
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1452-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310123
-DTEND;VALUE=DATE:20310124
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1452-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310124
-DTEND;VALUE=DATE:20310125
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1452-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310124
-DTEND;VALUE=DATE:20310125
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1452-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310125
-DTEND;VALUE=DATE:20310131
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310205
-DTEND;VALUE=DATE:20310208
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-11@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310307
-DTEND;VALUE=DATE:20310310
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Dhou al-qi'da 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-premiers-jours-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310324
-DTEND;VALUE=DATE:20310401
-SUMMARY:Dix premiers jours
-DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
- s de l'année pour les bonnes œuvres (Boukhari). Jeûne recommandé du 1e
- r au 9 \; on multiplie le takbir et le dhikr.\n1 Dhou al-hijja 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yawm-at-tarwiya-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310331
-DTEND;VALUE=DATE:20310401
-SUMMARY:Yawm at-Tarwiya
-DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
- tres\, jour de jeûne recommandé parmi les dix premiers jours.\n8 Dhou al
- -hijja 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jour-de-arafat-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310401
-DTEND;VALUE=DATE:20310402
-SUMMARY:Jour de Arafat
-DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
- s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
-  l'invocation.\n9 Dhou al-hijja 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-adha-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310402
-DTEND;VALUE=DATE:20310403
-SUMMARY:Aïd al-Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-adha-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310402
-DTEND;VALUE=DATE:20310403
-SUMMARY:Interdit Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-de-tachriq-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310403
-DTEND;VALUE=DATE:20310406
-SUMMARY:Jours de Tachriq
-DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
- lah » (Muslim). Jeûne interdit. Takbir après les prières.\n11 Dhou al-
- hijja 1452
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1452-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310406
-DTEND;VALUE=DATE:20310408
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n14 Dhou al-hijja 1452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-h-girien-1453-1453-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310423
-DTEND;VALUE=DATE:20310424
-SUMMARY:Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n1 Mouharram 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tassou-a-1453-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310501
-DTEND;VALUE=DATE:20310502
-SUMMARY:Tassou'a
-DESCRIPTION:Tassou'a : il est recommandé de jeûner le 9 avec Achoura\, po
- ur se distinguer (Muslim).\n9 Mouharram 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:achoura-1453-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310502
-DTEND;VALUE=DATE:20310503
-SUMMARY:Achoura
-DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
- lim). Jour où Allah sauva Moïse de Pharaon.\n10 Mouharram 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310505
-DTEND;VALUE=DATE:20310508
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Mouharram 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-2@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310604
-DTEND;VALUE=DATE:20310607
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Safar 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mawlid-1453-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310702
-DTEND;VALUE=DATE:20310703
-SUMMARY:Mawlid
-DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date 
- et la célébration font l'objet de divergences entre savants.\n12 Rabi' a
- l-awwal 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310703
-DTEND;VALUE=DATE:20310706
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' al-awwal 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-4@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310802
-DTEND;VALUE=DATE:20310805
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' ath-thani 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-5@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310901
-DTEND;VALUE=DATE:20310904
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada al-oula 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-6@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20310930
-DTEND;VALUE=DATE:20311003
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada ath-thania 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20311030
-DTEND;VALUE=DATE:20311102
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rajab 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isra-wal-mi-raj-1453-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20311113
-DTEND;VALUE=DATE:20311114
-SUMMARY:Isra wal-Mi'raj
-DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
- te n'est pas établie \; commémorée par certains.\n27 Rajab 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20311128
-DTEND;VALUE=DATE:20311201
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Cha'bane 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-cha-bane-1453-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20311130
-DTEND;VALUE=DATE:20311201
-SUMMARY:Mi-Cha'bane
-DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
- rtains. Les avis divergent sur ses mérites particuliers.\n15 Cha'bane 145
- 3
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1453-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20311216
-DTEND;VALUE=DATE:20320114
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320101
-DTEND;VALUE=DATE:20320102
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320105
-DTEND;VALUE=DATE:20320114
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320105
-DTEND;VALUE=DATE:20320106
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320107
-DTEND;VALUE=DATE:20320108
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320109
-DTEND;VALUE=DATE:20320110
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320111
-DTEND;VALUE=DATE:20320112
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1453-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320113
-DTEND;VALUE=DATE:20320114
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1453-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320114
-DTEND;VALUE=DATE:20320115
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1453-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320114
-DTEND;VALUE=DATE:20320115
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1453-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320115
-DTEND;VALUE=DATE:20320121
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320126
-DTEND;VALUE=DATE:20320129
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-11@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320224
-DTEND;VALUE=DATE:20320227
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Dhou al-qi'da 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-premiers-jours-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320313
-DTEND;VALUE=DATE:20320321
-SUMMARY:Dix premiers jours
-DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
- s de l'année pour les bonnes œuvres (Boukhari). Jeûne recommandé du 1e
- r au 9 \; on multiplie le takbir et le dhikr.\n1 Dhou al-hijja 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yawm-at-tarwiya-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320320
-DTEND;VALUE=DATE:20320321
-SUMMARY:Yawm at-Tarwiya
-DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
- tres\, jour de jeûne recommandé parmi les dix premiers jours.\n8 Dhou al
- -hijja 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jour-de-arafat-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320321
-DTEND;VALUE=DATE:20320322
-SUMMARY:Jour de Arafat
-DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
- s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
-  l'invocation.\n9 Dhou al-hijja 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-adha-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320322
-DTEND;VALUE=DATE:20320323
-SUMMARY:Aïd al-Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-adha-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320322
-DTEND;VALUE=DATE:20320323
-SUMMARY:Interdit Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-de-tachriq-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320323
-DTEND;VALUE=DATE:20320326
-SUMMARY:Jours de Tachriq
-DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
- lah » (Muslim). Jeûne interdit. Takbir après les prières.\n11 Dhou al-
- hijja 1453
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1453-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320326
-DTEND;VALUE=DATE:20320328
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n14 Dhou al-hijja 1453
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-h-girien-1454-1454-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320411
-DTEND;VALUE=DATE:20320412
-SUMMARY:Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n1 Mouharram 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tassou-a-1454-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320419
-DTEND;VALUE=DATE:20320420
-SUMMARY:Tassou'a
-DESCRIPTION:Tassou'a : il est recommandé de jeûner le 9 avec Achoura\, po
- ur se distinguer (Muslim).\n9 Mouharram 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:achoura-1454-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320420
-DTEND;VALUE=DATE:20320421
-SUMMARY:Achoura
-DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
- lim). Jour où Allah sauva Moïse de Pharaon.\n10 Mouharram 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320423
-DTEND;VALUE=DATE:20320426
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Mouharram 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-2@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320523
-DTEND;VALUE=DATE:20320526
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Safar 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mawlid-1454-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320620
-DTEND;VALUE=DATE:20320621
-SUMMARY:Mawlid
-DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date 
- et la célébration font l'objet de divergences entre savants.\n12 Rabi' a
- l-awwal 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320621
-DTEND;VALUE=DATE:20320624
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' al-awwal 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-4@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320721
-DTEND;VALUE=DATE:20320724
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' ath-thani 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-5@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320820
-DTEND;VALUE=DATE:20320823
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada al-oula 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-6@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20320918
-DTEND;VALUE=DATE:20320921
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada ath-thania 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321018
-DTEND;VALUE=DATE:20321021
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rajab 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isra-wal-mi-raj-1454-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321101
-DTEND;VALUE=DATE:20321102
-SUMMARY:Isra wal-Mi'raj
-DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
- te n'est pas établie \; commémorée par certains.\n27 Rajab 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321117
-DTEND;VALUE=DATE:20321120
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Cha'bane 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-cha-bane-1454-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321119
-DTEND;VALUE=DATE:20321120
-SUMMARY:Mi-Cha'bane
-DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
- rtains. Les avis divergent sur ses mérites particuliers.\n15 Cha'bane 145
- 4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1454-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321204
-DTEND;VALUE=DATE:20330103
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321220
-DTEND;VALUE=DATE:20321221
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321224
-DTEND;VALUE=DATE:20330103
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321224
-DTEND;VALUE=DATE:20321225
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321226
-DTEND;VALUE=DATE:20321227
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321228
-DTEND;VALUE=DATE:20321229
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20321230
-DTEND;VALUE=DATE:20321231
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1454-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330101
-DTEND;VALUE=DATE:20330102
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1454-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330103
-DTEND;VALUE=DATE:20330104
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1454-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330103
-DTEND;VALUE=DATE:20330104
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1454-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330104
-DTEND;VALUE=DATE:20330110
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330115
-DTEND;VALUE=DATE:20330118
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-11@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330213
-DTEND;VALUE=DATE:20330216
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Dhou al-qi'da 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-premiers-jours-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330303
-DTEND;VALUE=DATE:20330311
-SUMMARY:Dix premiers jours
-DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
- s de l'année pour les bonnes œuvres (Boukhari). Jeûne recommandé du 1e
- r au 9 \; on multiplie le takbir et le dhikr.\n1 Dhou al-hijja 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yawm-at-tarwiya-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330310
-DTEND;VALUE=DATE:20330311
-SUMMARY:Yawm at-Tarwiya
-DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
- tres\, jour de jeûne recommandé parmi les dix premiers jours.\n8 Dhou al
- -hijja 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jour-de-arafat-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330311
-DTEND;VALUE=DATE:20330312
-SUMMARY:Jour de Arafat
-DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
- s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
-  l'invocation.\n9 Dhou al-hijja 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-adha-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330312
-DTEND;VALUE=DATE:20330313
-SUMMARY:Aïd al-Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-adha-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330312
-DTEND;VALUE=DATE:20330313
-SUMMARY:Interdit Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-de-tachriq-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330313
-DTEND;VALUE=DATE:20330316
-SUMMARY:Jours de Tachriq
-DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
- lah » (Muslim). Jeûne interdit. Takbir après les prières.\n11 Dhou al-
- hijja 1454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1454-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330316
-DTEND;VALUE=DATE:20330318
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n14 Dhou al-hijja 1454
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-h-girien-1455-1455-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330401
-DTEND;VALUE=DATE:20330402
-SUMMARY:Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n1 Mouharram 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tassou-a-1455-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330409
-DTEND;VALUE=DATE:20330410
-SUMMARY:Tassou'a
-DESCRIPTION:Tassou'a : il est recommandé de jeûner le 9 avec Achoura\, po
- ur se distinguer (Muslim).\n9 Mouharram 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:achoura-1455-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330410
-DTEND;VALUE=DATE:20330411
-SUMMARY:Achoura
-DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
- lim). Jour où Allah sauva Moïse de Pharaon.\n10 Mouharram 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330413
-DTEND;VALUE=DATE:20330416
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Mouharram 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-2@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330512
-DTEND;VALUE=DATE:20330515
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Safar 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mawlid-1455-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330610
-DTEND;VALUE=DATE:20330611
-SUMMARY:Mawlid
-DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date 
- et la célébration font l'objet de divergences entre savants.\n12 Rabi' a
- l-awwal 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330611
-DTEND;VALUE=DATE:20330614
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' al-awwal 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-4@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330710
-DTEND;VALUE=DATE:20330713
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' ath-thani 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-5@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330809
-DTEND;VALUE=DATE:20330812
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada al-oula 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-6@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20330908
-DTEND;VALUE=DATE:20330911
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada ath-thania 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331007
-DTEND;VALUE=DATE:20331010
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rajab 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isra-wal-mi-raj-1455-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331021
-DTEND;VALUE=DATE:20331022
-SUMMARY:Isra wal-Mi'raj
-DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
- te n'est pas établie \; commémorée par certains.\n27 Rajab 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331106
-DTEND;VALUE=DATE:20331109
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Cha'bane 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-cha-bane-1455-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331108
-DTEND;VALUE=DATE:20331109
-SUMMARY:Mi-Cha'bane
-DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
- rtains. Les avis divergent sur ses mérites particuliers.\n15 Cha'bane 145
- 5
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1455-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331123
-DTEND;VALUE=DATE:20331223
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331209
-DTEND;VALUE=DATE:20331210
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331213
-DTEND;VALUE=DATE:20331223
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331213
-DTEND;VALUE=DATE:20331214
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331215
-DTEND;VALUE=DATE:20331216
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331217
-DTEND;VALUE=DATE:20331218
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331219
-DTEND;VALUE=DATE:20331220
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1455-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331221
-DTEND;VALUE=DATE:20331222
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1455-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331223
-DTEND;VALUE=DATE:20331224
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1455-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331223
-DTEND;VALUE=DATE:20331224
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1455-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20331224
-DTEND;VALUE=DATE:20331230
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340104
-DTEND;VALUE=DATE:20340107
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-11@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340203
-DTEND;VALUE=DATE:20340206
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Dhou al-qi'da 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-premiers-jours-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340220
-DTEND;VALUE=DATE:20340228
-SUMMARY:Dix premiers jours
-DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
- s de l'année pour les bonnes œuvres (Boukhari). Jeûne recommandé du 1e
- r au 9 \; on multiplie le takbir et le dhikr.\n1 Dhou al-hijja 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yawm-at-tarwiya-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340227
-DTEND;VALUE=DATE:20340228
-SUMMARY:Yawm at-Tarwiya
-DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
- tres\, jour de jeûne recommandé parmi les dix premiers jours.\n8 Dhou al
- -hijja 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jour-de-arafat-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340228
-DTEND;VALUE=DATE:20340301
-SUMMARY:Jour de Arafat
-DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
- s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
-  l'invocation.\n9 Dhou al-hijja 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-adha-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340301
-DTEND;VALUE=DATE:20340302
-SUMMARY:Aïd al-Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-adha-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340301
-DTEND;VALUE=DATE:20340302
-SUMMARY:Interdit Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-de-tachriq-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340302
-DTEND;VALUE=DATE:20340305
-SUMMARY:Jours de Tachriq
-DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
- lah » (Muslim). Jeûne interdit. Takbir après les prières.\n11 Dhou al-
- hijja 1455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1455-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340305
-DTEND;VALUE=DATE:20340307
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n14 Dhou al-hijja 1455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-h-girien-1456-1456-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340322
-DTEND;VALUE=DATE:20340323
-SUMMARY:Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n1 Mouharram 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tassou-a-1456-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340330
-DTEND;VALUE=DATE:20340331
-SUMMARY:Tassou'a
-DESCRIPTION:Tassou'a : il est recommandé de jeûner le 9 avec Achoura\, po
- ur se distinguer (Muslim).\n9 Mouharram 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:achoura-1456-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340331
-DTEND;VALUE=DATE:20340401
-SUMMARY:Achoura
-DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
- lim). Jour où Allah sauva Moïse de Pharaon.\n10 Mouharram 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340403
-DTEND;VALUE=DATE:20340406
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Mouharram 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-2@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340502
-DTEND;VALUE=DATE:20340505
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Safar 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mawlid-1456-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340530
-DTEND;VALUE=DATE:20340531
-SUMMARY:Mawlid
-DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date 
- et la célébration font l'objet de divergences entre savants.\n12 Rabi' a
- l-awwal 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340531
-DTEND;VALUE=DATE:20340603
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' al-awwal 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-4@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340630
-DTEND;VALUE=DATE:20340703
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' ath-thani 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-5@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340729
-DTEND;VALUE=DATE:20340801
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada al-oula 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-6@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340828
-DTEND;VALUE=DATE:20340831
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada ath-thania 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20340926
-DTEND;VALUE=DATE:20340929
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rajab 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isra-wal-mi-raj-1456-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341010
-DTEND;VALUE=DATE:20341011
-SUMMARY:Isra wal-Mi'raj
-DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
- te n'est pas établie \; commémorée par certains.\n27 Rajab 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341026
-DTEND;VALUE=DATE:20341029
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Cha'bane 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-cha-bane-1456-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341028
-DTEND;VALUE=DATE:20341029
-SUMMARY:Mi-Cha'bane
-DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
- rtains. Les avis divergent sur ses mérites particuliers.\n15 Cha'bane 145
- 6
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1456-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341112
-DTEND;VALUE=DATE:20341212
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341128
-DTEND;VALUE=DATE:20341129
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341202
-DTEND;VALUE=DATE:20341212
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341202
-DTEND;VALUE=DATE:20341203
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341204
-DTEND;VALUE=DATE:20341205
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341206
-DTEND;VALUE=DATE:20341207
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341208
-DTEND;VALUE=DATE:20341209
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1456-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341210
-DTEND;VALUE=DATE:20341211
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1456-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341212
-DTEND;VALUE=DATE:20341213
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1456-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341212
-DTEND;VALUE=DATE:20341213
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1456-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341213
-DTEND;VALUE=DATE:20341219
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20341224
-DTEND;VALUE=DATE:20341227
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-11@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350123
-DTEND;VALUE=DATE:20350126
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Dhou al-qi'da 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-premiers-jours-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350210
-DTEND;VALUE=DATE:20350218
-SUMMARY:Dix premiers jours
-DESCRIPTION:Les dix premiers jours de Dhou al-hijja sont les meilleurs jour
- s de l'année pour les bonnes œuvres (Boukhari). Jeûne recommandé du 1e
- r au 9 \; on multiplie le takbir et le dhikr.\n1 Dhou al-hijja 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix premiers jours
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yawm-at-tarwiya-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350217
-DTEND;VALUE=DATE:20350218
-SUMMARY:Yawm at-Tarwiya
-DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
- tres\, jour de jeûne recommandé parmi les dix premiers jours.\n8 Dhou al
- -hijja 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jour-de-arafat-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350218
-DTEND;VALUE=DATE:20350219
-SUMMARY:Jour de Arafat
-DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
- s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
-  l'invocation.\n9 Dhou al-hijja 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jour de Arafat
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-adha-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350219
-DTEND;VALUE=DATE:20350220
-SUMMARY:Aïd al-Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Adha
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-adha-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350219
-DTEND;VALUE=DATE:20350220
-SUMMARY:Interdit Adha
-DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
- ) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.
- \n10 Dhou al-hijja 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-de-tachriq-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350220
-DTEND;VALUE=DATE:20350223
-SUMMARY:Jours de Tachriq
-DESCRIPTION:Jours de Tachriq : « jours où l'on mange\, boit et évoque Al
- lah » (Muslim). Jeûne interdit. Takbir après les prières.\n11 Dhou al-
- hijja 1456
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1456-12@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350223
-DTEND;VALUE=DATE:20350225
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n14 Dhou al-hijja 1456
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-h-girien-1457-1457-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350311
-DTEND;VALUE=DATE:20350312
-SUMMARY:Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n1 Mouharram 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Nouvel an hégirien
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tassou-a-1457-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350319
-DTEND;VALUE=DATE:20350320
-SUMMARY:Tassou'a
-DESCRIPTION:Tassou'a : il est recommandé de jeûner le 9 avec Achoura\, po
- ur se distinguer (Muslim).\n9 Mouharram 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:achoura-1457-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350320
-DTEND;VALUE=DATE:20350321
-SUMMARY:Achoura
-DESCRIPTION:Le jeûne d'Achoura expie les péchés de l'année passée (Mus
- lim). Jour où Allah sauva Moïse de Pharaon.\n10 Mouharram 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Achoura
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-1@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350323
-DTEND;VALUE=DATE:20350326
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Mouharram 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-2@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350422
-DTEND;VALUE=DATE:20350425
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Safar 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mawlid-1457-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350520
-DTEND;VALUE=DATE:20350521
-SUMMARY:Mawlid
-DESCRIPTION:Naissance du Prophète ﷺ\, célébrée par certains. La date 
- et la célébration font l'objet de divergences entre savants.\n12 Rabi' a
- l-awwal 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mawlid
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-3@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350521
-DTEND;VALUE=DATE:20350524
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' al-awwal 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-4@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350619
-DTEND;VALUE=DATE:20350622
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rabi' ath-thani 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-5@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350719
-DTEND;VALUE=DATE:20350722
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada al-oula 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-6@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350817
-DTEND;VALUE=DATE:20350820
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Joumada ath-thania 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350915
-DTEND;VALUE=DATE:20350918
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Rajab 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isra-wal-mi-raj-1457-7@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20350929
-DTEND;VALUE=DATE:20350930
-SUMMARY:Isra wal-Mi'raj
-DESCRIPTION:Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exac
- te n'est pas établie \; commémorée par certains.\n27 Rajab 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Isra wal-Mi'raj
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351015
-DTEND;VALUE=DATE:20351018
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Cha'bane 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-cha-bane-1457-8@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351017
-DTEND;VALUE=DATE:20351018
-SUMMARY:Mi-Cha'bane
-DESCRIPTION:Nuit du milieu de Cha'bane (Laylat al-Bara'a)\, honorée par ce
- rtains. Les avis divergent sur ses mérites particuliers.\n15 Cha'bane 145
- 7
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Mi-Cha'bane
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-1457-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351101
-DTEND;VALUE=DATE:20351201
-SUMMARY:Ramadan
-DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
- bligatoire pour tout musulman pubère\, sain d'esprit et en capacité (mal
- ades et voyageurs rattrapent plus tard).\n1 Ramadan 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Ramadan
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bataille-de-badr-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351117
-DTEND;VALUE=DATE:20351118
-SUMMARY:Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n17 Ramadan 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dix-derni-res-nuits-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351121
-DTEND;VALUE=DATE:20351201
-SUMMARY:Dix dernières nuits
-DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
- lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
-  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
-  Ramadan 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Dix dernières nuits
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-21-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351121
-DTEND;VALUE=DATE:20351122
-SUMMARY:Nuit du 21
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n21 Ramadan 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-23-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351123
-DTEND;VALUE=DATE:20351124
-SUMMARY:Nuit du 23
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n23 Ramadan 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-25-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351125
-DTEND;VALUE=DATE:20351126
-SUMMARY:Nuit du 25
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n25 Ramadan 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:27e-nuit-laylat-al-qadr-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351127
-DTEND;VALUE=DATE:20351128
-SUMMARY:27e nuit\, Laylat al-Qadr ?
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n27 Ramadan 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 27e nuit\, Laylat al-Qadr ?
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nuit-du-29-1457-9@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351129
-DTEND;VALUE=DATE:20351130
-SUMMARY:Nuit du 29
-DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
-  On la recherche dans les nuits impaires des dix derniers jours \; chaque 
- nuit commence au coucher du soleil la veille.\n29 Ramadan 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a-d-al-fitr-1457-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351201
-DTEND;VALUE=DATE:20351202
-SUMMARY:Aïd al-Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Aïd al-Fitr
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:interdit-fitr-1457-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351201
-DTEND;VALUE=DATE:20351202
-SUMMARY:Interdit Fitr
-DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant 
- la prière de l'Aïd. Jeûner ce jour est interdit.\n1 Chawwal 1457
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6-jours-de-chawwal-1457-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351202
-DTEND;VALUE=DATE:20351208
-SUMMARY:6 jours de Chawwal
-DESCRIPTION:Jeûner six jours de Chawwal après le Ramadan équivaut au je
- ûne de toute l'année (hadith rapporté par Muslim). Ils peuvent être co
- nsécutifs ou non\, dès le 2 Chawwal.\n2 Chawwal 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : 6 jours de Chawwal
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jours-blancs-13-14-15-1457-10@calendrier-musulman
-DTSTAMP:20260101T000000
-DTSTART;VALUE=DATE:20351213
-DTEND;VALUE=DATE:20351216
-SUMMARY:Jours blancs (13\, 14\, 15)
-DESCRIPTION:Les jours blancs : jeûner trois jours par mois équivaut à je
- ûner toute l'année \; le Prophète ﷺ recommandait les 13\, 14 et 15 (N
- asa'i\, Tirmidhi).\n13 Chawwal 1457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Jours blancs (13\, 14\, 15)
+DESCRIPTION:Mi-Cha'bane
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT

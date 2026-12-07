@@ -1,0 +1,79 @@
+#!/usr/bin/env node
+/*
+ * Produit docs/relecture-textes.md : tous les textes religieux du calendrier,
+ * en français, anglais et arabe, avec leur source, pour qu'une personne de
+ * savoir puisse les vérifier. À relancer après chaque modification de js/langues.js :
+ *   node scripts/relecture.js
+ */
+"use strict";
+const fs = require("fs");
+const path = require("path");
+const L = require("../js/langues.js");
+
+// Quand l'explication s'affiche, et ce qu'elle affirme et qu'il faut vérifier.
+const ENTREES = [
+  ["ram", "Tout le mois de Ramadan", "Obligation du jeûne et ses conditions ; rattrapage pour malades et voyageurs."],
+  ["dixn", "Du 21 Ramadan à la fin du mois", "Effort redoublé et i'tikaf du Prophète ﷺ (Boukhari, Muslim) ; la 21e nuit commence au coucher du soleil le 20."],
+  ["qadr", "Nuits impaires des dix derniers jours (21, 23, 25, 27, 29)", "Sourate 97 ; recherche dans les nuits impaires ; la nuit commence la veille au soir."],
+  ["badr", "17 Ramadan", "Date de la bataille (17 Ramadan an 2) ; simple commémoration."],
+  ["fitr", "1 Chawwal", "Zakat al-fitr avant la prière ; interdiction de jeûner."],
+  ["chaw", "2 au 7 Chawwal (proposés)", "Hadith des six jours (Muslim) ; consécutifs ou non ; à partir du 2."],
+  ["dix", "1 au 8 Dhou al-hijja", "Meilleurs jours (Boukhari) ; jeûne recommandé du 1er au 9."],
+  ["tarw", "8 Dhou al-hijja", "Les pèlerins vont à Mina ; jeûne recommandé pour les autres."],
+  ["arafa", "9 Dhou al-hijja", "Expiation de deux années (Muslim) ; pour qui n'est pas pèlerin."],
+  ["adha", "10 Dhou al-hijja", "Sacrifice possible jusqu'au coucher du soleil du 13 ; interdiction de jeûner."],
+  ["tach", "11 au 13 Dhou al-hijja", "« Jours où l'on mange, boit et évoque Allah » (Muslim) ; jeûne interdit ; takbir."],
+  ["nouv", "1 Mouharram", "Pas de rite particulier ; Mouharram meilleur mois de jeûne après Ramadan (Muslim)."],
+  ["tasua", "9 Mouharram", "Jeûner le 9 avec le 10 (Muslim)."],
+  ["achoura", "10 Mouharram", "Expiation de l'année passée (Muslim) ; Moïse sauvé de Pharaon."],
+  ["bid", "13, 14 et 15 de chaque mois (sauf Ramadan et le 13 Dhou al-hijja)", "Trois jours par mois comme toute l'année ; les 13, 14, 15 (Nasa'i, Tirmidhi)."],
+  ["lj", "Chaque lundi et jeudi (hors Ramadan et jours interdits)", "Jeûne du Prophète ﷺ ; présentation des œuvres (Tirmidhi)."],
+  ["jum", "Chaque vendredi", "Obligation pour les hommes ; sourate al-Kahf ; vendredi seul déconseillé pour le jeûne."],
+  ["mawlid", "12 Rabi' al-awwal (signalé « divergence »)", "Présenté comme célébré par certains, avec divergence sur la date et la célébration."],
+  ["isra", "27 Rajab (signalé « divergence »)", "Date non établie ; commémoré par certains."],
+  ["bara", "15 Cha'bane (signalé « divergence »)", "Honorée par certains ; avis divergents sur ses mérites."]
+];
+const NOTES = [[1, "Mouharram"], [7, "Rajab"], [8, "Cha'bane"], [9, "Ramadan"], [11, "Dhou al-qi'da"], [12, "Dhou al-hijja"]];
+
+const l = [];
+l.push("# Relecture des textes religieux", "");
+l.push("Ce document rassemble toutes les explications affichées par le calendrier, dans les trois langues, pour qu'une personne de savoir (imam, enseignant, étudiant en sciences islamiques) puisse les vérifier.", "");
+l.push("Il est généré à partir de [`js/langues.js`](../js/langues.js) par `node scripts/relecture.js` : ne le modifie pas à la main, corrige le texte dans `js/langues.js` puis relance le script.", "");
+l.push("## Comment relire", "");
+l.push("Pour chaque entrée, vérifie :", "");
+l.push("1. que l'affirmation est juste et formulée selon l'avis le plus répandu ;");
+l.push("2. que la source citée (Boukhari, Muslim, Tirmidhi…) est la bonne ;");
+l.push("3. que les traductions anglaise et arabe disent la même chose que le français.", "");
+l.push("Coche « Validé » ou écris ta correction sous « Remarque », puis ouvre une issue ou une pull request avec ce fichier. Indique ton nom et ta qualité si tu le souhaites.", "");
+l.push("Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de cette relecture.", "");
+l.push("## Explications des événements", "");
+for (const [id, quand, verif] of ENTREES) {
+  const SP = { qadr: "Nuits impaires et Laylat al-Qadr", lj: "Jeûne du lundi et du jeudi" };
+  const ev = L.fr.ev[id] || [id];
+  const titre = SP[id] || (ev[1] || ev[0]).replace(/ \{y\}| \{d\}/g, "");
+  l.push(`### ${titre}`, "");
+  l.push(`**Affiché :** ${quand}`, "");
+  l.push(`**À vérifier :** ${verif}`, "");
+  l.push(`- **Français :** ${L.fr.desc[id]}`);
+  l.push(`- **English:** ${L.en.desc[id]}`);
+  l.push(`- **العربية:** ${L.ar.desc[id]}`, "");
+  l.push("- [ ] Validé", "- Remarque :", "");
+}
+l.push("## Notes sur les mois", "");
+for (const [m, nom] of NOTES) {
+  l.push(`### ${nom}`, "");
+  l.push(`- **Français :** ${L.fr.notes[m]}`, `- **English:** ${L.en.notes[m]}`, `- **العربية:** ${L.ar.notes[m]}`, "");
+  l.push("- [ ] Validé", "- Remarque :", "");
+}
+l.push("## Choix de classement", "");
+l.push("Ces choix ne sont pas des textes mais engagent aussi le contenu :", "");
+l.push("- Le Mawlid, l'Isra wal-Mi'raj et la nuit de la mi-Cha'bane sont rangés dans « Commémorations discutées », affichés avec la mention « divergence », et peuvent être masqués.");
+l.push("- Le 13 Dhou al-hijja n'est pas compté parmi les jours blancs, puisqu'il fait partie des jours de Tachriq.");
+l.push("- Les jours blancs et les lundis et jeudis ne sont pas proposés pendant le Ramadan ni les jours où le jeûne est interdit.");
+l.push("- Les six jours de Chawwal sont affichés du 2 au 7, à titre indicatif : ils peuvent être jeûnés à d'autres dates du mois.", "");
+l.push("- [ ] Validé", "- Remarque :", "");
+
+const cible = path.join(__dirname, "..", "docs", "relecture-textes.md");
+fs.mkdirSync(path.dirname(cible), { recursive: true });
+fs.writeFileSync(cible, l.join("\n"));
+console.log("docs/relecture-textes.md : " + ENTREES.length + " explications, " + NOTES.length + " notes de mois");

@@ -4,12 +4,13 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v5";
+const VERSION = "v6";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
   "index.html",
   "manifest.webmanifest",
+  "js/langues.js",
   "js/calendrier.js",
   "js/ajustements.js",
   "icones/icone-192.png",

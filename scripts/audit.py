@@ -14,6 +14,7 @@ from playwright.async_api import async_playwright
 
 URL = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8765/"
 LARGEURS = [320, 375, 390, 768, 1024, 1366]
+LANGUES = {"fr": (LARGEURS, 12), "en": ([320, 390, 1366], 6), "ar": ([320, 390, 1366], 6)}
 
 JS = r"""
 () => {
@@ -40,7 +41,7 @@ JS = r"""
   if (document.documentElement.scrollWidth > innerWidth + 1)
     out.push({type: 'débordement page', voulu: document.documentElement.scrollWidth, dispo: innerWidth});
   for (const el of document.querySelectorAll('button, a, input, select, label.sw')) {
-    if (!vis(el) || el.closest('.sheet:not(.on),[hidden],label.sw') || el.matches('p a')) continue;
+    if (!vis(el) || el.closest('.sheet:not(.on),[hidden],label.sw') || el.matches('p a, input[type=file]')) continue;
     const r = el.getBoundingClientRect();
     if (el.matches('.strip button')) continue; // frise : petites cibles assumées, doublées par la grille
     if (r.height < 32 || r.width < 32) out.push({type: 'cible petite', el: nom(el), w: Math.round(r.width), h: Math.round(r.height)});
@@ -54,8 +55,9 @@ async def main():
     erreurs = []
     async with async_playwright() as p:
         b = await p.chromium.launch()
-        for theme in ["light", "dark"]:
-            for w in LARGEURS:
+        for lang, (largeurs, nmois) in LANGUES.items():
+          for theme in (["light", "dark"] if lang == "fr" else ["light"]):
+            for w in largeurs:
                 mobile = w < 768
                 ctx = await b.new_context(viewport={"width": w, "height": 900}, color_scheme=theme,
                                           locale="fr-FR", timezone_id="Europe/Paris",
@@ -64,23 +66,23 @@ async def main():
                 pg.on("pageerror", lambda e: erreurs.append(str(e)))
                 pg.on("console", lambda m: m.type == "error" and erreurs.append(m.text))
                 await pg.goto(URL)
-                await pg.evaluate("localStorage.setItem('cm-inst-ignore', Date.now())")
+                await pg.evaluate(f"localStorage.setItem('cm-inst-ignore', Date.now()); localStorage.setItem('cm-lang', '\"{lang}\"'); localStorage.setItem('cm-jeunes', JSON.stringify({{'2026-12-7':'j','2026-12-3':'r'}}))")
                 await pg.reload()
                 await pg.wait_for_timeout(600)
 
                 async def releve(lieu):
                     for x in await pg.evaluate(JS):
                         k = json.dumps({k: v for k, v in x.items() if k not in ("voulu", "dispo", "w", "h")}, ensure_ascii=False)
-                        problemes.setdefault(k, set()).add(f"{theme} {w}px {lieu}")
+                        problemes.setdefault(k, set()).add(f"{lang} {theme} {w}px {lieu}")
 
-                vues = ["jour", "mois", "avenir"] if w < 960 else ["bureau"]
+                vues = ["jour", "mois", "jeunes", "avenir"] if w < 960 else ["bureau"]
                 for v in vues:
-                    if v in ("jour", "mois", "avenir"):
+                    if v != "bureau":
                         await pg.click(f'.tabs [data-go="{v}"]')
                     await pg.wait_for_timeout(150)
                     await releve(v)
                     if v in ("mois", "bureau"):
-                        for i in range(12):
+                        for i in range(nmois):
                             await pg.click("#nextM")
                             await pg.wait_for_timeout(60)
                             await releve(v + f" +{i+1} mois")

@@ -4,6 +4,7 @@
 process.env.TZ = "UTC";
 const assert = require("assert");
 const CM = require("../js/calendrier.js");
+const ANNONCES = require("../js/ajustements.js");
 
 const C = CM.creer();
 const h = s => { const r = C.hij(CM.parse(s)); return r.d + "/" + r.m + "/" + r.y; };
@@ -20,16 +21,43 @@ assert.strictEqual(a("2027-02-08"), "30/8", "veille décalée = 30 Cha'bane");
 assert.strictEqual(a("2027-02-09"), "1/9", "Ramadan annoncé");
 assert.strictEqual(a("2027-03-10"), "1/10", "Aïd décalé");
 
-// Jeûne interdit jamais compté comme jeûne recommandé
+// Jeûne interdit : jamais de jeûne recommandé ni de jour « à jeûner » ce jour-là
 for (let i = 0; i < 800; i++) {
   const E = C.evs(CM.add(CM.parse("2026-12-01"), i));
-  if (E.some(x => x.cat === "int")) assert.ok(!E.some(x => x.cat === "sun" || /^Jeûne (lundi|jeudi)/.test(x.t)), "jour interdit sans jeûne recommandé");
+  if (E.some(x => x.cat === "int")) {
+    assert.ok(!E.some(x => x.cat === "sun" || x.id === "lundi" || x.id === "jeudi"), "jour interdit sans jeûne recommandé");
+    assert.ok(!E.some(x => x.jeune), "jour interdit jamais marqué comme jour de jeûne");
+  }
 }
 
+// Toutes les langues ont les mêmes clés que le français
+const fr = CM.LANGUES.fr;
+for (const [code, L] of Object.entries(CM.LANGUES)) {
+  for (const bloc of ["ev", "desc", "ui", "sources", "cats", "court"]) {
+    for (const k of Object.keys(fr[bloc])) assert.ok(k in L[bloc], `${code}.${bloc}.${k} manquant`);
+  }
+  assert.strictEqual(L.mois.length, 12, code + " : 12 mois");
+  assert.strictEqual(L.ui.dows.length, 7, code + " : 7 jours");
+  const E = CM.creer({ langue: code }).evs(CM.parse("2027-05-15"));
+  assert.ok(E.some(x => x.id === "arafa" && x.t && x.desc), code + " : Arafat traduit");
+}
 
-// Fichier .ics valide
-const ics = C.ics(CM.parse("2027-01-01"), 365, {});
-assert.ok(ics.startsWith("BEGIN:VCALENDAR") && ics.trim().endsWith("END:VCALENDAR"));
-assert.ok(ics.split("\r\n").every(l => Buffer.byteLength(l) <= 75), "lignes de 75 octets maximum");
+// Chaque pays d'annonce a un nom dans chaque langue et des annonces bien formées
+for (const [pays, liste] of Object.entries(ANNONCES)) {
+  for (const L of Object.values(CM.LANGUES)) assert.ok(L.sources[pays], "nom du pays " + pays);
+  for (const x of liste) {
+    assert.ok(/^\d{4}-\d{2}$/.test(x.mois) && /^\d{4}-\d{2}-\d{2}$/.test(x.debut) && x.source, "annonce mal formée : " + JSON.stringify(x));
+  }
+}
+
+// Fichier .ics valide, UID uniques, lundis et jeudis en option
+for (const hebdo of [false, true]) {
+  const ics = C.ics(CM.parse("2027-01-01"), 365, { hebdo });
+  assert.ok(ics.startsWith("BEGIN:VCALENDAR") && ics.trim().endsWith("END:VCALENDAR"));
+  assert.ok(ics.split("\r\n").every(l => Buffer.byteLength(l) <= 75), "lignes de 75 octets maximum");
+  const uids = ics.match(/^UID:.*$/gm);
+  assert.strictEqual(new Set(uids).size, uids.length, "UID uniques" + (hebdo ? " avec lundis et jeudis" : ""));
+  assert.strictEqual(/Jeûne du lundi/.test(ics), hebdo, "lundis seulement si demandés");
+}
 
 console.log("Tous les tests passent.");
