@@ -6,7 +6,8 @@
   "license": "MIT",
   "scripts": {
     "ics": "node scripts/generer-ics.js",
-    "test": "node scripts/tests.js"
+    "test": "node scripts/tests.js",
+    "audit": "python3 scripts/audit.py"
   },
   "engines": {
     "node": ">=18"

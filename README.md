@@ -82,6 +82,7 @@ Avant d'ouvrir une pull request :
 
 ```sh
 npm test        # vérifie les dates et le format .ics
+npm run audit   # vérifie l'interface : textes coupés, débordements, erreurs (serveur local sur le port 8765 et Playwright requis)
 npm run ics     # régénère les agendas en local
 ```
 
@@ -98,6 +99,7 @@ js/calendrier.js         dates hégiriennes, événements, export .ics
 js/ajustements.js        débuts de mois annoncés
 scripts/generer-ics.js   génère les agendas du dossier ics/
 scripts/tests.js         tests
+scripts/audit.py         audit de l'interface sur plusieurs largeurs d'écran
 .github/workflows/       régénération automatique des agendas
 ics/                     agendas générés (ne pas modifier à la main)
 ```

@@ -135,7 +135,7 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .dows{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .dow{font-size:13px;color:var(--mut);padding:2px 8px 8px}
 .grid{border-top:1px solid var(--line)}
-.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:40px repeat(var(--L),24px) minmax(10px,1fr);min-height:116px;border-bottom:1px solid var(--line)}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:40px repeat(var(--L),minmax(26px,auto)) minmax(30px,1fr);min-height:120px;border-bottom:1px solid var(--line)}
 .c{grid-row:1/-1;position:relative;border:0;border-radius:10px;background:transparent;padding:6px;text-align:left;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}
 .c:hover{background:var(--soft)}
 .c .g{font-size:17px;font-weight:500;width:30px;height:30px;display:grid;place-items:center;border-radius:15px}
@@ -148,19 +148,21 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .c.t.f .g{color:#fff}
 .c.x{background:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--plum) 12%,transparent) 0 5px,transparent 5px 10px)}
 .c.sel{box-shadow:inset 0 0 0 2px var(--cob)}
-.c.lj::after{content:"";position:absolute;left:50%;bottom:7px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--heb)}
-.bar{grid-row:var(--r);align-self:center;height:22px;margin:0 3px;padding:0 8px;border-radius:7px;background:var(--c);color:light-dark(#fff,#0d1330);font-size:12.5px;font-weight:500;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;position:relative;z-index:1}
+.c .lj{position:absolute;left:5px;right:5px;bottom:5px;display:block;font-size:12px;font-weight:500;line-height:20px;padding:0 6px;border-radius:6px;background:color-mix(in srgb,var(--heb) 16%,transparent);color:color-mix(in srgb,var(--heb) 60%,var(--ink));white-space:nowrap;overflow:hidden}
+.c .lj::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--heb);margin-right:5px;vertical-align:1px}
+.bar{grid-row:var(--r);align-self:center;min-height:22px;margin:2px 3px;padding:0 8px;border-radius:7px;background:var(--c);color:light-dark(#fff,#0d1330);font-size:12.5px;font-weight:500;line-height:22px;white-space:nowrap;overflow:hidden;pointer-events:none;position:relative;z-index:1}
+.bar.w{white-space:normal;line-height:1.15;padding-top:3px;padding-bottom:3px}
 .bar.nuit{color:light-dark(#2a1c00,#0d1330)}
 .bar.d{background:color-mix(in srgb,var(--c) 14%,var(--bg));color:color-mix(in srgb,var(--c) 75%,var(--ink));box-shadow:inset 0 0 0 1.5px var(--c)}
 .bar.cl{margin-left:0;border-top-left-radius:0;border-bottom-left-radius:0}
 .bar.cr{margin-right:0;border-top-right-radius:0;border-bottom-right-radius:0}
-.bar .sh{display:none}
 .leg{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:13px;color:var(--mut)}
 .leg span{display:inline-flex;align-items:center;gap:7px}
 .leg i,.sw i{width:11px;height:11px;border-radius:3px;background:var(--c)}
 .leg i.h,.sw i.h{background:repeating-linear-gradient(-45deg,var(--plum) 0 2px,transparent 2px 4px)}
-.leg i.p{width:6px;height:6px;border-radius:50%;background:var(--heb);margin:0 2px}
-.mlist{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));column-gap:28px}
+.leg i.p{width:22px;height:12px;border-radius:4px;background:color-mix(in srgb,var(--heb) 22%,transparent);position:relative}
+.leg i.p::before{content:"";position:absolute;left:4px;top:3px;width:6px;height:6px;border-radius:50%;background:var(--heb)}
+.mlist{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));column-gap:28px}
 .mlist h3{grid-column:1/-1;font-size:18px;margin-bottom:6px}
 .mlist button{width:100%;display:grid;grid-template-columns:12px 6.6em minmax(0,1fr);gap:10px;align-items:center;min-height:44px;padding:6px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font-size:15px}
 .mlist button:hover b{text-decoration:underline;text-underline-offset:3px}
@@ -170,14 +172,14 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .mlist b{font-weight:500}
 @media(max-width:700px){
  .dow{padding:2px 0 8px;text-align:center}
- .wk{grid-template-rows:34px repeat(var(--L),20px) minmax(10px,1fr);min-height:74px}
- .c{padding:4px 2px;border-radius:8px}
- .c .g{font-size:15px;width:26px;height:26px;margin:0 auto}
- .c .hd{top:auto;bottom:4px;right:4px;font-size:10.5px}
- .c.lj::after{left:6px;margin-left:0;bottom:7px}
+ .wk{grid-template-rows:32px repeat(var(--L),minmax(22px,auto)) minmax(24px,1fr);min-height:80px}
+ .c{padding:3px 2px;border-radius:8px}
+ .c .g{font-size:15px;width:26px;height:26px}
+ .c .hd{top:7px;right:3px;font-size:11px}
+ .c .lj{left:2px;right:2px;bottom:3px;font-size:11px;line-height:17px;padding:0 3px;text-align:center}
+ .c .lj::before{display:none}
  .mn{display:none}
- .bar{height:18px;line-height:18px;font-size:11.5px;padding:0 4px;margin:0 1px;border-radius:5px;text-overflow:clip}
- .bar .lg{display:none}.bar .sh{display:inline}
+ .bar{min-height:19px;line-height:19px;font-size:11.5px;padding:0 3px;margin:1px 1px;border-radius:5px}
 }
 </style>
 <section class="view" id="v-mois" aria-labelledby="mt">
@@ -371,8 +373,26 @@ function jour(){
 }
 
 // ---- Vue Mois ----
-const COURT={"Aïd al-Fitr":"Aïd","Aïd al-Adha":"Aïd","Jour de Arafat":"Arafat","Jours blancs (13, 14, 15)":"Blancs","6 jours de Chawwal":"Chawwal","Dix premiers jours":"10 jours","Jours de Tachriq":"Tachriq","Dix dernières nuits":"21e nuit","27e nuit, Laylat al-Qadr ?":"27e nuit","Nouvel an hégirien":"Nouvel an","Isra wal-Mi'raj":"Isra","Bataille de Badr":"Badr","Yawm at-Tarwiya":"Tarwiya","Commémorations":""};
-const court=t=>COURT[t]||t.replace(/^Nuit du (\d+)$/,"$1e nuit");
+const ALT={"Ramadan":["Ramadan","Ram."],"Aïd al-Fitr":["Aïd al-Fitr","Aïd"],"Aïd al-Adha":["Aïd al-Adha","Aïd"],"Jour de Arafat":["Jour de Arafat","Arafat"],
+ "Jours blancs (13, 14, 15)":["Jours blancs (13, 14, 15)","Jours blancs","Blancs"],"6 jours de Chawwal":["6 jours de Chawwal","6 jours","6 j."],
+ "Dix premiers jours":["Dix premiers jours","10 premiers jours","10 jours","10 j."],"Dix dernières nuits":["Dix dernières nuits","10 dernières nuits","10 nuits"],
+ "27e nuit, Laylat al-Qadr ?":["27e nuit, Laylat al-Qadr ?","Laylat al-Qadr ?","27e nuit","27e"],"Nouvel an hégirien":["Nouvel an hégirien","Nouvel an"],
+ "Isra wal-Mi'raj":["Isra wal-Mi'raj","Isra"],"Bataille de Badr":["Bataille de Badr","Badr"],"Yawm at-Tarwiya":["Yawm at-Tarwiya","Tarwiya"],
+ "Jours de Tachriq":["Jours de Tachriq","Tachriq"],"Mi-Cha'bane":["Mi-Cha'bane","Mi-Cha'b."],"Tassou'a":["Tassou'a","Tass."],"Achoura":["Achoura","Ach."],"Mawlid":["Mawlid","Mawl."]};
+const alts=t=>ALT[t]||[t];
+const mesure=document.createElement("canvas").getContext("2d");
+// Choisit pour chaque libellé la forme la plus longue qui tient dans sa boîte,
+// puis une taille un peu plus petite, et sinon autorise un retour à la ligne.
+function ajuster(racine){
+ for(const el of racine.querySelectorAll("[data-l]")){
+  const L=JSON.parse(el.dataset.l);el.style.fontSize="";el.classList.remove("w");
+  const st=getComputedStyle(el),puce=el.classList.contains("lj")&&getComputedStyle(el,"::before").display!=="none"?11:0,dispo=el.clientWidth-parseFloat(st.paddingLeft)-parseFloat(st.paddingRight)-puce-1;
+  const fs=parseFloat(st.fontSize);let choix=null;
+  for(const taille of [fs,fs-1.5,fs-2.5]){for(const t of L){mesure.font=`${st.fontWeight} ${taille}px ${st.fontFamily}`;if(mesure.measureText(t).width<=dispo){choix=[t,taille];break}}if(choix)break}
+  if(choix){el.textContent=choix[0];if(choix[1]!==fs)el.style.fontSize=choix[1]+"px"}
+  else{const c=L.find(t=>t.includes(" ")&&t.split(" ").every(m=>{mesure.font=`${st.fontWeight} ${fs-1.5}px ${st.fontFamily}`;return mesure.measureText(m).width<=dispo}));el.textContent=c||L[L.length-1];el.style.fontSize=(fs-(c?1.5:2.5))+"px";el.classList.add("w")}
+ }
+}
 const FD=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"short"});
 const plage=(a,b)=>{const fa=FD.format(a).replace(".",""),fb=FD.format(b).replace(".","");if(key(a)===key(b))return fa;return a.getMonth()===b.getMonth()?a.getDate()+"–"+fb:fa+" – "+fb};
 $("dows").innerHTML=["lun.","mar.","mer.","jeu.","ven.","sam.","dim."].map(x=>`<div class="dow">${x}</div>`).join("");
@@ -386,29 +406,34 @@ function mois(){
  $("notes").hidden=!ms.length;
  const start=add(first,-((first.getDay()+6)%7)),nW=Math.ceil((days(start,last)+1)/7);
  const G=C.groups(start,nW*7,on).filter(g=>!(g.x.cat==="int"&&g.x.minor));
+ const GB=G.filter(g=>g.x.grille);
  let h="";
  for(let w=0;w<nW;w++){
   const ws=add(start,w*7),we=add(ws,6);
-  const segs=G.filter(g=>g.end>=ws&&g.start<=we).map(g=>({g,a:Math.max(0,days(ws,g.start)),b:Math.min(6,days(ws,g.end))}))
+  const segs=GB.filter(g=>g.end>=ws&&g.start<=we).map(g=>({g,a:Math.max(0,days(ws,g.start)),b:Math.min(6,days(ws,g.end))}))
    .sort((p,q)=>(q.b-q.a)-(p.b-p.a)||p.a-q.a);
   const lanes=[];
   for(const sg of segs){let l=0;while(lanes[l]&&lanes[l].some(t=>!(sg.b<t.a||sg.a>t.b)))l++;(lanes[l]=lanes[l]||[]).push(sg);sg.l=l}
   let cells="",bars="";
   for(let d=0;d<7;d++){
    const dt=add(ws,d),hd=C.hij(dt),E=C.evs(dt,on);
-   const cls=["c",dt.getMonth()!==mo?"o":"",isT(dt)?"t":"",key(dt)===key(sel)?"sel":"",E.some(x=>x.cat==="int")?"x":"",E.some(x=>x.cat==="fete")?"f":"",E.some(x=>x.cat==="heb"&&/^Jeûne/.test(x.t))?"lj":""].filter(Boolean).join(" ");
+   const cls=["c",dt.getMonth()!==mo?"o":"",isT(dt)?"t":"",key(dt)===key(sel)?"sel":"",E.some(x=>x.cat==="int")?"x":"",E.some(x=>x.cat==="fete")?"f":""].filter(Boolean).join(" ");
+   const lj=E.find(x=>x.cat==="heb"&&/^Jeûne/.test(x.t)),jj=lj?(lj.t.endsWith("lundi")?"lundi":"jeudi"):"";
    const lab=FL.format(dt)+", "+hs(hd)+(E.length?". "+E.map(x=>x.t).join(", "):"");
-   cells+=`<button class="${cls}" style="grid-column:${d+1}" data-d="${key(dt)}" aria-label="${esc(lab)}"><span class="g num">${dt.getDate()}</span><span class="hd num${hd.d===1?" m1":""}">${hd.d}${hd.d===1?'<span class="mn"> '+HM[hd.m-1].split(" ")[0]+"</span>":""}</span></button>`;
+   cells+=`<button class="${cls}" style="grid-column:${d+1}" data-d="${key(dt)}" aria-label="${esc(lab)}"><span class="g num">${dt.getDate()}</span><span class="hd num${hd.d===1?" m1":""}">${hd.d}${hd.d===1?'<span class="mn"> '+HM[hd.m-1].split(" ")[0]+"</span>":""}</span>${lj?`<span class="lj" data-l='${JSON.stringify(["Jeûne du "+jj,"Jeûne "+jj,"Jeûne"])}'>Jeûne</span>`:""}</button>`;
   }
   for(const sg of segs){const g=sg.g;
-   bars+=`<div class="bar ${g.x.cat}${g.x.disc?" d":""}${g.start<ws?" cl":""}${g.end>we?" cr":""}" style="grid-column:${sg.a+1}/span ${sg.b-sg.a+1};--r:${sg.l+2};--c:var(--${g.x.cat})" aria-hidden="true"><span class="lg">${g.x.gt}</span><span class="sh">${court(g.x.gt)}</span></div>`}
+   bars+=`<div class="bar ${g.x.cat}${g.x.disc?" d":""}${g.start<ws?" cl":""}${g.end>we?" cr":""}" style="grid-column:${sg.a+1}/span ${sg.b-sg.a+1};--r:${sg.l+2};--c:var(--${g.x.cat})" aria-hidden="true" title="${esc(g.x.gt)}" data-l='${esc(JSON.stringify(alts(g.x.gt)))}'>${g.x.gt}</div>`}
   h+=`<div class="wk" style="--L:${Math.max(1,lanes.length)}">${cells}${bars}</div>`;
  }
  $("grid").innerHTML=h;
+ ajuster($("grid"));
  const ML=G.filter(g=>g.end>=first&&g.start<=last);
  $("mlist").innerHTML=ML.length?`<h3>Ce mois-ci</h3>`+ML.map(g=>`<li><button data-d="${key(g.start<first?first:g.start)}"><i class="${g.x.disc?"d":""}" style="--c:var(--${g.x.cat})"></i><span class="num">${plage(g.start,g.end)}</span><b>${g.x.gt}</b></button></li>`).join(""):`<h3>Ce mois-ci</h3><li class="foot" style="margin:0">Pas d'événement ce mois-ci avec ces réglages.</li>`;
 }
-$("leg").innerHTML=[["ram","Ramadan"],["fete","Fête"],["sun","Jeûne recommandé"],["int","Jeûne interdit",1],["nuit","Nuit ou occasion"]].map(([k,n,hh])=>`<span><i class="${hh?"h":""}" style="--c:var(--${k})"></i>${n}</span>`).join("")+`<span><i class="p"></i>Jeûne du lundi ou du jeudi</span>`;
+$("leg").innerHTML=[["ram","Ramadan"],["fete","Fête"],["sun","Jeûne recommandé"],["int","Jeûne interdit",1],["nuit","Nuit ou occasion"]].map(([k,n,hh])=>`<span><i class="${hh?"h":""}" style="--c:var(--${k})"></i>${n}</span>`).join("")+`<span><i class="p"></i>Jeûne du lundi et du jeudi</span>`;
+const roGrille=new ResizeObserver(()=>ajuster($("grid")));roGrille.observe($("grid"));
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ajuster($("grid")));
 
 // ---- Vue À venir ----
 function avenir(){

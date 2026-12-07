@@ -53,8 +53,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20250321
-DTEND;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250330
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1446-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20250321
+DTEND;VALUE=DATE:20250322
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1446
@@ -378,8 +390,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260320
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1447-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1447
@@ -703,8 +727,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270309
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1448-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1448
@@ -1028,8 +1064,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20280217
-DTEND;VALUE=DATE:20280218
+DTEND;VALUE=DATE:20280226
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1449-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20280217
+DTEND;VALUE=DATE:20280218
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1449
@@ -1353,8 +1401,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20290205
-DTEND;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290214
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1450-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20290205
+DTEND;VALUE=DATE:20290206
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1450
@@ -1678,8 +1738,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1451-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20300125
-DTEND;VALUE=DATE:20300126
+DTEND;VALUE=DATE:20300204
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1451
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1451-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20300125
+DTEND;VALUE=DATE:20300126
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1451
@@ -2003,8 +2075,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1452-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20310115
-DTEND;VALUE=DATE:20310116
+DTEND;VALUE=DATE:20310124
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1452-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20310115
+DTEND;VALUE=DATE:20310116
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1452
@@ -2328,8 +2412,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1453-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20320105
-DTEND;VALUE=DATE:20320106
+DTEND;VALUE=DATE:20320114
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1453
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1453-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20320105
+DTEND;VALUE=DATE:20320106
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1453
@@ -2653,8 +2749,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1454-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20321224
-DTEND;VALUE=DATE:20321225
+DTEND;VALUE=DATE:20330103
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1454
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1454-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20321224
+DTEND;VALUE=DATE:20321225
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1454
@@ -2978,8 +3086,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1455-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20331213
-DTEND;VALUE=DATE:20331214
+DTEND;VALUE=DATE:20331223
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1455-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20331213
+DTEND;VALUE=DATE:20331214
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1455
@@ -3303,8 +3423,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1456-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20341202
-DTEND;VALUE=DATE:20341203
+DTEND;VALUE=DATE:20341212
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1456-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20341202
+DTEND;VALUE=DATE:20341203
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1456
@@ -3628,8 +3760,20 @@ BEGIN:VEVENT
 UID:dix-derni-res-nuits-1457-9@calendrier-musulman
 DTSTAMP:20260101T000000
 DTSTART;VALUE=DATE:20351121
-DTEND;VALUE=DATE:20351122
+DTEND;VALUE=DATE:20351201
 SUMMARY:Dix dernières nuits
+DESCRIPTION:Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoub
+ lait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée
+  (Boukhari\, Muslim). La 21e nuit commence au coucher du soleil le 20.\n21
+  Ramadan 1457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nuit-du-21-1457-9@calendrier-musulman
+DTSTAMP:20260101T000000
+DTSTART;VALUE=DATE:20351121
+DTEND;VALUE=DATE:20351122
+SUMMARY:Nuit du 21
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n21 Ramadan 1457

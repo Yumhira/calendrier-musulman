@@ -19,6 +19,7 @@
 
   const D = {
     ram: "4e pilier de l'islam. Jeûne de l'aube au coucher du soleil, obligatoire pour tout musulman pubère, sain d'esprit et en capacité (malades et voyageurs rattrapent plus tard).",
+    dixn: "Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoublait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée (Boukhari, Muslim). La 21e nuit commence au coucher du soleil le 20.",
     qadr: "Laylat al-Qadr est « meilleure que mille mois » (sourate 97). On la recherche dans les nuits impaires des dix derniers jours ; chaque nuit commence au coucher du soleil la veille.",
     badr: "Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple commémoration, sans rite particulier.",
     fitr: "Fête de la rupture du jeûne. La zakat al-fitr se verse avant la prière de l'Aïd. Jeûner ce jour est interdit.",
@@ -109,13 +110,14 @@
       const h = hij(dt), m = h.m, d = h.d, wd = dt.getDay(), L = [];
       const e = (cat, t, desc, op = {}) => L.push({
         cat, t, desc, g: (op.g || t) + "|" + h.y + "|" + m, gt: (op.g || t).replace(/ \d{4}$/, ""),
-        major: !!op.major, minor: !!op.minor, disc: !!op.disc
+        major: !!op.major, minor: !!op.minor, disc: !!op.disc, grille: op.grille !== false
       });
       if (m === 9) {
-        e("ram", "Ramadan · jour " + d, D.ram, { g: "Ramadan " + h.y, major: true });
+        e("ram", "Ramadan, jour " + d, D.ram, { g: "Ramadan " + h.y, major: true });
+        if (d >= 21) e("nuit", "Dix dernières nuits", D.dixn, { g: "Dix dernières nuits", major: d === 21 });
         if ([21, 23, 25, 27, 29].includes(d)) e("nuit", d === 27 ? "27e nuit, Laylat al-Qadr ?" : "Nuit impaire du " + d, D.qadr,
-          { g: d === 21 ? "Dix dernières nuits" : d === 27 ? "27e nuit, Laylat al-Qadr ?" : "Nuit du " + d, minor: d !== 21 && d !== 27 });
-        if (d === 17) e("nuit", "Bataille de Badr", D.badr, { minor: true });
+          { g: d === 27 ? "27e nuit, Laylat al-Qadr ?" : "Nuit du " + d, minor: d !== 27, grille: d === 27 });
+        if (d === 17) e("nuit", "Bataille de Badr", D.badr, { minor: true, grille: false });
       }
       if (m === 10) {
         if (d === 1) { e("fete", "Aïd al-Fitr", D.fitr, { major: true }); e("int", "Jeûne interdit", D.fitr, { g: "Interdit Fitr", minor: true }); }
@@ -123,7 +125,7 @@
       }
       if (m === 12) {
         if (d <= 8) e("sun", "Dix premiers jours", D.dix);
-        if (d === 8) e("sun", "Yawm at-Tarwiya", D.tarw, { minor: true });
+        if (d === 8) e("sun", "Yawm at-Tarwiya", D.tarw, { minor: true, grille: false });
         if (d === 9) e("sun", "Jour de Arafat", D.arafa, { major: true });
         if (d === 10) { e("fete", "Aïd al-Adha", D.adha, { major: true }); e("int", "Jeûne interdit", D.adha, { g: "Interdit Adha", minor: true }); }
         if (d >= 11 && d <= 13) e("int", "Jours de Tachriq", D.tach);
