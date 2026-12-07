@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Calendrier musulman : fêtes, jours de jeûne obligatoires et recommandés, horaires de prière de ta ville.">
+<meta name="description" content="Calendrier musulman : dates hégiriennes, fêtes, jours de jeûne obligatoires et recommandés.">
 <title>Calendrier musulman</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -17,10 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday companion, calm, opened several times a day
+/* VOICE everyday companion, calm, opened to know where we are in the lunar month
    IDEA Iznik tilework: cobalt, turquoise and tomato red on white glaze
-   PICTURE the sun's path across today, the six prayers placed at their true hour, now marked on it
-   COLOUR white ground, cobalt ink-blue lead, turquoise and tomato as working colours, saffron for nights
+   PICTURE tonight's moon drawn large at its true phase, over a strip of the whole lunar month with its important days
+   COLOUR white ground, cobalt lead, turquoise and tomato as working colours, saffron for the moon and nights
    TYPE Readex Pro alone, built for Latin and Arabic together
    LAYOUT phone: one view at a time with a bottom tab bar; desktop: day column beside month column */
 :root{color-scheme:light dark;
@@ -48,23 +48,18 @@ button{cursor:pointer}
 
 <style>
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
-.top>div{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.top>div{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:10px;min-height:40px}
 .brand{display:flex;align-items:center;gap:9px;font-weight:600;font-size:17px;margin-right:auto;white-space:nowrap}
 .brand svg{width:26px;height:26px;color:var(--cob);flex:none}
-.pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px 0 11px;border-radius:20px;border:1px solid var(--line);background:var(--raise);font-size:15px;font-weight:500;white-space:nowrap}
-.pill svg{width:17px;height:17px;color:var(--cob);flex:none}
-.pill:hover{border-color:var(--mut)}
-.pill.cob{background:var(--cob);border-color:var(--cob);color:#fff}
-.pill.cob svg{color:#fff}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px 0 12px;border-radius:20px;border:1px solid var(--cob);background:var(--cob);color:#fff;font-size:15px;font-weight:500;white-space:nowrap}
+.pill svg{width:17px;height:17px;flex:none}
 .ico{width:40px;height:40px;border-radius:20px;border:1px solid var(--line);background:var(--raise);display:grid;place-items:center;flex:none}
 .ico svg{width:20px;height:20px}
 @media(max-width:959px){#regTop{display:none}}
-@media(max-width:440px){.brand span{display:none}}
 </style>
 <header class="top"><div>
  <div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="18" height="18" rx="1.5"/><rect x="7" y="7" width="18" height="18" rx="1.5" transform="rotate(45 16 16)"/><circle cx="16" cy="16" r="3.2" fill="currentColor" stroke="none"/></svg><span>Calendrier musulman</span></div>
- <button class="pill cob" id="instBtn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Installer</button>
- <button class="pill" id="lieuBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="lieuNom">Paris</span></button>
+ <button class="pill" id="instBtn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Installer</button>
  <button class="ico" id="regTop" aria-label="Réglages" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
 </div></header>
 
@@ -82,30 +77,25 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 <main class="app">
 
 <style>
-.jdate{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;color:var(--mut);font-size:15px;margin:0 0 14px}
+.hero{position:relative}
+.jdate{margin:0 0 10px;color:var(--mut);font-size:15px}
 .jdate b{color:var(--ink);font-weight:500}
-.jdate .moon{width:18px;height:18px;vertical-align:-4px;margin-right:2px}
-.jdate .ar{font-size:16px}
-.big{font-size:clamp(34px,8.5vw,46px);font-weight:600}
-.big .p{color:var(--cob)}
-.bsub{margin:8px 0 0;color:var(--mut);font-size:16px}
-.back{margin-top:12px;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--raise);font-size:14px;font-weight:500}
-.arc{position:relative;height:150px;margin:18px -4px 8px}
-.arc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.arc text{font-size:13px;font-weight:500;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}
-.prs{list-style:none;margin:0;padding:0}
-.prs li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:46px;border-bottom:1px solid var(--line);font-size:16px}
-.prs li:last-child{border-bottom:0}
-.prs i{width:10px;height:10px;border-radius:50%;border:2px solid var(--mut)}
-.prs .t{font-size:18px;font-weight:500;text-align:right}
-.prs .w{font-size:13px;margin-left:8px;font-weight:400}
-.prs li.past{color:var(--mut)}
-.prs li.past i{background:var(--mut);border-color:var(--mut)}
-.prs li.nx{color:var(--cob)}
-.prs li.nx i{background:var(--cob);border-color:var(--cob);box-shadow:0 0 0 4px color-mix(in srgb,var(--cob) 18%,transparent)}
-.prs li.nx .t{font-weight:600}
-.prs small{display:block;font-size:13px;color:var(--ram);margin-top:-2px}
-.evs{margin-top:22px;display:grid;gap:10px}
+.big{font-size:clamp(26px,7vw,32px);font-weight:600;line-height:1.1;hyphens:none}
+.big .n{color:var(--cob);display:block;font-size:clamp(88px,24vw,112px);line-height:.9;letter-spacing:-.05em;margin-bottom:6px}
+.big .y{color:var(--mut);font-weight:400}
+.hero .ar{display:block;margin-top:8px;font-size:21px;color:var(--mut);text-align:left}
+.moon{position:absolute;top:0;right:0;width:clamp(80px,22vw,100px);aspect-ratio:1}
+.moon svg{width:100%;height:100%;display:block}
+.back{margin-top:14px;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--raise);font-size:14px;font-weight:500}
+.strip{margin:26px 0 6px}
+.strip .bar{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;height:40px}
+.strip button{border:0;border-radius:5px;padding:0;background:var(--soft);position:relative}
+.strip button.ev{background:var(--c)}
+.strip button.x{background:repeating-linear-gradient(-45deg,var(--plum) 0 2px,color-mix(in srgb,var(--plum) 25%,var(--bg)) 2px 5px)}
+.strip button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.strip button.td::after{content:"";position:absolute;left:50%;bottom:-9px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--ink)}
+.strip .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:12px}
+.evs{margin-top:20px;display:grid;gap:10px}
 .ev{padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--c) 9%,var(--bg))}
 .ev h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:color-mix(in srgb,var(--c) 75%,var(--ink))}
 .ev h3 em{font-style:normal;font-size:12px;font-weight:500;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:0 6px;background:var(--bg)}
@@ -120,11 +110,15 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 </style>
 <section class="view" id="v-jour" aria-labelledby="big">
  <p class="jdate" id="jdate"></p>
- <h1 class="big" id="big"></h1>
- <p class="bsub" id="bsub"></p>
+ <div class="hero">
+  <div><h1 class="big" id="big"></h1><span class="ar" id="jar"></span></div>
+  <div class="moon" id="moon"></div>
+ </div>
  <button class="back" id="back" hidden>Revenir à aujourd'hui</button>
- <div class="arc"><svg id="arc" role="img" aria-label="Course du soleil et heures de prière"></svg></div>
- <ol class="prs" id="prs"></ol>
+ <div class="strip" aria-label="Jours du mois lunaire">
+  <div class="bar" id="strip"></div>
+  <div class="ax"><span id="sa"></span><span id="sb"></span></div>
+ </div>
  <div class="evs" id="evs"></div>
  <button class="cd" id="cd" hidden></button>
 </section>
@@ -189,7 +183,7 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 <section class="view" id="v-avenir" aria-labelledby="at">
  <h2 id="at">À venir</h2>
  <ol class="up" id="up"></ol>
- <p class="foot">Dates calculées avec le calendrier Umm al-Qura et corrigées par les annonces enregistrées dans le projet. Horaires de prière calculés, donnés à titre indicatif : ta mosquée fait foi.</p>
+ <p class="foot">Dates calculées avec le calendrier Umm al-Qura et corrigées par les annonces enregistrées dans le projet. Selon l'observation du croissant dans ton pays, un début de mois peut changer d'un jour : réglable dans les réglages.</p>
 </section>
 </main>
 
@@ -201,7 +195,7 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 @media(min-width:960px){.tabs{display:none}}
 </style>
 <nav class="tabs" aria-label="Vues">
- <button data-go="jour" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 17h18"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M12 5v2M5.6 8.6l1.4 1.4M18.4 8.6 17 10"/></svg>Jour</button>
+ <button data-go="jour" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Jour</button>
  <button data-go="mois"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Mois</button>
  <button data-go="avenir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/></svg>À venir</button>
  <button data-go="reg" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Réglages</button>
@@ -223,16 +217,6 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .grp p{margin:6px 0 0;font-size:14px;color:var(--mut)}
 .lab{display:block;font-size:14px;color:var(--mut);margin:12px 0 6px}
 .in,.sel{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--raise);padding:8px 12px;font-size:16px}
-.cur{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--cob) 8%,var(--bg))}
-.cur svg{flex:none}
-.cur b{font-weight:600}
-.cur span{color:var(--mut);font-size:14px}
-.res{list-style:none;margin:8px 0 0;padding:0;max-height:220px;overflow-y:auto;border:1px solid var(--line);border-radius:12px}
-.res button{width:100%;text-align:left;min-height:46px;padding:8px 14px;border:0;border-bottom:1px solid var(--line);background:var(--raise)}
-.res li:last-child button{border-bottom:0}
-.res button:hover,.res button[aria-current=true]{background:var(--soft)}
-.res small{color:var(--mut);margin-left:6px}
-.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;align-items:end}
 .btn{min-height:46px;padding:0 18px;border-radius:23px;border:0;background:var(--cob);color:#fff;font-weight:500;font-size:15px;white-space:nowrap}
 .btn.g{background:var(--raise);color:var(--ink);border:1px solid var(--line)}
@@ -249,38 +233,13 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .seg button[aria-pressed=true]{background:var(--raise);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
 .url{display:flex;gap:8px;margin-top:10px}
 .url input{flex:1;font-size:14px}
-details summary{cursor:pointer;margin-top:12px;font-size:15px;color:var(--cob);font-weight:500}
 .sb a{color:var(--cob)}
-@media(max-width:420px){.row3{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+@media(max-width:420px){.row2{grid-template-columns:1fr}}
 </style>
 <div class="scrim" id="scrim"></div>
 <div class="sheet" id="reg" role="dialog" aria-modal="true" aria-labelledby="regT">
  <div class="sh"><h2 id="regT">Réglages</h2><button class="ico" id="regX" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
  <div class="sb">
-  <div class="grp">
-   <h3>Ville</h3>
-   <div class="cur"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--cob)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b id="curNom"></b><br><span id="curDet"></span></div></div>
-   <label class="lab" for="q">Changer de ville</label>
-   <input class="in" id="q" type="search" autocomplete="off" placeholder="Paris, Casablanca, Montréal…">
-   <ul class="res" id="res"></ul>
-   <div class="acts"><button class="btn g" id="geo">Utiliser ma position</button></div>
-   <p class="msg" id="msg" aria-live="polite"></p>
-   <details><summary>Saisir des coordonnées</summary>
-    <div class="row3">
-     <div><label class="lab" for="lat">Latitude</label><input class="in" id="lat" inputmode="decimal"></div>
-     <div><label class="lab" for="lng">Longitude</label><input class="in" id="lng" inputmode="decimal"></div>
-     <div><label class="lab" for="tz">Fuseau</label><select class="sel" id="tz"></select></div>
-    </div>
-    <div class="acts"><button class="btn g" id="cust">Utiliser ces coordonnées</button></div>
-   </details>
-  </div>
-  <div class="grp">
-   <h3>Horaires de prière</h3>
-   <label class="lab" for="meth">Méthode de calcul</label>
-   <select class="sel" id="meth"></select>
-   <label class="lab" for="asr">Heure du Asr</label>
-   <select class="sel" id="asr"><option value="1">Majorité des écoles (ombre × 1)</option><option value="2">École hanafite (ombre × 2)</option></select>
-  </div>
   <div class="grp">
    <h3>Début des mois</h3>
    <div class="seg" id="adj" role="group" aria-label="Décalage des dates hégiriennes"><button data-a="-1">Un jour avant</button><button data-a="0">Calcul</button><button data-a="1">Un jour après</button></div>
@@ -327,16 +286,13 @@ details summary{cursor:pointer;margin-top:12px;font-size:15px;color:var(--cob);f
 </div>
 
 <script src="js/calendrier.js"></script>
-<script src="js/priere.js"></script>
-<script src="js/villes.js"></script>
 <script src="js/ajustements.js"></script>
 <script>
 {
-const {HM,HA,CATS,NOTES,add,key,days,parse}=CM, P=CM_PRIERE;
+const {HM,HA,CATS,NOTES,add,key,days,parse}=CM;
 const LS={get(k,d){try{const v=localStorage.getItem("cm-"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("cm-"+k,JSON.stringify(v))}catch(e){}}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const SITE="https://yumhira.github.io/calendrier-musulman/";
 
 let on=LS.get("on",{ram:1,fete:1,sun:1,int:1,nuit:1,heb:1,disc:1});
@@ -346,95 +302,47 @@ let T0=midi(new Date());
 let view=new Date(T0.getFullYear(),T0.getMonth(),1,12),sel=new Date(T0);
 let C=CM.creer({adj,ajustements:CM_AJUSTEMENTS});
 
-// ---- Lieu ----
-const myTz=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return "Europe/Paris"}})();
-const V=CM_VILLES.map(v=>({nom:v[0],pays:v[1],lat:v[2],lng:v[3],tz:v[4],meth:v[5]}));
-const methDe=tz=>(V.find(v=>v.tz===tz)||{meth:"mwl"}).meth;
-let lieu=LS.get("lieu",null);
-if(!lieu||typeof lieu.lat!=="number"){const v=V.find(v=>v.tz===myTz)||V[0];lieu={nom:v.nom,pays:v.pays,lat:v.lat,lng:v.lng,tz:v.tz}}
-let meth=LS.get("meth",null)||methDe(lieu.tz);
-if(!P.METHODES[meth])meth="mwl";
-let asr=LS.get("asr",1);
-const hor=d=>{try{return P.horaires(d,lieu,meth,asr)}catch(e){return null}};
-
-// ---- Formats ----
 const FM=new Intl.DateTimeFormat("fr-FR",{month:"long",year:"numeric"});
 const FL=new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 const FJ=new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long"});
+const FC=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"short"});
 const FMo=new Intl.DateTimeFormat("fr-FR",{month:"short"});
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 const hs=h=>h.d+" "+HM[h.m-1]+" "+h.y;
 const isT=d=>key(d)===key(T0);
-const duree=h=>{const m=Math.max(1,Math.round(h*60));return m<60?m+" min":Math.floor(m/60)+" h"+(m%60?" "+String(m%60).padStart(2,"0"):"")};
-const NOMS={fajr:"Fajr",chourouq:"Chourouq",dhohr:"Dhohr",asr:"Asr",maghrib:"Maghrib",icha:"Icha"};
+const PRIO=["fete","int","ram","sun","nuit"];
 
+// ---- Lune ----
 function lune(h){
- const ph=((h.d-1)+.5)/29.53,r=9,c=10,k=Math.cos(ph*2*Math.PI),rx=Math.abs(k)*r,wax=ph<.5,gib=k<0;
+ const ph=((h.d-1)+.5)/29.53,r=46,c=50,k=Math.cos(ph*2*Math.PI),rx=Math.abs(k)*r,wax=ph<.5,gib=k<0;
  const p=`M${c} ${c-r}A${r} ${r} 0 0 1 ${c} ${c+r}A${rx} ${r} 0 0 ${gib?1:0} ${c} ${c-r}Z`;
- return `<svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--soft)" stroke="var(--line)"/><path d="${p}" fill="var(--saf)" transform="${wax?"":"translate(20 0) scale(-1 1)"}"/></svg>`;
+ return `<svg viewBox="0 0 100 100" role="img" aria-label="Phase de la lune"><defs><radialGradient id="lg" cx=".4" cy=".35" r=".75"><stop offset="0" style="stop-color:#fff4d6"/><stop offset="1" style="stop-color:#f0bd4f"/></radialGradient></defs><circle cx="50" cy="50" r="${r}" style="fill:color-mix(in srgb,var(--cob) 14%,var(--bg))"/><path d="${p}" fill="url(#lg)" transform="${wax?"":"translate(100 0) scale(-1 1)"}"/></svg>`;
 }
 
 // ---- Vue Jour ----
-function nowH(){const n=new Date();return n.getHours()+n.getMinutes()/60+n.getSeconds()/3600}
-function prochaine(r){
- const h=nowH();
- for(const k of ["fajr","dhohr","asr","maghrib","icha"])if(r[k]>h)return{k,t:r[k],dans:r[k]-h};
- const r2=hor(add(T0,1));return r2?{k:"fajr",t:r2.fajr,dans:r2.fajr+24-h,demain:true}:null;
-}
-let arcData=null;
 function jour(){
- const h=C.hij(sel),r=hor(sel),aujourd=isT(sel),ram=h.m===9;
- $("jdate").innerHTML=`<b>${cap(FJ.format(sel))}</b><span>${lune(h)}${hs(h)}</span><span class="ar">${h.d} ${HA[h.m-1]}</span>`;
+ const h=C.hij(sel),aujourd=isT(sel);
+ $("jdate").innerHTML=`<b>${cap(FL.format(sel))}</b>`;
+ $("big").innerHTML=`<span class="n num">${h.d}</span><span style="white-space:nowrap">${HM[h.m-1]}</span> <span class="y num">${h.y}</span>`;
+ $("jar").textContent=h.d+" "+HA[h.m-1]+" "+h.y;
+ $("moon").innerHTML=lune(h);
  $("back").hidden=aujourd;
- const nx=aujourd&&r?prochaine(r):null;
- if(nx){
-  $("big").innerHTML=`<span class="p">${NOMS[nx.k]}</span> dans ${duree(nx.dans)}`;
-  $("bsub").textContent=(nx.demain?"Demain à ":"À ")+P.hhmm(nx.t)+", "+lieu.nom;
- }else{
-  $("big").textContent=aujourd?"Aujourd'hui":cap(FJ.format(sel));
-  $("bsub").textContent="Horaires de prière, "+lieu.nom;
- }
- if(r){
-  const hn=aujourd?nowH():-1;
-  $("prs").innerHTML=P.NOMS.map(([k,n])=>{
-   const isn=nx&&!nx.demain&&nx.k===k,past=aujourd&&r[k]<=hn&&!isn;
-   const sub=ram&&k==="fajr"?"<small>Fin du souhour</small>":ram&&k==="maghrib"?"<small>Rupture du jeûne</small>":"";
-   return `<li class="${past?"past":""}${isn?" nx":""}"><i></i><span>${n}${sub}</span><span class="t num">${P.hhmm(r[k])}${isn?`<span class="w">dans ${duree(nx.dans)}</span>`:""}</span></li>`}).join("");
- }else $("prs").innerHTML="";
- arcData={r,aujourd,nx};drawArc();
+ // frise du mois lunaire
+ const d1=add(sel,-(h.d-1));let n=0;while(n<30){const x=C.hij(add(d1,n));if(x.m!==h.m)break;n++}
+ let s="";
+ for(let i=0;i<n;i++){const dt=add(d1,i),E=C.evs(dt,on),cat=PRIO.find(c=>E.some(e=>e.cat===c));
+  const lab=(i+1)+" "+HM[h.m-1]+", "+FL.format(dt)+(E.length?". "+E.map(e=>e.t).join(", "):"");
+  s+=`<button data-d="${key(dt)}" class="${cat?(cat==="int"?"x":"ev"):""}${key(dt)===key(sel)?" cur":""}${isT(dt)?" td":""}" ${cat&&cat!=="int"?`style="--c:var(--${cat})"`:""} aria-label="${esc(lab)}"></button>`}
+ $("strip").innerHTML=s;
+ $("sa").textContent="1er, "+FC.format(d1).replace(".","");
+ $("sb").textContent=n+"e, "+FC.format(add(d1,n-1)).replace(".","");
  const E=C.evs(sel,on);
  $("evs").innerHTML=E.length?E.map(x=>`<div class="ev" style="--c:var(--${x.cat})"><h3>${x.t}${x.disc?"<em>divergence</em>":""}</h3><p>${x.desc}</p></div>`).join(""):`<div class="ev n"><p>Pas d'événement particulier ce jour.${NOTES[h.m]?" "+HM[h.m-1]+" : "+NOTES[h.m]+".":""}</p></div>`;
  const g=aujourd?C.groups(T0,420,on).find(g=>g.x.major&&days(T0,g.start)>0):null;
- if(g){const n=days(T0,g.start);$("cd").hidden=false;$("cd").dataset.d=key(g.start);
-  $("cd").innerHTML=`<div><b>${g.x.gt}</b><span>${cap(FJ.format(g.start))}</span></div><strong class="num">${n}<small>jour${n>1?"s":""}</small></strong>`}
+ if(g){const k=days(T0,g.start);$("cd").hidden=false;$("cd").dataset.d=key(g.start);
+  $("cd").innerHTML=`<div><b>${g.x.gt}</b><span>${cap(FJ.format(g.start))}</span></div><strong class="num">${k}<small>jour${k>1?"s":""}</small></strong>`}
  else $("cd").hidden=true;
 }
-
-function drawArc(){
- const s=$("arc"),W=s.clientWidth,H=s.clientHeight;if(!W||!arcData||!arcData.r){s.innerHTML="";return}
- const {r,aujourd,nx}=arcData;
- const ic=r.icha<r.dhohr?r.icha+24:r.icha;
- const t0=r.fajr-.5,t1=ic+.5,mx=14,X=t=>mx+(t-t0)/(t1-t0)*(W-2*mx);
- const hy=H-34,top=24,sr=r.chourouq,ss=r.maghrib;
- const Y=t=>t<=sr||t>=ss?hy:hy-(hy-top)*Math.sin(Math.PI*(t-sr)/(ss-sr));
- let path="";for(let i=0;i<=48;i++){const t=sr+(ss-sr)*i/48;path+=(i?"L":"M")+X(t).toFixed(1)+" "+Y(t).toFixed(1)}
- const pts=[["fajr",r.fajr],["chourouq",sr],["dhohr",r.dhohr],["asr",r.asr],["maghrib",ss],["icha",ic]];
- let h=`<defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--saf)" stop-opacity=".32"/><stop offset="1" style="stop-color:var(--saf)" stop-opacity=".04"/></linearGradient></defs><path d="${path}L${X(ss)} ${hy}L${X(sr)} ${hy}Z" fill="url(#ciel)"/>`;
- h+=`<line x1="${X(sr)}" x2="${X(ss)}" y1="${hy}" y2="${hy}" stroke="var(--line)" stroke-width="2"/>`;
- h+=`<line x1="${X(t0)}" x2="${X(sr)}" y1="${hy}" y2="${hy}" stroke="var(--cob)" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="${X(ss)}" x2="${X(t1)}" y1="${hy}" y2="${hy}" stroke="var(--cob)" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>`;
- h+=`<path d="${path}" fill="none" stroke="var(--saf)" stroke-width="2.5" stroke-linecap="round"/>`;
- const nk=nx&&!nx.demain?nx.k:null,hn=aujourd?nowH():-1;
- if(aujourd&&hn>t0&&hn<t1){const x=X(hn),y=Y(hn);
-  h+=hn>sr&&hn<ss?`<circle cx="${x}" cy="${y}" r="15" fill="color-mix(in srgb,var(--saf) 22%,transparent)"/><circle cx="${x}" cy="${y}" r="9" fill="var(--saf)"/>`:`<path d="M${x-7} ${hy-16}a8 8 0 1 0 9 9a6 6 0 0 1-9-9z" fill="var(--cob)"/>`}
- for(const [k,t] of pts){const x=X(t),y=Y(t),isn=k===nk,past=aujourd&&t<=hn&&!isn;
-  h+=`<circle cx="${x}" cy="${y}" r="${isn?7:4.5}" fill="${isn?"var(--cob)":past?"var(--mut)":"var(--bg)"}" stroke="${isn?"var(--bg)":past?"var(--mut)":"var(--cob)"}" stroke-width="${isn?3:2}"/>`}
- const lk=nk||"dhohr",lt=lk==="icha"?ic:r[lk],lx=Math.min(W-46,Math.max(46,X(lt))),ly=Y(lt);
- h+=`<text x="${lx}" y="${ly<hy-30?ly-14:hy+24}" text-anchor="middle" fill="${nk?"var(--cob)":"var(--mut)"}">${(nk?NOMS[lk]:"Midi")+" "+P.hhmm(lk==="icha"?r.icha:r[lk])}</text>`;
- if(!(nk==="chourouq"))h+=`<text x="${X(sr)}" y="${hy+24}" text-anchor="middle" fill="var(--mut)">${P.hhmm(sr)}</text>`;
- if(W>380&&nk!=="maghrib"&&nk!=="icha")h+=`<text x="${X(ss)}" y="${hy+24}" text-anchor="middle" fill="var(--mut)">${P.hhmm(ss)}</text>`;
- s.innerHTML=h;
-}
-const roArc=new ResizeObserver(()=>drawArc());roArc.observe($("arc"));
 
 // ---- Vue Mois ----
 function mois(){
@@ -470,18 +378,19 @@ function avenir(){
 
 // ---- Navigation ----
 function va(v){
- if(v==="reg"){ouvrir(false);return}
+ if(v==="reg"){ouvrir();return}
  document.body.dataset.v=v;
  for(const b of document.querySelectorAll(".tabs button")){if(b.dataset.go===v)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")}
  try{history.replaceState(null,"",v==="jour"?location.pathname+location.search:"#"+v)}catch(e){}
  scrollTo(0,0);
 }
 const petit=()=>innerWidth<960;
-function choisirJour(d){sel=d;if(d.getMonth()!==view.getMonth()||d.getFullYear()!==view.getFullYear())view=new Date(d.getFullYear(),d.getMonth(),1,12);mois();jour();if(petit())va("jour")}
-function tout(){$("lieuNom").textContent=lieu.nom;jour();mois();avenir()}
+function choisirJour(d,rester){sel=d;if(d.getMonth()!==view.getMonth()||d.getFullYear()!==view.getFullYear())view=new Date(d.getFullYear(),d.getMonth(),1,12);mois();jour();if(petit()&&!rester)va("jour")}
+function tout(){jour();mois();avenir()}
 
 document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("button[data-go]");if(b)va(b.dataset.go)});
 $("grid").addEventListener("click",e=>{const c=e.target.closest(".c");if(c)choisirJour(parse(c.dataset.d))});
+$("strip").addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(b)choisirJour(parse(b.dataset.d),true)});
 $("up").addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(b)choisirJour(parse(b.dataset.d))});
 $("cd").onclick=()=>choisirJour(parse($("cd").dataset.d));
 $("back").onclick=()=>choisirJour(new Date(T0));
@@ -495,46 +404,10 @@ document.addEventListener("keydown",e=>{
 
 // ---- Réglages ----
 let retour=null;
-function ouvrir(ville){retour=document.activeElement;$("q").value="";liste();etat();$("msg").textContent="";
- $("reg").classList.add("on");$("scrim").classList.add("on");
- setTimeout(()=>{(ville?$("q"):$("regX")).focus()},80)}
+function ouvrir(){retour=document.activeElement;etat();$("reg").classList.add("on");$("scrim").classList.add("on");setTimeout(()=>$("regX").focus(),80)}
 function fermer(){$("reg").classList.remove("on");$("scrim").classList.remove("on");if(retour&&retour.focus)retour.focus()}
-$("lieuBtn").onclick=()=>ouvrir(true);$("regTop").onclick=()=>ouvrir(false);$("regX").onclick=fermer;$("scrim").onclick=fermer;
-
-$("meth").innerHTML=Object.entries(P.METHODES).map(([k,m])=>`<option value="${k}">${esc(m.nom)}</option>`).join("");
-let tzs=[];try{tzs=Intl.supportedValuesOf("timeZone")}catch(e){tzs=[...new Set(V.map(v=>v.tz))].sort()}
-if(!tzs.includes(myTz))tzs.unshift(myTz);
-$("tz").innerHTML=tzs.map(z=>`<option>${esc(z)}</option>`).join("");
-function liste(){
- const q=norm($("q").value.trim());
- const L=V.filter(v=>!q||norm(v.nom+" "+v.pays).includes(q)).slice(0,40);
- $("res").innerHTML=L.map(v=>`<li><button data-i="${V.indexOf(v)}" aria-current="${v.nom===lieu.nom&&v.pays===lieu.pays}">${esc(v.nom)}<small>${esc(v.pays)}</small></button></li>`).join("")||`<li style="padding:12px 14px;color:var(--mut);font-size:14px">Ville absente de la liste : utilise ta position ou saisis ses coordonnées.</li>`;
-}
-function etat(){
- $("curNom").textContent=lieu.nom;$("curDet").textContent=(lieu.pays?lieu.pays+", ":"")+lieu.lat.toFixed(2)+"°, "+lieu.lng.toFixed(2)+"°";
- $("meth").value=meth;$("asr").value=String(asr);$("lat").value=lieu.lat;$("lng").value=lieu.lng;$("tz").value=lieu.tz;
- for(const b of $("adj").children)b.setAttribute("aria-pressed",String(+b.dataset.a===adj));
-}
-function choisir(l,m){lieu=l;LS.set("lieu",lieu);if(m){meth=m;LS.set("meth",meth)}etat();liste();tout()}
-$("q").addEventListener("input",liste);
-$("res").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;const v=V[+b.dataset.i];choisir({nom:v.nom,pays:v.pays,lat:v.lat,lng:v.lng,tz:v.tz},v.meth);$("msg").textContent=v.nom+" choisie. Méthode : "+P.METHODES[meth].nom+"."});
-$("meth").onchange=e=>{meth=e.target.value;LS.set("meth",meth);jour()};
-$("asr").onchange=e=>{asr=+e.target.value;LS.set("asr",asr);jour()};
-$("cust").onclick=()=>{
- const la=parseFloat(String($("lat").value).replace(",",".")),lo=parseFloat(String($("lng").value).replace(",","."));
- if(!(la>=-66&&la<=66&&lo>=-180&&lo<=180)){$("msg").textContent="Latitude entre −66 et 66, longitude entre −180 et 180.";return}
- choisir({nom:"Lieu personnalisé",pays:"",lat:la,lng:lo,tz:$("tz").value});$("msg").textContent="Coordonnées enregistrées."};
-$("geo").onclick=()=>{
- if(!navigator.geolocation){$("msg").textContent="Ce navigateur ne donne pas accès à la position.";return}
- $("msg").textContent="Recherche de ta position…";
- navigator.geolocation.getCurrentPosition(p=>{
-  const la=+p.coords.latitude.toFixed(4),lo=+p.coords.longitude.toFixed(4);
-  let best=null,bd=1e9;for(const v of V){const d=(v.lat-la)**2+((v.lng-lo)*Math.cos(la*Math.PI/180))**2;if(d<bd){bd=d;best=v}}
-  const proche=best&&Math.sqrt(bd)*111<25;
-  choisir({nom:proche?best.nom:"Ma position",pays:proche?best.pays:"",lat:la,lng:lo,tz:myTz},methDe(myTz));
-  $("msg").textContent=proche?"Position trouvée près de "+best.nom+".":"Position trouvée.";
- },()=>{$("msg").textContent="Position refusée ou indisponible. Choisis une ville dans la liste."},{timeout:10000,maximumAge:864e5});
-};
+$("regTop").onclick=ouvrir;$("regX").onclick=fermer;$("scrim").onclick=fermer;
+function etat(){for(const b of $("adj").children)b.setAttribute("aria-pressed",String(+b.dataset.a===adj))}
 $("adj").addEventListener("click",e=>{const b=e.target.closest("button[data-a]");if(!b)return;adj=+b.dataset.a;LS.set("adj",adj);C=CM.creer({adj,ajustements:CM_AJUSTEMENTS});etat();tout()});
 const CATN={ram:"Ramadan",fete:"Fêtes",sun:"Jeûnes recommandés",int:"Jeûne interdit",nuit:"Nuits et occasions",heb:"Lundi, jeudi et vendredi",disc:"Commémorations discutées"};
 $("cats").innerHTML=CATS.map(([k])=>`<label class="sw"><i class="${k==="int"?"h":""}" style="--c:var(--${k==="disc"?"nuit":k})"></i><span>${CATN[k]}</span><input type="checkbox" data-k="${k}"${on[k]?" checked":""}></label>`).join("");
@@ -576,12 +449,10 @@ $("instNon").onclick=()=>{LS.set("inst-ignore",Date.now());cacher()};
 $("instBtn").onclick=()=>{if(invite)$("instOui").click();else $("inst").hidden=false};
 addEventListener("appinstalled",()=>{cacher();$("instBtn").hidden=true;invite=null});
 
-// ---- Démarrage et passage du temps ----
+// ---- Démarrage et changement de jour ----
 tout();
 const h0=location.hash.slice(1);if(h0==="mois"||h0==="avenir")va(h0);
-setInterval(()=>{const d=midi(new Date());
- if(key(d)!==key(T0)){const suivre=isT(sel);T0=d;if(suivre)sel=new Date(T0);tout()}else if(isT(sel))jour()},30000);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&isT(sel))jour()});
+setInterval(()=>{const d=midi(new Date());if(key(d)!==key(T0)){const suivre=isT(sel);T0=d;if(suivre)sel=new Date(T0);tout()}},60000);
 }
 </script>
 </body>

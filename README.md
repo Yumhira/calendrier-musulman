@@ -1,6 +1,6 @@
 # Calendrier musulman
 
-Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman : le Ramadan, les fêtes, les jours de jeûne recommandés, les jours où le jeûne est interdit, les nuits importantes et les horaires de prière de ta ville.
+Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman : le Ramadan, les fêtes, les jours de jeûne recommandés, les jours où le jeûne est interdit et les nuits importantes.
 
 Ce calendrier tient en une seule page web : pas de compte à créer, pas de publicité, aucun traceur. Tout est calculé dans le navigateur.
 
@@ -18,23 +18,11 @@ Ce calendrier tient en une seule page web : pas de compte à créer, pas de publ
 | Occasions | Nouvel an hégirien, mois sacrés, bataille de Badr |
 | Commémorations discutées | Mawlid, Isra wal-Mi'raj, mi-Cha'bane, signalées comme sujettes à divergence et masquables |
 
-Chaque jour affiche aussi :
+Pour chaque jour, le calendrier montre :
 
-- sa date hégirienne, en français et en arabe ;
-- une courte explication de l'événement, avec sa source (Boukhari, Muslim…) ;
-- les **horaires de prière** de la ville choisie. Pendant le Ramadan, le Fajr est signalé comme la fin du souhour et le Maghrib comme l'iftar.
-
-## Choisir sa ville
-
-Le bouton avec le nom de la ville, en haut de la page, ouvre le choix du lieu :
-
-- une liste de plus de 80 villes (France, Belgique, Suisse, Canada, Maghreb, Afrique de l'Ouest, Golfe…) ;
-- « Utiliser ma position » (le navigateur demande l'autorisation) ;
-- ou des coordonnées saisies à la main, avec le fuseau horaire.
-
-Chaque ville propose une méthode de calcul adaptée à son pays, que l'on peut changer : France 12°, 15° ou 18°, Ligue islamique mondiale, ISNA, Égypte, Umm al-Qura, Maroc, Algérie, Tunisie, Turquie… Le Asr peut suivre la majorité des écoles ou l'école hanafite. Le choix est retenu par le navigateur.
-
-Les horaires sont calculés à partir de la position du soleil, avec une précision de l'ordre de la minute. Ils sont donnés à titre indicatif : le calendrier de ta mosquée fait foi.
+- sa date hégirienne, en français et en arabe, avec la phase de la lune ;
+- une frise du mois lunaire, où les jours importants ressortent en couleur ;
+- une courte explication de chaque événement, avec sa source (Boukhari, Muslim…).
 
 ## L'installer comme une application
 
@@ -87,14 +75,13 @@ Il y a deux façons de corriger :
 Les contributions sont les bienvenues, en particulier :
 
 - **les annonces** du début des mois (Ramadan, Chawwal, Dhou al-hijja), toujours avec leur source ;
-- **des villes** à ajouter dans [`js/villes.js`](js/villes.js) (nom, pays, latitude, longitude, fuseau, méthode) ;
-- **des corrections** sur les textes, les sources ou les méthodes de calcul ;
+- **des corrections** sur les textes ou les sources ;
 - des traductions.
 
 Avant d'ouvrir une pull request :
 
 ```sh
-npm test        # vérifie les dates, les horaires et le format .ics
+npm test        # vérifie les dates et le format .ics
 npm run ics     # régénère les agendas en local
 ```
 
@@ -108,8 +95,6 @@ manifest.webmanifest     description de l'application installable
 sw.js                    fonctionnement hors ligne (pense à changer VERSION si tu ajoutes un fichier)
 icones/                  icônes de l'application
 js/calendrier.js         dates hégiriennes, événements, export .ics
-js/priere.js             calcul des horaires de prière
-js/villes.js             villes proposées
 js/ajustements.js        débuts de mois annoncés
 scripts/generer-ics.js   génère les agendas du dossier ics/
 scripts/tests.js         tests

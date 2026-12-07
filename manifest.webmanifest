@@ -1,7 +1,7 @@
 {
   "name": "Calendrier musulman",
   "short_name": "Calendrier",
-  "description": "Fêtes, jours de jeûne obligatoires et recommandés, et horaires de prière de ta ville.",
+  "description": "Dates hégiriennes, fêtes et jours de jeûne obligatoires et recommandés.",
   "lang": "fr",
   "dir": "ltr",
   "id": "./",

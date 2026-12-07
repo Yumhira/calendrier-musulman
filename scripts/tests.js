@@ -4,7 +4,6 @@
 process.env.TZ = "UTC";
 const assert = require("assert");
 const CM = require("../js/calendrier.js");
-const P = require("../js/priere.js");
 
 const C = CM.creer();
 const h = s => { const r = C.hij(CM.parse(s)); return r.d + "/" + r.m + "/" + r.y; };
@@ -27,11 +26,6 @@ for (let i = 0; i < 800; i++) {
   if (E.some(x => x.cat === "int")) assert.ok(!E.some(x => x.cat === "sun" || /^Jeûne (lundi|jeudi)/.test(x.t)), "jour interdit sans jeûne recommandé");
 }
 
-// Horaires : lever et coucher du soleil à Paris le 7 décembre 2026 (≈ 08:30 et 16:54)
-const r = P.horaires(new Date(2026, 11, 7, 12), { lat: 48.8566, lng: 2.3522, tz: "Europe/Paris" }, "mwl");
-assert.strictEqual(P.hhmm(r.chourouq), "08:30");
-assert.strictEqual(P.hhmm(r.maghrib), "16:54");
-assert.strictEqual(P.hhmm(r.dhohr), "12:42");
 
 // Fichier .ics valide
 const ics = C.ics(CM.parse("2027-01-01"), 365, {});
