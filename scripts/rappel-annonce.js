@@ -36,6 +36,8 @@ console.log(JSON.stringify({
     `{ mois: "${a}-${mm}", debut: "AAAA-MM-JJ", source: "…" },`,
     "```",
     "",
-    "Ou proposer l'annonce avec le formulaire « Annonce d'un début de mois ». Fermer ce rappel une fois les pays à jour."
+    "Ou proposer l'annonce avec le formulaire « Annonce d'un début de mois ». Fermer ce rappel une fois les pays à jour.",
+    "",
+    "@Yumhira"
   ].join("\n")
 }));
