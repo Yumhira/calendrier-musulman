@@ -153,7 +153,7 @@
         const uid = (g.x.g + (g.x.cat === "heb" ? "-" + ymd(g.start) : "")).replace(/[^\w-]+/g, "-").toLowerCase();
         L.push("BEGIN:VEVENT", "UID:" + uid + "@calendrier-musulman", "DTSTAMP:" + stamp,
           "DTSTART;VALUE=DATE:" + ymd(g.start), "DTEND;VALUE=DATE:" + ymd(add(g.end, 1)),
-          "SUMMARY:" + esc(g.x.gt), "DESCRIPTION:" + esc(g.x.desc + "\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
+          "SUMMARY:" + esc(emoji(g.x) + " " + g.x.gt), "DESCRIPTION:" + esc(g.x.desc + "\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
         if (op.rappel && (!g.x.minor || g.x.jeune) && g.x.cat !== "int")
           L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:-PT4H", "END:VALARM");
         L.push("END:VEVENT");
@@ -164,6 +164,11 @@
 
     return { hij, evs, groups, ics, adj, T };
   }
+
+  // Les agendas ignorent la couleur par événement : un emoji en tête du titre la remplace.
+  const EMOJI_ID = { ram: "🌙", nouv: "📅", jum: "🕌", badr: "📖", mawlid: "📖", isra: "📖", bara: "📖" };
+  const EMOJI_CAT = { ram: "🌙", fete: "🎉", sun: "✅", heb: "✅", int: "⛔", nuit: "✨" };
+  function emoji(x) { return EMOJI_ID[x.id] || EMOJI_CAT[x.cat] || "•"; }
 
   // Lignes repliées à 75 octets (RFC 5545).
   function fold(line) {
