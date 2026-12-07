@@ -57,6 +57,11 @@ for (const [id, quand, verif] of ENTREES) {
   l.push(`- **Français :** ${L.fr.desc[id]}`);
   l.push(`- **English:** ${L.en.desc[id]}`);
   l.push(`- **العربية:** ${L.ar.desc[id]}`, "");
+  if (L.fr.faire && L.fr.faire[id]) {
+    l.push("**À faire :**", "");
+    L.fr.faire[id].forEach((f, i) => l.push(`${i + 1}. ${f}  `, `   ${L.en.faire[id][i]}  `, `   ${L.ar.faire[id][i]}`));
+    l.push("");
+  }
   l.push("- [ ] Validé", "- Remarque :", "");
 }
 l.push("## Notes sur les mois", "");
