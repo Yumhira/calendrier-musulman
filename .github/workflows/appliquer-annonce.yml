@@ -1,0 +1,65 @@
+name: Appliquer une annonce
+
+# Quand l'étiquette « validée » est posée sur une issue d'annonce (seuls le
+# propriétaire et les collaborateurs peuvent poser une étiquette), ajoute
+# l'annonce à js/ajustements.js, régénère les agendas, enregistre et ferme l'issue.
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: annonces
+  cancel-in-progress: false
+
+jobs:
+  appliquer:
+    if: github.event.label.name == 'validée'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ajouter l'annonce
+        id: annonce
+        env:
+          CORPS: ${{ github.event.issue.body }}
+        run: |
+          node scripts/appliquer-annonce.js > resultat.json
+          cat resultat.json
+          echo "ok=$(node -e 'console.log(require("./resultat.json").ok)')" >> "$GITHUB_OUTPUT"
+      - name: Vérifier et régénérer
+        if: steps.annonce.outputs.ok == 'true'
+        run: |
+          node scripts/tests.js
+          node scripts/generer-ics.js
+      - name: Enregistrer
+        if: steps.annonce.outputs.ok == 'true'
+        env:
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/ajustements.js ics
+          if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
+          git commit -m "Annonce enregistrée (issue #$NUMERO)"
+          git push
+      - name: Répondre dans l'issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          if [ ! -f resultat.json ]; then message="L'annonce n'a pas pu être lue. Vérifie le texte de l'issue."; ok=false
+          else message="$(node -e 'console.log(require("./resultat.json").message)')"; ok="$(node -e 'console.log(require("./resultat.json").ok)')"; fi
+          if [ "$ok" = "true" ] && [ "${{ job.status }}" = "success" ]; then
+            gh issue comment "$NUMERO" --body "✅ $message Le site et les agendas sont à jour."
+            gh issue close "$NUMERO"
+          else
+            gh issue comment "$NUMERO" --body "❌ Annonce non appliquée. $message"
+            gh issue edit "$NUMERO" --remove-label "validée"
+          fi

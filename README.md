@@ -63,6 +63,15 @@ Le réglage « Décalage personnel » (un jour avant ou après) reste disponible
 
 Dès que la modification arrive sur `main`, GitHub Actions régénère les agendas `.ics` : les abonnés reçoivent la correction, et le site l'affiche aussitôt.
 
+### Valider une annonce reçue par le formulaire
+
+N'importe qui peut proposer une annonce, mais seul le propriétaire du dépôt (et ses collaborateurs) peut la valider :
+
+1. Vérifier la source indiquée dans l'issue.
+2. Poser l'étiquette **validée** sur l'issue.
+
+L'action « Appliquer une annonce » ajoute alors la ligne dans `js/ajustements.js`, vérifie que la date est cohérente avec le calcul (à deux jours près), régénère les agendas, enregistre et ferme l'issue avec un message. Si quelque chose ne va pas (date invalide, pays absent de la liste, source manquante), elle l'explique dans l'issue et retire l'étiquette, sans rien modifier.
+
 Pour ne pas oublier, une issue « Nuit du doute » s'ouvre toute seule le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da.
 
 ## L'ajouter à l'agenda du téléphone
@@ -126,11 +135,12 @@ js/calendrier.js           dates hégiriennes, événements, export .ics
 js/ajustements.js          débuts de mois annoncés, par pays
 scripts/generer-ics.js     génère les agendas du dossier ics/
 scripts/rappel-annonce.js  détecte les veilles de Nuit du doute
+scripts/appliquer-annonce.js  ajoute une annonce validée à js/ajustements.js
 scripts/relecture.js       génère docs/relecture-textes.md
 scripts/tests.js           tests
 scripts/audit.py           audit de l'interface (largeurs, thèmes, langues)
 docs/                      document de relecture
-.github/                   formulaire d'annonce, régénération des agendas, rappels
+.github/                   formulaire d'annonce, validation, régénération des agendas, rappels
 ics/                       agendas générés (ne pas modifier à la main)
 ```
 
