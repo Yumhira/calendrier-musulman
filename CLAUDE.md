@@ -46,6 +46,8 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 | `scripts/rappel-annonce.js`, `scripts/appliquer-annonce.js` | Automatisation des annonces de début de mois (voir plus bas). |
 | `.github/workflows/` | `agenda.yml` régénère les `.ics` (à chaque push qui touche le moteur ou les textes, chaque mois, ou à la main). `rappel-annonce.yml` et `appliquer-annonce.yml` gèrent les annonces. |
 | `.github/ISSUE_TEMPLATE/annonce.yml` | Formulaire d'issue « Annonce d'un début de mois ». |
+| `CONTRIBUTING.md` | Guide pour les membres de l'équipe et les contributeurs : installation, façon de travailler, règles. |
+| `.github/pull_request_template.md` | Liste de vérifications proposée à chaque pull request. |
 
 ## Commandes
 
@@ -120,6 +122,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 - Haytham et Diae écrivent en français, de façon informelle, et attendent qu'on fasse le travail directement, sans longue proposition préalable.
 - Ils préfèrent les explications courtes et concrètes. Réponds en français.
 - Messages de commit en français, à l'impératif ou au nominatif, qui décrivent le changement visible.
+- Pour un changement qui n'est pas trivial, travaille sur une branche et ouvre une pull request vers `main`, que Haytham relit. Une petite correction évidente peut aller directement sur `main`. `main` n'est pas protégée, parce que les workflows y poussent eux-mêmes.
 - Ne fais pas de push forcé sur `main`. Le workflow `agenda.yml` peut avoir ajouté un commit de `.ics` entre-temps : fais `git pull --rebase` avant de pousser.
 
 ## Pistes envisagées, non faites

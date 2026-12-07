@@ -80,8 +80,8 @@ Pour ne pas oublier, une issue « Nuit du doute » s'ouvre toute seule le 29 de 
 
 Dans les réglages du site, rubrique « Agenda du téléphone » :
 
-- **Ajouter à mon agenda** ouvre directement l'abonnement dans Calendrier (iPhone, iPad, Mac) ou dans Outlook ;
-- **Ajouter à Google Agenda** ouvre Google Agenda, qui demande de confirmer l'ajout. L'agenda apparaît ensuite sur le téléphone Android.
+- **Ajouter à Google Agenda** ouvre Google Agenda, qui demande de confirmer l'ajout. À faire **depuis un ordinateur** : l'appli Google Agenda du téléphone ne sait pas ajouter un agenda par lien. L'agenda apparaît ensuite sur le téléphone ;
+- **sur iPhone, Mac ou Outlook**, copie l'adresse affichée et ajoute-la comme calendrier avec abonnement (sur iPhone : Réglages › Calendrier › Comptes › Ajouter un compte › Autre).
 
 C'est un abonnement, pas un import : l'agenda reste relié au calendrier. Il contient **tous les événements**, lundis, jeudis et vendredis compris, et les dates corrigées après l'observation du croissant y arrivent toutes seules. L'option « Rappel la veille à 20 h » choisit la version avec rappels.
 
@@ -101,6 +101,8 @@ Google Agenda relit les abonnements de lui-même, parfois avec plusieurs heures 
 Toutes les explications, dans les trois langues, sont rassemblées dans [`docs/relecture-textes.md`](docs/relecture-textes.md), avec ce qu'il faut vérifier pour chacune. Si tu as la formation pour le faire (imam, enseignant, étudiant en sciences islamiques), ta relecture est la contribution la plus utile au projet.
 
 ## Contribuer
+
+Membre de l'équipe ou nouveau contributeur : commence par [`CONTRIBUTING.md`](CONTRIBUTING.md) et [`CLAUDE.md`](CLAUDE.md), qui décrivent la façon de travailler et l'état du projet.
 
 Les contributions sont les bienvenues, en particulier :
 
