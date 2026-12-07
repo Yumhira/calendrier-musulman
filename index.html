@@ -2,9 +2,17 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Calendrier musulman : fêtes, jours de jeûne obligatoires et recommandés, horaires de prière par ville.">
 <title>Calendrier musulman</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b5d47">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Calendrier">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" sizes="32x32" href="icones/favicon-32.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Inter:wght@400;500;600&family=Amiri:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +37,7 @@ button,select,input{font:inherit;color:inherit}
 <body>
 
 <style>
-.top{position:relative;background:var(--band);color:#f4f8f5;overflow:hidden;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.top{position:relative;background:var(--band);color:#f4f8f5;overflow:hidden;padding:calc(clamp(24px,4vw,48px) + env(safe-area-inset-top,0px)) max(5vw,16px,env(safe-area-inset-right,0px)) clamp(24px,4vw,48px) max(5vw,16px,env(safe-area-inset-left,0px))}
 .top>svg.lat{position:absolute;inset:0;width:100%;height:100%;opacity:.13;pointer-events:none}
 .tin{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
 .top h1{font-size:clamp(32px,5vw,50px);font-weight:700}
@@ -54,7 +62,7 @@ button,select,input{font:inherit;color:inherit}
  <div>
   <h1>Calendrier musulman</h1>
   <p class="today" id="today"></p>
-  <p class="lieu"><button id="lieuBtn" aria-haspopup="dialog">Choisir une ville</button><span id="next"></span></p>
+  <p class="lieu"><button id="lieuBtn" aria-haspopup="dialog">Choisir une ville</button><span id="next"></span><button id="instBtn" hidden>Installer l'application</button></p>
   <div class="cd" id="cd"></div>
  </div>
  <div><div class="moon" id="moon"></div><div class="mcap" id="mcap"></div></div>
@@ -196,6 +204,23 @@ details summary{cursor:pointer;margin-top:14px;font-size:15px;color:var(--mut)}
   <select id="asr"><option value="1">Majorité des écoles (ombre × 1)</option><option value="2">École hanafite (ombre × 2)</option></select>
   <div class="acts"><span class="msg" id="cur"></span><button class="btn" id="close">Terminé</button></div>
  </div>
+</div>
+
+<style>
+.inst{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translate(-50%,0);width:min(560px,calc(100% - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.28);padding:16px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 14px;align-items:center;z-index:9;animation:monte .35s ease-out}
+.inst[hidden]{display:none}
+.inst img{width:56px;height:56px;border-radius:14px;grid-row:span 2}
+.inst b{font-family:"Reem Kufi",sans-serif;font-size:19px;font-weight:700;line-height:1.2}
+.inst p{margin:0;font-size:14px;color:var(--mut)}
+.inst p svg{width:18px;height:18px;vertical-align:-3px;margin:0 2px}
+.inst .acts{grid-column:1/-1;display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+@keyframes monte{from{transform:translate(-50%,24px);opacity:0}}
+</style>
+<div class="inst" id="inst" role="dialog" aria-labelledby="instT" hidden>
+ <img src="icones/icone-192.png" alt="">
+ <b id="instT">Installer le calendrier</b>
+ <p id="instTxt">Ajoute-le à ton écran d'accueil : il s'ouvre en un geste, comme une application, même sans connexion.</p>
+ <div class="acts"><button class="btn g" id="instNon">Plus tard</button><button class="btn" id="instOui">Installer</button></div>
 </div>
 
 <script src="js/calendrier.js"></script>
@@ -375,6 +400,36 @@ $("ics").onclick=async()=>{
 
 all();
 setInterval(prochaine,60000);
+
+// ---- Installation (PWA) ----
+const autonome=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+let encadre=true;try{encadre=window.top!==window.self}catch(e){}
+const hebergee=!window.claude&&!encadre;
+if(hebergee&&"serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
+ addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+}
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const ignoreDepuis=LS.get("inst-ignore",0),recent=Date.now()-ignoreDepuis<14*864e5;
+let invite=null;
+const montrer=()=>{if(!recent)$("inst").hidden=false};
+const cacher=()=>{$("inst").hidden=true};
+if(hebergee&&!autonome){
+ addEventListener("beforeinstallprompt",e=>{e.preventDefault();invite=e;$("instBtn").hidden=false;setTimeout(montrer,2500)});
+ if(ios){
+  $("instTxt").innerHTML='Touche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Partager"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 11H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1"/></svg> <b style="font:inherit;font-weight:600">Partager</b> en bas de Safari, puis <b style="font:inherit;font-weight:600">« Sur l\'écran d\'accueil »</b>.';
+  $("instOui").textContent="J'ai compris";
+  $("instBtn").hidden=false;
+  setTimeout(montrer,2500);
+ }
+}
+$("instOui").onclick=async()=>{
+ if(invite){invite.prompt();try{const r=await invite.userChoice;if(r.outcome==="accepted")$("instBtn").hidden=true}catch(e){}invite=null}
+ else LS.set("inst-ignore",Date.now());
+ cacher();
+};
+$("instNon").onclick=()=>{LS.set("inst-ignore",Date.now());cacher()};
+$("instBtn").onclick=()=>{if(invite){$("instOui").click()}else{$("inst").hidden=false}};
+addEventListener("appinstalled",()=>{cacher();$("instBtn").hidden=true;invite=null});
 }
 </script>
 </body>

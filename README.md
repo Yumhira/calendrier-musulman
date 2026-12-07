@@ -36,7 +36,16 @@ Chaque ville propose une méthode de calcul adaptée à son pays, que l'on peut 
 
 Les horaires sont calculés à partir de la position du soleil, avec une précision de l'ordre de la minute. Ils sont donnés à titre indicatif : le calendrier de ta mosquée fait foi.
 
-## L'ajouter à son téléphone
+## L'installer comme une application
+
+Le site est une application web installable (PWA). Elle s'ouvre en plein écran depuis l'écran d'accueil et marche même sans connexion.
+
+- **Android, Chrome, Edge (ordinateur)** : une fenêtre « Installer le calendrier » apparaît en bas de la page. Il suffit d'appuyer sur « Installer ». Le bouton « Installer l'application » en haut de la page permet de le faire plus tard.
+- **iPhone, iPad** : Safari n'autorise pas l'installation en un clic. La fenêtre explique la marche à suivre : bouton Partager, puis « Sur l'écran d'accueil ».
+
+Si la fenêtre est fermée avec « Plus tard », elle ne réapparaît pas pendant 14 jours.
+
+## L'ajouter à l'agenda du téléphone
 
 ### S'abonner (mise à jour automatique)
 
@@ -95,6 +104,9 @@ Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
 
 ```
 index.html               la page (interface)
+manifest.webmanifest     description de l'application installable
+sw.js                    fonctionnement hors ligne (pense à changer VERSION si tu ajoutes un fichier)
+icones/                  icônes de l'application
 js/calendrier.js         dates hégiriennes, événements, export .ics
 js/priere.js             calcul des horaires de prière
 js/villes.js             villes proposées
