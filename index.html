@@ -359,8 +359,7 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
    <p style="margin-top:0" data-t="agendaAide"></p>
    <label class="sw nb"><span data-t="rappel">Rappel la veille à 20 h</span><input type="checkbox" id="alm" checked></label>
    <div class="abo">
-    <a class="btn" id="aboApple" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg><span data-t="abonnerApple">Ajouter à mon agenda</span></a>
-    <a class="btn g" id="aboGoogle" href="#" target="_blank" rel="noopener"><span data-t="abonnerGoogle">Ajouter à Google Agenda</span></a>
+    <a class="btn" id="aboGoogle" href="#" target="_blank" rel="noopener"><span data-t="abonnerGoogle">Ajouter à Google Agenda</span></a>
    </div>
    <p data-t="aboAide"></p>
    <p style="margin-top:14px" data-t="ouCopie"></p>
@@ -634,11 +633,10 @@ function etat(){
  $("srcInfo").textContent=src==="calcul"?"":A.length?fill(U.nbAnnonces,{n:A.length,m:(()=>{const x=A[A.length-1],[yy,mm]=x.mois.split("-").map(Number);return T.mois[mm-1]+" "+yy+", "+FL.format(parse(x.debut))})()}):U.aucuneAnnonce;
  abonnement();
 }
-// Lien d'abonnement : webcal:// ouvre directement l'abonnement dans Calendrier (iPhone, Mac) et Outlook ;
-// Google Agenda passe par sa propre page d'ajout.
+// Lien d'abonnement : Google Agenda passe par sa propre page d'ajout ; les autres agendas utilisent l'adresse copiée.
 function abonnement(){
  const url=base+"ics/"+src+($("alm").checked?"-rappels":"")+".ics",webcal=url.replace(/^https?:/,"webcal:");
- $("abo").value=url;$("aboApple").href=webcal;
+ $("abo").value=url;
  $("aboGoogle").href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
 }
 $("lang").onchange=e=>{lang=e.target.value;LS.set("lang",lang);preparer();textes();etat();tout()};
