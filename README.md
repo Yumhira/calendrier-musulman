@@ -4,7 +4,7 @@ Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman
 
 Ce calendrier tient en une seule page web : pas de compte à créer, pas de publicité, aucun traceur. Tout est calculé dans le navigateur.
 
-**Site :** `https://<utilisateur>.github.io/calendrier-musulman/` (à remplacer après activation de GitHub Pages)
+**Site :** `https://yumhira.github.io/calendrier-musulman/` (à remplacer après activation de GitHub Pages)
 
 ## Ce qu'il contient
 
@@ -48,7 +48,7 @@ Les agendas du dossier `ics/` sont régénérés automatiquement à chaque nouve
 | `ics/calendrier-musulman-rappels.ics` | Pareil, avec un rappel la veille à 20 h |
 | `ics/calendrier-musulman-sans-commemorations.ics` | Sans Mawlid, Isra wal-Mi'raj ni mi-Cha'bane |
 
-- **iPhone** : Réglages → Calendrier → Comptes → Ajouter un compte → Autre → « Ajouter un calendrier avec abonnement », puis colle l'adresse `https://<utilisateur>.github.io/calendrier-musulman/ics/calendrier-musulman.ics`.
+- **iPhone** : Réglages → Calendrier → Comptes → Ajouter un compte → Autre → « Ajouter un calendrier avec abonnement », puis colle l'adresse `https://yumhira.github.io/calendrier-musulman/ics/calendrier-musulman.ics`.
 - **Android / Google Agenda** : sur ordinateur, ouvre Google Agenda, puis « Autres agendas » → « + » → « À partir de l'URL », et colle la même adresse. L'agenda apparaît ensuite sur le téléphone.
 - **Outlook** : Ajouter un calendrier → « S'abonner à partir du web ».
 
@@ -112,7 +112,7 @@ Les modules `js/*.js` fonctionnent à la fois dans le navigateur et dans Node.
 1. Pousse le dépôt sur GitHub.
 2. Settings → Pages → « Deploy from a branch » → branche `main`, dossier `/ (root)`.
 3. Settings → Actions → General → Workflow permissions → « Read and write permissions », pour que l'action puisse enregistrer les agendas.
-4. Remplace `<utilisateur>` dans ce fichier par ton nom d'utilisateur GitHub.
+
 
 ## Avertissement
 
