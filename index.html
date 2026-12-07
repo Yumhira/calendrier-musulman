@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calendrier musulman : fêtes, jours de jeûne obligatoires et recommandés, horaires de prière par ville.">
+<title>Calendrier musulman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Inter:wght@400;500;600&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, calm and devotional
+   IDEA a printed taqwim: the wall calendar of a mosque, two calendars and the prayer times on every day
+   PICTURE tonight's moon, drawn at its true phase from the Hijri day, over a star-lattice band
+   COLOUR white ground, deep emerald band, gold accent; one hue per kind of day
+   TYPE Reem Kufi for titles and numbers, Inter for text, Amiri for Arabic
+   LAYOUT band with date, next prayer, countdown and moon; month grid beside day detail and upcoming list; stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1512);--ink:light-dark(#11201b,#e7efe9);--mut:light-dark(#5b6b65,#9db0a8);--line:light-dark(#e3e9e6,#1f302a);--soft:light-dark(#f3f7f5,#11201b);--band:light-dark(#0b5d47,#083a2d);--gold:light-dark(#b97e10,#f0b74a);--ram:light-dark(#0b7a5c,#36c194);--fete:light-dark(#c4850c,#f0b74a);--sun:light-dark(#1f7fa3,#5cc0e0);--int:light-dark(#c23b33,#ff7d72);--nuit:light-dark(#6146c0,#a994ff);--heb:light-dark(#7d8a85,#8a9b94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi",Inter,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+.ar{font-family:Amiri,serif;direction:rtl;unicode-bidi:isolate}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;background:var(--band);color:#f4f8f5;overflow:hidden;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.top>svg.lat{position:absolute;inset:0;width:100%;height:100%;opacity:.13;pointer-events:none}
+.tin{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+.top h1{font-size:clamp(32px,5vw,50px);font-weight:700}
+.today{margin:10px 0 0;font-size:17px;opacity:.92}
+.today b{font-weight:600}
+.lieu{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:16px}
+.lieu button{min-height:40px;padding:4px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;font-weight:600}
+.lieu button:hover{background:rgba(255,255,255,.2)}
+.lieu b{color:#ffd27a;font-weight:600;white-space:nowrap}
+.cd{margin-top:20px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.cd .n{font-family:"Reem Kufi",sans-serif;font-size:clamp(56px,9vw,92px);line-height:.9;color:#ffd27a}
+.cd .t{font-size:18px;max-width:22em}
+.cd .t small{display:block;font-size:14px;opacity:.85}
+.moon{justify-self:center;width:min(100%,250px);aspect-ratio:1}
+.moon svg{width:100%;height:100%;display:block}
+.mcap{text-align:center;font-size:14px;opacity:.85;margin-top:4px}
+@media(max-width:600px){.tin{grid-template-columns:1fr}.moon{width:140px;grid-row:2}.mcap{grid-row:3}}
+</style>
+<header class="top">
+<svg class="lat" aria-hidden="true"><defs><pattern id="st" width="64" height="64" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="1.2"><rect x="18" y="18" width="28" height="28"/><rect x="18" y="18" width="28" height="28" transform="rotate(45 32 32)"/><path d="M0 32h8M56 32h8M32 0v8M32 56v8"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#st)"/></svg>
+<div class="tin">
+ <div>
+  <h1>Calendrier musulman</h1>
+  <p class="today" id="today"></p>
+  <p class="lieu"><button id="lieuBtn" aria-haspopup="dialog">Choisir une ville</button><span id="next"></span></p>
+  <div class="cd" id="cd"></div>
+ </div>
+ <div><div class="moon" id="moon"></div><div class="mcap" id="mcap"></div></div>
+</div>
+</header>
+
+<style>
+.bar{max-width:1240px;margin:0 auto;padding:18px max(5vw,16px) 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.chip:hover{border-color:var(--mut)}
+.set{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mut)}
+select,.in{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:6px 10px;font-size:16px}
+.btn{min-height:44px;padding:6px 16px;border-radius:10px;border:0;background:var(--band);color:#fff;font-weight:600;cursor:pointer;font-size:15px}
+.btn.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
+</style>
+<div class="bar" id="filters" role="group" aria-label="Afficher les catégories"></div>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:18px max(5vw,16px) 48px;display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px}
+.mh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.mh h2{font-size:clamp(28px,3.6vw,38px)}
+.mh .hs{color:var(--mut);font-size:15px;width:100%;margin-top:-4px}
+.nav{margin-inline-start:auto;display:flex;gap:6px}
+.nav button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:20px}
+.nav button.w{width:auto;padding:0 14px;font-size:14px}
+.notes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.notes span{font-size:13px;background:var(--soft);border-radius:8px;padding:4px 10px;color:var(--mut)}
+.notes b{color:var(--ink);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.dow{font-size:13px;color:var(--mut);padding:6px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+.c{min-height:104px;padding:6px 6px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg);cursor:pointer;text-align:left;border-top:0;border-left:0;display:flex;flex-direction:column;gap:3px;font-size:13px}
+.c.o{background:var(--soft);color:var(--mut)}
+.c.o .l{opacity:.6}
+.c:hover{background:var(--soft)}
+.c.sel{box-shadow:inset 0 0 0 2px var(--gold)}
+.c .h{display:flex;justify-content:space-between;align-items:baseline;gap:4px}
+.c .g{font-family:"Reem Kufi",sans-serif;font-size:20px;line-height:1}
+.c.t .g{background:var(--gold);color:#fff;border-radius:8px;padding:3px 7px}
+.c .hd{font-size:13px;color:var(--mut);white-space:nowrap}
+.c .hd.m1{color:var(--band);font-weight:600}
+:root[data-theme=dark] .c .hd.m1{color:var(--ram)}
+.l{display:block;font-size:12.5px;line-height:1.25;padding:2px 6px;border-radius:5px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l.k{background:var(--c);color:#fff;font-weight:600}
+.dots{display:none;gap:3px;flex-wrap:wrap}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.more{font-size:12px;color:var(--mut)}
+@media(max-width:700px){.c{min-height:62px}.c .l,.c .more{display:none}.dots{display:flex}.c .g{font-size:17px}.c .hd{font-size:12px}.mn{display:none}.dow{padding:6px 4px;text-align:center}}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+</style>
+<main>
+<section aria-labelledby="mt">
+ <div class="mh"><h2 id="mt"></h2>
+  <div class="nav"><button id="prev" aria-label="Mois précédent">‹</button><button class="w" id="tod">Aujourd'hui</button><button id="nextM" aria-label="Mois suivant">›</button></div>
+  <div class="hs" id="hs"></div></div>
+ <div class="notes" id="notes"></div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<style>
+aside{display:flex;flex-direction:column;gap:28px}
+.det h3,.up h3{font-size:24px;margin-bottom:4px}
+.det .sub{color:var(--mut);font-size:15px;margin:0 0 12px}
+.det .sub .ar{font-size:19px;margin-inline-start:6px}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px}
+.pr div{background:var(--bg);padding:8px 10px}
+.pr span{display:block;font-size:13px;color:var(--mut)}
+.pr b{font-family:"Reem Kufi",sans-serif;font-size:22px;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pr .x{background:color-mix(in srgb,var(--ram) 12%,var(--bg))}
+.pr .x span{color:var(--ram);font-weight:600}
+.ev{display:grid;grid-template-columns:12px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.ev>i{width:12px;height:12px;border-radius:50%;background:var(--c);margin-top:6px}
+.ev b{display:block;font-weight:600}
+.ev p{margin:2px 0 0;font-size:15px;color:var(--mut)}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;color:var(--mut);font-weight:500}
+.none{color:var(--mut);font-size:15px;border-top:1px solid var(--line);padding-top:10px;margin:0}
+.up ol{list-style:none;margin:8px 0 0;padding:0}
+.up li{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.up li:hover .nm{text-decoration:underline}
+.up .dt{font-family:"Reem Kufi",sans-serif;font-size:15px;white-space:nowrap}
+.up .nm{font-size:15px}
+.up .nm i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px}
+.up .in2{font-size:13px;color:var(--mut);white-space:nowrap}
+.foot{font-size:14px;color:var(--mut);margin:0}
+.ok{font-size:13px;color:var(--ram);min-height:1.2em;margin:6px 0 0}
+.exp{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px;font-size:14px;color:var(--mut)}
+.cb{display:inline-flex;gap:6px;align-items:center;color:var(--ink)}
+.cb input{width:18px;height:18px;accent-color:var(--band)}
+</style>
+<aside>
+ <div class="det" id="det" aria-live="polite"></div>
+ <div class="up"><h3>À venir</h3><ol id="up"></ol></div>
+ <div>
+  <div class="exp"><label for="yrs">Période</label><select id="yrs"><option value="1">1 an</option><option value="5">5 ans</option><option value="10">10 ans</option><option value="20" selected>20 ans</option><option value="40">40 ans</option></select><label class="cb"><input type="checkbox" id="alm" checked> Rappel la veille à 20 h</label></div>
+  <button class="btn" id="ics">Ajouter à mon agenda (.ics)</button>
+  <p class="ok" id="ok"></p>
+  <p class="foot">Dates calculées selon le calendrier Umm al-Qura, corrigées par les annonces enregistrées dans le projet. Selon l'observation du croissant dans ton pays, une date peut changer d'un jour : utilise le réglage « Ajustement ». Horaires de prière calculés, à titre indicatif : vérifie auprès de ta mosquée.</p>
+ </div>
+</aside>
+</main>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(5,20,15,.55);display:none;align-items:flex-start;justify-content:center;padding:max(4vh,16px) 16px;z-index:10;overflow-y:auto}
+.ov.on{display:flex}
+.pan{background:var(--bg);color:var(--ink);width:min(560px,100%);border-radius:16px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.pan h2{font-size:28px;margin-bottom:14px}
+.pan label{display:block;font-size:14px;color:var(--mut);margin:14px 0 6px}
+.pan .in,.pan select{width:100%}
+.res{list-style:none;margin:6px 0 0;padding:0;max-height:240px;overflow-y:auto;border:1px solid var(--line);border-radius:10px}
+.res li button{width:100%;text-align:left;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid var(--line);background:var(--bg);cursor:pointer}
+.res li button:hover,.res li button[aria-current=true]{background:var(--soft)}
+.res small{color:var(--mut);margin-left:6px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;justify-content:space-between}
+.msg{font-size:14px;color:var(--mut);margin:8px 0 0;min-height:1.2em}
+details summary{cursor:pointer;margin-top:14px;font-size:15px;color:var(--mut)}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+</style>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="pt">
+ <div class="pan">
+  <h2 id="pt">Ville et horaires</h2>
+  <label for="q">Rechercher une ville</label>
+  <input class="in" id="q" type="search" autocomplete="off" placeholder="Paris, Casablanca, Montréal…">
+  <ul class="res" id="res"></ul>
+  <div class="acts" style="margin-top:10px;justify-content:flex-start"><button class="btn g" id="geo">Utiliser ma position</button></div>
+  <p class="msg" id="msg"></p>
+  <details><summary>Saisir des coordonnées</summary>
+   <div class="row">
+    <div><label for="lat">Latitude</label><input class="in" id="lat" inputmode="decimal"></div>
+    <div><label for="lng">Longitude</label><input class="in" id="lng" inputmode="decimal"></div>
+    <div><label for="tz">Fuseau</label><select id="tz"></select></div>
+   </div>
+   <button class="btn g" id="cust" style="margin-top:10px">Utiliser ces coordonnées</button>
+  </details>
+  <label for="meth">Méthode de calcul (angle du Fajr et de l'Icha)</label>
+  <select id="meth"></select>
+  <label for="asr">Heure du Asr</label>
+  <select id="asr"><option value="1">Majorité des écoles (ombre × 1)</option><option value="2">École hanafite (ombre × 2)</option></select>
+  <div class="acts"><span class="msg" id="cur"></span><button class="btn" id="close">Terminé</button></div>
+ </div>
+</div>
+
+<script src="js/calendrier.js"></script>
+<script src="js/priere.js"></script>
+<script src="js/villes.js"></script>
+<script src="js/ajustements.js"></script>
+<script>
+{
+const {HM,HA,CATS,NOTES,add,key,days,parse}=CM, P=CM_PRIERE;
+const LS={get(k,d){try{const v=localStorage.getItem("cm-"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("cm-"+k,JSON.stringify(v))}catch(e){}}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+
+let on=LS.get("on",{ram:1,fete:1,sun:1,int:1,nuit:1,heb:1,disc:1});
+let adj=LS.get("adj",0);
+const now=new Date(),T0=new Date(now.getFullYear(),now.getMonth(),now.getDate(),12);
+let view=new Date(T0.getFullYear(),T0.getMonth(),1,12),sel=new Date(T0);
+let C=CM.creer({adj,ajustements:CM_AJUSTEMENTS});
+
+// ---- Lieu ----
+const myTz=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return "Europe/Paris"}})();
+const V=CM_VILLES.map(v=>({nom:v[0],pays:v[1],lat:v[2],lng:v[3],tz:v[4],meth:v[5]}));
+const methDe=tz=>(V.find(v=>v.tz===tz)||{meth:"mwl"}).meth;
+let lieu=LS.get("lieu",null);
+if(!lieu||typeof lieu.lat!=="number"){const v=V.find(v=>v.tz===myTz)||V[0];lieu={nom:v.nom,pays:v.pays,lat:v.lat,lng:v.lng,tz:v.tz}}
+let meth=LS.get("meth",null)||methDe(lieu.tz);
+if(!P.METHODES[meth])meth="mwl";
+let asr=LS.get("asr",1);
+
+const FM=new Intl.DateTimeFormat("fr-FR",{month:"long",year:"numeric"});
+const FL=new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const FS=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"short"});
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const hs=h=>h.d+" "+HM[h.m-1]+" "+h.y;
+const inD=n=>n===0?"aujourd'hui":n===1?"demain":"dans "+n+" j";
+const hor=d=>{try{return P.horaires(d,lieu,meth,asr)}catch(e){return null}};
+
+function moon(){
+ const h=C.hij(T0),ph=((h.d-1)+.5)/29.53,r=90,cx=100,cy=100;
+ const k=Math.cos(ph*2*Math.PI),rx=Math.abs(k)*r,wax=ph<.5,gib=k<0;
+ const path=`M${cx} ${cy-r}A${r} ${r} 0 0 1 ${cx} ${cy+r}A${rx} ${r} 0 0 ${gib?1:0} ${cx} ${cy-r}Z`;
+ $("moon").innerHTML=`<svg viewBox="0 0 200 200" role="img" aria-label="Phase de la lune ce soir"><defs><radialGradient id="mg" cx=".35" cy=".35"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#f2d28a"/></radialGradient></defs><circle cx="100" cy="100" r="96" fill="#ffffff" opacity=".06"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#062a20" opacity=".55"/><path d="${path}" fill="url(#mg)" transform="${wax?"":"translate(200 0) scale(-1 1)"}"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#ffd27a" stroke-opacity=".35"/></svg>`;
+ $("mcap").textContent="Lune du "+h.d+" "+HM[h.m-1];
+}
+
+function header(){
+ const h=C.hij(T0);
+ $("today").innerHTML=`<b>${cap(FL.format(T0))}</b><br>${hs(h)} <span class="ar">${HA[h.m-1]}</span>`;
+ const nx=C.groups(T0,420,on).find(g=>g.x.major&&days(T0,g.end)>=0);
+ if(!nx){$("cd").innerHTML="";return}
+ const n=Math.max(0,days(T0,nx.start)),ttl=nx.x.gt;
+ $("cd").innerHTML=n===0?`<span class="n">Aujourd'hui</span><span class="t">${ttl}</span>`:`<span class="n">${n}</span><span class="t">jour${n>1?"s":""} avant ${ttl==="Ramadan"?"le Ramadan":ttl}<small>${cap(FL.format(nx.start))} · ${hs(C.hij(nx.start))}</small></span>`;
+}
+
+function prochaine(){
+ $("lieuBtn").textContent=lieu.nom;
+ const t=new Date(),r=hor(T0);if(!r){$("next").textContent="";return}
+ const h=t.getHours()+t.getMinutes()/60;
+ const L=P.NOMS.filter(([k])=>k!=="chourouq").map(([k,n])=>[n,r[k]]);
+ let nx=L.find(([,v])=>v>h);
+ if(!nx){const r2=hor(add(T0,1));nx=r2?["Fajr demain",r2.fajr]:null}
+ $("next").innerHTML=nx?`Prochaine prière : <b>${esc(nx[0])} à ${P.hhmm(nx[1])}</b>`:"";
+}
+
+function filters(){
+ $("filters").innerHTML=CATS.map(([k,n])=>`<button class="chip" data-k="${k}" aria-pressed="${!!on[k]}" style="--c:var(--${k==="disc"?"nuit":k})"><i></i>${n}</button>`).join("")+
+ `<span class="set"><label for="adj">Ajustement</label><select id="adj"><option value="-1">−1 jour</option><option value="0">Aucun</option><option value="1">+1 jour</option></select></span>`;
+ $("adj").value=String(adj);
+}
+
+function grid(){
+ const y=view.getFullYear(),mo=view.getMonth();
+ $("mt").textContent=cap(FM.format(view));
+ const first=new Date(y,mo,1,12),last=new Date(y,mo+1,0,12),a=C.hij(first),b=C.hij(last);
+ $("hs").textContent=a.m===b.m?HM[a.m-1]+" "+a.y:HM[a.m-1]+(a.y!==b.y?" "+a.y:"")+" – "+HM[b.m-1]+" "+b.y;
+ const ms=[...new Set([a.m,b.m])].filter(m=>NOTES[m]);
+ $("notes").innerHTML=ms.map(m=>`<span><b>${HM[m-1]}</b> : ${NOTES[m]}</span>`).join("");
+ const start=add(first,-((first.getDay()+6)%7));
+ let h=["Lun","Mar","Mer","Jeu","Ven","Sam","Dim"].map(x=>`<div class="dow">${x}</div>`).join("");
+ const cells=Math.ceil((days(start,last)+1)/7)*7;
+ for(let i=0;i<cells;i++){
+  const dt=add(start,i),hd=C.hij(dt),E=C.evs(dt,on),vis=E.slice(0,3);
+  const cls=["c",dt.getMonth()!==mo?"o":"",key(dt)===key(T0)?"t":"",key(dt)===key(sel)?"sel":""].join(" ");
+  const lab=FL.format(dt)+", "+hs(hd)+(E.length?", "+E.map(x=>x.t).join(", "):"");
+  h+=`<button class="${cls}" data-d="${key(dt)}" aria-label="${esc(lab)}"><span class="h"><span class="g">${dt.getDate()}</span><span class="hd ${hd.d===1?"m1":""}">${hd.d}${hd.d===1?'<span class="mn"> '+HM[hd.m-1].split(" ")[0]+"</span>":""}</span></span>`+
+   vis.map(x=>`<span class="l ${x.major?"k":""}" style="--c:var(--${x.cat})">${x.t}</span>`).join("")+
+   (E.length>3?`<span class="more">+${E.length-3}</span>`:"")+
+   `<span class="dots">${E.map(x=>`<i style="--c:var(--${x.cat})"></i>`).join("")}</span></button>`;
+ }
+ $("grid").innerHTML=h;
+}
+
+function detail(){
+ const h=C.hij(sel),E=C.evs(sel,on),r=hor(sel),ram=h.m===9;
+ const lab={fajr:ram?"Fajr · fin du souhour":"Fajr",maghrib:ram?"Maghrib · iftar":"Maghrib"};
+ const pr=r?`<div class="pr" aria-label="Horaires de prière à ${esc(lieu.nom)}">${P.NOMS.map(([k,n])=>`<div class="${ram&&(k==="fajr"||k==="maghrib")?"x":""}"><span>${lab[k]||n}</span><b>${P.hhmm(r[k])}</b></div>`).join("")}</div>`:"";
+ $("det").innerHTML=`<h3>${cap(FL.format(sel))}</h3><p class="sub">${hs(h)} · <span class="ar">${h.d} ${HA[h.m-1]}</span> · ${esc(lieu.nom)}</p>`+pr+
+  (E.length?E.map(x=>`<div class="ev" style="--c:var(--${x.cat})"><i></i><div><b>${x.t}${x.disc?'<span class="tag">divergence</span>':""}</b><p>${x.desc}</p></div></div>`).join(""):`<p class="none">Aucun événement particulier ce jour. ${NOTES[h.m]?HM[h.m-1]+" : "+NOTES[h.m]+".":""}</p>`);
+}
+
+function upcoming(){
+ const L=C.groups(T0,400,on).filter(g=>!g.x.minor&&days(T0,g.end)>=0).slice(0,14);
+ $("up").innerHTML=L.map(g=>{const n=Math.max(0,days(T0,g.start)),sp=days(g.start,g.end);return `<li data-d="${key(g.start)}" tabindex="0"><span class="dt">${FS.format(g.start)}</span><span class="nm" style="--c:var(--${g.x.cat})"><i></i>${g.x.gt}${sp>0?` <span class="in2">· ${sp+1} jours</span>`:""}</span><span class="in2">${inD(n)}</span></li>`}).join("")||'<li>Aucun événement avec ces filtres.</li>';
+}
+
+function all(){moon();header();prochaine();grid();detail();upcoming()}
+function pick(d){sel=d;if(d.getMonth()!==view.getMonth()||d.getFullYear()!==view.getFullYear())view=new Date(d.getFullYear(),d.getMonth(),1,12);grid();detail();if(innerWidth<900)$("det").scrollIntoView({behavior:"smooth",block:"start"})}
+
+$("grid").addEventListener("click",ev=>{const c=ev.target.closest(".c");if(c){sel=parse(c.dataset.d);grid();detail()}});
+$("up").addEventListener("click",ev=>{const li=ev.target.closest("li[data-d]");if(li)pick(parse(li.dataset.d))});
+$("up").addEventListener("keydown",ev=>{const li=ev.target.closest("li[data-d]");if(li&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();pick(parse(li.dataset.d))}});
+$("prev").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1,12);grid()};
+$("nextM").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1,12);grid()};
+$("tod").onclick=()=>pick(new Date(T0));
+document.addEventListener("keydown",ev=>{
+ if(ev.key==="Escape"&&$("ov").classList.contains("on")){fermer();return}
+ if($("ov").classList.contains("on")||ev.target.closest("input,select,textarea"))return;
+ if(ev.key==="ArrowLeft")$("prev").click();if(ev.key==="ArrowRight")$("nextM").click()});
+filters();
+$("filters").addEventListener("click",ev=>{const b=ev.target.closest(".chip");if(!b)return;const k=b.dataset.k;on[k]=on[k]?0:1;b.setAttribute("aria-pressed",!!on[k]);LS.set("on",on);header();grid();detail();upcoming()});
+$("adj").addEventListener("change",ev=>{adj=+ev.target.value;LS.set("adj",adj);C=CM.creer({adj,ajustements:CM_AJUSTEMENTS});all()});
+
+// ---- Panneau ville ----
+$("meth").innerHTML=Object.entries(P.METHODES).map(([k,m])=>`<option value="${k}">${esc(m.nom)}</option>`).join("");
+let tzs=[];try{tzs=Intl.supportedValuesOf("timeZone")}catch(e){tzs=[...new Set(V.map(v=>v.tz))].sort()}
+if(!tzs.includes(myTz))tzs.unshift(myTz);
+$("tz").innerHTML=tzs.map(z=>`<option>${esc(z)}</option>`).join("");
+function liste(){
+ const q=norm($("q").value.trim());
+ const L=V.filter(v=>!q||norm(v.nom+" "+v.pays).includes(q)).slice(0,40);
+ $("res").innerHTML=L.map(v=>`<li><button data-i="${V.indexOf(v)}" aria-current="${v.nom===lieu.nom&&v.pays===lieu.pays}">${esc(v.nom)}<small>${esc(v.pays)}</small></button></li>`).join("")||`<li style="padding:10px 12px;color:var(--mut)">Ville absente : utilise ta position ou saisis ses coordonnées.</li>`;
+}
+function etat(){$("cur").textContent="Actuellement : "+lieu.nom;$("meth").value=meth;$("asr").value=String(asr);$("lat").value=lieu.lat;$("lng").value=lieu.lng;$("tz").value=lieu.tz}
+let retour=null;
+function ouvrir(){retour=document.activeElement;$("q").value="";liste();etat();$("msg").textContent="";$("ov").classList.add("on");$("q").focus()}
+function fermer(){$("ov").classList.remove("on");(retour||$("lieuBtn")).focus()}
+function choisir(l,changeMeth){lieu=l;LS.set("lieu",lieu);if(changeMeth){meth=methDe(l.tz);LS.set("meth",meth)}etat();liste();prochaine();detail()}
+$("lieuBtn").onclick=ouvrir;$("close").onclick=fermer;
+$("ov").addEventListener("click",ev=>{if(ev.target===$("ov"))fermer()});
+$("q").addEventListener("input",liste);
+$("res").addEventListener("click",ev=>{const b=ev.target.closest("button[data-i]");if(!b)return;const v=V[+b.dataset.i];choisir({nom:v.nom,pays:v.pays,lat:v.lat,lng:v.lng,tz:v.tz},false);meth=v.meth;LS.set("meth",meth);etat();prochaine();detail();$("msg").textContent=v.nom+" choisie. Méthode proposée : "+P.METHODES[meth].nom+"."});
+$("meth").onchange=e=>{meth=e.target.value;LS.set("meth",meth);prochaine();detail()};
+$("asr").onchange=e=>{asr=+e.target.value;LS.set("asr",asr);prochaine();detail()};
+$("cust").onclick=()=>{
+ const la=parseFloat(String($("lat").value).replace(",",".")),lo=parseFloat(String($("lng").value).replace(",","."));
+ if(!(la>=-66&&la<=66&&lo>=-180&&lo<=180)){$("msg").textContent="Coordonnées invalides (latitude entre −66 et 66, longitude entre −180 et 180).";return}
+ choisir({nom:"Lieu personnalisé",pays:"",lat:la,lng:lo,tz:$("tz").value},false);$("msg").textContent="Coordonnées enregistrées."};
+$("geo").onclick=()=>{
+ if(!navigator.geolocation){$("msg").textContent="La localisation n'est pas disponible dans ce navigateur.";return}
+ $("msg").textContent="Recherche de ta position…";
+ navigator.geolocation.getCurrentPosition(p=>{
+  const la=+p.coords.latitude.toFixed(4),lo=+p.coords.longitude.toFixed(4);
+  let best=null,bd=1e9;for(const v of V){const d=(v.lat-la)**2+((v.lng-lo)*Math.cos(la*Math.PI/180))**2;if(d<bd){bd=d;best=v}}
+  const proche=best&&Math.sqrt(bd)*111<25;
+  choisir({nom:proche?best.nom:"Ma position",pays:proche?best.pays:"",lat:la,lng:lo,tz:myTz},true);
+  $("msg").textContent="Position trouvée"+(proche?" près de "+best.nom:"")+".";
+ },()=>{$("msg").textContent="Position refusée ou indisponible ici. Choisis une ville ou saisis des coordonnées."},{timeout:10000,maximumAge:864e5});
+};
+
+// ---- Export .ics ----
+const nEv=t=>(t.match(/BEGIN:VEVENT/g)||[]).length;
+try{const y=LS.get("yrs",null);if(y)$("yrs").value=String(y);$("alm").checked=LS.get("alm",true)}catch(e){}
+$("yrs").onchange=e=>LS.set("yrs",+e.target.value);$("alm").onchange=e=>LS.set("alm",e.target.checked);
+let dl=null;
+window.claude?.use?.("downloads").then(x=>{dl=x}).catch(()=>{});
+function telecharger(nom,txt){
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/calendar"}));a.download=nom;document.body.appendChild(a);a.click();
+ setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+}
+$("ics").onclick=async()=>{
+ const txt=C.ics(T0,Math.round(+$("yrs").value*365.25),{on,rappel:$("alm").checked}),ok=$("ok"),n=nEv(txt);
+ try{if(dl){await dl.save({filename:"calendrier-musulman.ics",data:txt});ok.textContent=n+" événements prêts : ouvre le fichier pour les ajouter à ton agenda.";return}}catch(e){}
+ if(!window.claude){try{telecharger("calendrier-musulman.ics",txt);ok.textContent=n+" événements téléchargés : ouvre le fichier pour les ajouter à ton agenda.";return}catch(e){}}
+ try{await navigator.clipboard.writeText(txt);ok.textContent="Téléchargement indisponible ici : le contenu .ics ("+n+" événements) a été copié."}catch(e){ok.textContent="Export impossible dans cette vue."}
+};
+
+all();
+setInterval(prochaine,60000);
+}
+</script>
+</body>
+</html>

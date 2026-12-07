@@ -1,0 +1,14 @@
+{
+  "name": "calendrier-musulman",
+  "version": "1.0.0",
+  "description": "Calendrier musulman : fêtes, jours de jeûne obligatoires et recommandés, horaires de prière par ville, agenda .ics auquel s'abonner.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "ics": "node scripts/generer-ics.js",
+    "test": "node scripts/tests.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
