@@ -4,7 +4,7 @@ Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman
 
 Ce calendrier tient en une seule page web : pas de compte à créer, pas de publicité, aucun traceur. Tout est calculé dans le navigateur.
 
-**Site :** `https://yumhira.github.io/calendrier-musulman/` (à remplacer après activation de GitHub Pages)
+**Site :** `https://yumhira.github.io/calendrier-musulman/`
 
 ## Ce qu'il contient
 
