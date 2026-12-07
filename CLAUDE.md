@@ -18,6 +18,11 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 - Le projet ne comporte ni serveur, ni compte, ni traceur, ni dépendance à l'exécution. Tout est calculé dans le navigateur, et les données personnelles (jeûnes notés, réglages) restent dans le `localStorage`.
 - Le site s'installe comme application (PWA) sous le nom « Calendrier musulman ».
 
+### Équipe
+
+- **Haytham** (GitHub : `Yumhira`) : créateur et propriétaire du dépôt. Il valide les annonces (label `validée`) et les choix du projet.
+- **Diae** : collaborateur. Il est à l'origine des listes « À faire » et du contexte ajouté à chaque événement.
+
 ### Ce qui est volontairement exclu
 
 - **Les heures de prière.** Haytham a demandé explicitement de ne garder que le calendrier.
@@ -99,7 +104,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 
 - Chaque affirmation cite sa source (Boukhari, Muslim, Tirmidhi, Nasa'i, sourate). Choisis l'avis le plus répandu et reste neutre sur les sujets qui divisent.
 - Pour les événements marqués `disc`, écris d'abord qu'aucun acte n'est prescrit pour cette date, puis propose seulement des actes valables toute l'année.
-- Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion d'un proche de Haytham : une courte explication du jour, puis les étapes, par exemple pour le jour de l'Aïd. Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
+- Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion de Diae : une courte explication du jour, puis les étapes, par exemple pour le jour de l'Aïd. Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
 - **Ces textes n'ont pas encore été validés par une personne de savoir.** Après chaque modification de `js/langues.js`, relance `node scripts/relecture.js` pour mettre à jour `docs/relecture-textes.md`.
 - Les trois langues doivent dire la même chose. Toute nouvelle clé se met dans `fr`, `en` et `ar`, et le français fait foi.
 
@@ -110,10 +115,10 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 - Pour l'arabe, utilise les propriétés CSS logiques (`padding-inline-start`, etc.).
 - Le site affiche « Créé par Haytham » dans « À propos ». Le README, le `LICENSE` (« Haytham et contributeurs ») et le `package.json` le mentionnent aussi.
 
-## Façon de travailler avec Haytham
+## Façon de travailler avec l'équipe
 
-- Il écrit en français, de façon informelle, et attend qu'on fasse le travail directement, sans longue proposition préalable.
-- Il préfère les explications courtes et concrètes. Réponds-lui en français.
+- Haytham et Diae écrivent en français, de façon informelle, et attendent qu'on fasse le travail directement, sans longue proposition préalable.
+- Ils préfèrent les explications courtes et concrètes. Réponds en français.
 - Messages de commit en français, à l'impératif ou au nominatif, qui décrivent le changement visible.
 - Ne fais pas de push forcé sur `main`. Le workflow `agenda.yml` peut avoir ajouté un commit de `.ics` entre-temps : fais `git pull --rebase` avant de pousser.
 
