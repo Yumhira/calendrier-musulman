@@ -19,7 +19,7 @@ python3 -m http.server 8765      # puis ouvre http://localhost:8765
 ## Façon de travailler
 
 1. Récupère les derniers changements : `git pull --rebase origin main`.
-2. Crée une branche pour ton travail : `git switch -c nom-du-changement`.
+2. **Crée toujours une branche distincte** pour chaque changement, avant tout commit : `git switch -c nom-du-changement`. Ne travaille jamais directement sur `main`.
 3. Fais ton changement, puis vérifie :
 
    ```sh
@@ -33,7 +33,9 @@ python3 -m http.server 8765      # puis ouvre http://localhost:8765
 5. Mets à jour `CLAUDE.md`.
 6. Pousse ta branche et ouvre une pull request vers `main`. Haytham la relit avant la fusion.
 
-Pour une petite correction évidente, comme une faute de frappe, un push direct sur `main` reste possible. Ne fais jamais de push forcé : des robots GitHub ajoutent eux-mêmes des commits sur `main`, par exemple pour régénérer les agendas.
+**Règle : on ne pousse jamais directement sur `main`**, même pour une faute de frappe. Chaque changement passe par sa propre branche et une pull request. Une branche par sujet : ne mélange pas deux changements sans rapport dans la même branche.
+
+Ne fais jamais de push forcé sur `main` : des robots GitHub y ajoutent eux-mêmes des commits, par exemple pour régénérer les agendas.
 
 ## Règles du projet
 
