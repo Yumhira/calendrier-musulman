@@ -35,7 +35,7 @@ function ecrire(fichier, txt) {
 
 for (const pays of Object.keys(ANNONCES)) {
   const C = CM.creer({ ajustements: ANNONCES[pays], langue: "fr" });
-  const nom = "Calendrier musulman" + (pays === "calcul" ? "" : " (" + CM.LANGUES.fr.sources[pays] + ")");
+  const nom = "Calendrier musulman";
   for (const [suffixe, op] of [["", {}], ["-rappels", { rappel: true }], ["-lundi-jeudi", { hebdo: true }], ["-lundi-jeudi-rappels", { hebdo: true, rappel: true }]]) {
     ecrire(pays + suffixe + ".ics", C.ics(debut, n, Object.assign({ stamp, on: tout, nom }, op)));
   }

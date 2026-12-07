@@ -4,6 +4,7 @@
   "description": "Calendrier musulman en français, anglais et arabe : dates hégiriennes, fêtes, jours de jeûne, suivi des jeûnes, agendas .ics par pays.",
   "private": true,
   "license": "MIT",
+  "author": "Haytham",
   "scripts": {
     "test": "node scripts/tests.js",
     "ics": "node scripts/generer-ics.js",

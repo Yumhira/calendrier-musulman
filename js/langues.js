@@ -57,7 +57,7 @@
       },
       sources: { calcul: "Calcul Umm al-Qura", arabie: "Arabie saoudite", france: "France", belgique: "Belgique", maroc: "Maroc", algerie: "Algérie", tunisie: "Tunisie" },
       ui: {
-        titre: "Calendrier musulman", installer: "Installer", reglages: "Réglages", fermer: "Fermer",
+        titre: "Calendrier musulman", auteur: "Créé par Haytham", installer: "Installer", reglages: "Réglages", fermer: "Fermer",
         tJour: "Jour", tMois: "Mois", tJeunes: "Jeûnes", tAvenir: "À venir",
         retour: "Revenir à aujourd'hui", partager: "Partager", copie: "Lien copié", aujourdhui: "Aujourd'hui",
         moisPrec: "Mois précédent", moisSuiv: "Mois suivant", et: "et", ceMois: "Ce mois-ci", aucunMois: "Pas d'événement ce mois-ci avec ces réglages.",
@@ -134,7 +134,7 @@
       },
       sources: { calcul: "Umm al-Qura calculation", arabie: "Saudi Arabia", france: "France", belgique: "Belgium", maroc: "Morocco", algerie: "Algeria", tunisie: "Tunisia" },
       ui: {
-        titre: "Muslim calendar", installer: "Install", reglages: "Settings", fermer: "Close",
+        titre: "Muslim calendar", auteur: "Created by Haytham", installer: "Install", reglages: "Settings", fermer: "Close",
         tJour: "Day", tMois: "Month", tJeunes: "Fasts", tAvenir: "Upcoming",
         retour: "Back to today", partager: "Share", copie: "Link copied", aujourdhui: "Today",
         moisPrec: "Previous month", moisSuiv: "Next month", et: "and", ceMois: "This month", aucunMois: "No events this month with these settings.",
@@ -208,7 +208,7 @@
       },
       sources: { calcul: "حساب أم القرى", arabie: "السعودية", france: "فرنسا", belgique: "بلجيكا", maroc: "المغرب", algerie: "الجزائر", tunisie: "تونس" },
       ui: {
-        titre: "التقويم الإسلامي", installer: "تثبيت", reglages: "الإعدادات", fermer: "إغلاق",
+        titre: "التقويم الإسلامي", auteur: "من إعداد هيثم", installer: "تثبيت", reglages: "الإعدادات", fermer: "إغلاق",
         tJour: "اليوم", tMois: "الشهر", tJeunes: "الصيام", tAvenir: "القادم",
         retour: "العودة إلى اليوم", partager: "مشاركة", copie: "تم نسخ الرابط", aujourdhui: "اليوم",
         moisPrec: "الشهر السابق", moisSuiv: "الشهر التالي", et: "و", ceMois: "هذا الشهر", aucunMois: "لا مناسبات هذا الشهر بهذه الإعدادات.",

@@ -10,7 +10,9 @@
 <meta name="theme-color" content="#0d1330" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Calendrier">
+<meta name="apple-mobile-web-app-title" content="Calendrier musulman">
+<meta name="application-name" content="Calendrier musulman">
+<meta name="author" content="Haytham">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" type="image/png" sizes="32x32" href="icones/favicon-32.png">
 <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
@@ -269,11 +271,13 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .up .nm small{display:block;font-size:13px;color:var(--mut);font-weight:400}
 .up .dans{font-size:14px;color:var(--mut);white-space:nowrap}
 .foot{margin:18px 0 0;font-size:13px;color:var(--mut);max-width:64ch}
+.foot.auteur{margin-top:10px;font-size:14px;color:var(--ink);font-weight:500}
 </style>
 <section class="view" id="v-avenir" aria-labelledby="at">
  <h2 class="vt" id="at" data-t="aVenir">À venir</h2>
  <ol class="up" id="up"></ol>
  <p class="foot" data-t="foot"></p>
+ <p class="foot auteur" data-t="auteur">Créé par Haytham</p>
 </section>
 </main>
 
@@ -360,7 +364,8 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
   </div>
   <div class="grp">
    <h3 data-t="apropos">À propos</h3>
-   <p style="margin-top:0"><span data-t="aproposT"></span> <a href="https://github.com/Yumhira/calendrier-musulman" dir="ltr">github.com/Yumhira/calendrier-musulman</a></p>
+   <p style="margin-top:0;color:var(--ink);font-weight:500" data-t="auteur">Créé par Haytham</p>
+   <p><span data-t="aproposT"></span> <a href="https://github.com/Yumhira/calendrier-musulman" dir="ltr">github.com/Yumhira/calendrier-musulman</a></p>
   </div>
  </div>
 </div>

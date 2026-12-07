@@ -1,5 +1,7 @@
 # Calendrier musulman
 
+Créé par **Haytham**.
+
 Un calendrier libre qui rassemble tout ce qui compte dans l'année d'un musulman : le Ramadan, les fêtes, les jours de jeûne recommandés, les jours où le jeûne est interdit et les nuits importantes. Il permet aussi de noter ses jeûnes et de suivre les jours de Ramadan à rattraper.
 
 Ce calendrier tient en une seule page web, en français, en anglais et en arabe : pas de compte à créer, pas de publicité, aucun traceur. Tout est calculé et enregistré dans le navigateur.
