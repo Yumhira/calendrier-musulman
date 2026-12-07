@@ -1,0 +1,118 @@
+# CLAUDE.md : contexte du projet pour un agent
+
+Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau collaborateur. Lis-le avant de modifier quoi que ce soit. Mets-le à jour quand une décision ou une structure change.
+
+## En bref
+
+**Calendrier musulman** est une application web libre (licence MIT) créée par **Haytham** (GitHub : `Yumhira`). Elle rassemble les événements de l'année d'un musulman : Ramadan, fêtes, jeûnes recommandés, jours où le jeûne est interdit, nuits importantes et jeûnes du lundi et du jeudi. Elle sert aussi à noter ses jeûnes et à suivre les jours de Ramadan à rattraper.
+
+- Site : https://yumhira.github.io/calendrier-musulman/
+- Dépôt : https://github.com/Yumhira/calendrier-musulman, branche `main`. GitHub Pages publie la racine de `main`.
+- Langues : français (langue de référence), anglais et arabe (affiché de droite à gauche).
+- Le projet ne comporte ni serveur, ni compte, ni traceur, ni dépendance à l'exécution. Tout est calculé dans le navigateur, et les données personnelles (jeûnes notés, réglages) restent dans le `localStorage`.
+- Le site s'installe comme application (PWA) sous le nom « Calendrier musulman ».
+
+### Ce qui est volontairement exclu
+
+- **Les heures de prière.** Haytham a demandé explicitement de ne garder que le calendrier.
+- **Les bibliothèques et les étapes de build.** Le projet reste en HTML, CSS et JS écrits à la main, servis tels quels.
+
+## Organisation des fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `index.html` | Toute l'interface (HTML, CSS, JS dans un seul fichier). Onglets Jour, Mois, Jeûnes, À venir et Réglages. Bandeau d'installation PWA, avec un cas iOS (« Sur l'écran d'accueil »). |
+| `js/calendrier.js` | Le moteur, en module UMD (navigateur et Node). `CM.creer({adj, ajustements, langue})` renvoie `{hij, evs, groups, ics, adj, T}`. |
+| `js/langues.js` | Tous les textes en fr, en et ar : `mois`, `notes`, `cats`, `ev` (titres), `court`, `desc` (explications), `faire` (listes « À faire »), `sources`, `ui`. |
+| `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie`, `tunisie`). Toutes les listes sont vides pour l'instant. |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v11`). |
+| `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA. `short_name` vaut « Calendrier musulman ». |
+| `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
+| `scripts/generer-ics.js` | Régénère les 17 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
+| `scripts/tests.js` | Tests du moteur (dates, événements, ICS). Doit afficher « Tous les tests passent. » |
+| `scripts/audit.py` | Audit visuel Playwright : textes coupés, éléments hors écran, erreurs JS. Il faut un serveur local sur le port 8765. |
+| `scripts/relecture.js` | Génère `docs/relecture-textes.md`, qui rassemble tous les textes religieux dans les trois langues pour une relecture par une personne de savoir. |
+| `scripts/rappel-annonce.js`, `scripts/appliquer-annonce.js` | Automatisation des annonces de début de mois (voir plus bas). |
+| `.github/workflows/` | `agenda.yml` régénère les `.ics` (à chaque push qui touche le moteur ou les textes, chaque mois, ou à la main). `rappel-annonce.yml` et `appliquer-annonce.yml` gèrent les annonces. |
+| `.github/ISSUE_TEMPLATE/annonce.yml` | Formulaire d'issue « Annonce d'un début de mois ». |
+
+## Commandes
+
+```bash
+node scripts/tests.js          # npm test
+node scripts/generer-ics.js    # npm run ics
+node scripts/relecture.js      # npm run relecture
+python3 -m http.server 8765 &  # puis :
+python3 scripts/audit.py       # npm run audit (Playwright requis)
+```
+
+Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régénère les `.ics`, lance l'audit (qui doit afficher « 0 problème(s) ») et incrémente `VERSION` dans `sw.js`. Sans ce dernier point, les utilisateurs installés garderont l'ancienne version en cache.
+
+## Fonctionnement du moteur
+
+- **Dates hégiriennes.** Le moteur utilise `Intl.DateTimeFormat` avec le calendrier `islamic-umalqura`. Il applique ensuite les ajustements du pays choisi et le décalage personnel de l'utilisateur (`adj`, de −2 à +2 jours).
+- **Ajustements.** Une entrée `{mois: "1448-09", debut: "2027-02-09", source: "…"}` décale les dates à partir de ce jour. Le jour du mois est plafonné à 30 : on n'affiche jamais de « 31 Cha'bane ».
+- **Événements.** `evs(date)` renvoie les objets `{id, cat, t, gt, desc, faire, g, major, minor, disc, grille, jeune}`.
+  - Catégories : `ram`, `fete`, `sun` (jeûne recommandé), `int` (jeûne interdit), `nuit`, `heb` (lundi, jeudi, vendredi).
+  - `disc` vaut vrai pour le Mawlid, l'Isra wal-Mi'raj et la mi-Cha'bane, qui sont signalés « divergence » et peuvent être masqués.
+  - Les jours blancs et le jeûne du lundi et du jeudi ne sont jamais proposés pendant le Ramadan ni les jours où le jeûne est interdit.
+- **Groupes.** `groups()` réunit les jours consécutifs d'un même événement (par exemple tout le Ramadan). La clé de groupe est `g = id(+"-"+n)+"|"+année+"|"+mois`.
+- **ICS (RFC 5545).**
+  - Lignes repliées à 75 octets, en coupant par caractère et jamais au milieu d'un emoji.
+  - `DTSTAMP` en UTC (suffixe `Z`).
+  - Événements sur la journée entière, avec `TRANSP:TRANSPARENT`.
+  - Alarme `VALARM` 4 h avant, seulement dans les fichiers `-rappels`.
+  - `X-WR-CALNAME` vaut « Calendrier musulman ». `REFRESH-INTERVAL` et `X-PUBLISHED-TTL` valent 12 h.
+  - **Les UID sont stables** : `id-année-mois(-AAAAMMJJ pour les événements hebdomadaires)@calendrier-musulman`. Ne change jamais leur format. Les agendas abonnés y verraient de nouveaux événements et garderaient les anciens en double.
+  - **Emoji en tête de titre.** Les agendas ignorent la couleur par événement, donc un emoji la remplace : 🌙 Ramadan, 🎉 Aïd, ✅ jeûne recommandé et lundi/jeudi, ⛔ jeûne interdit, ✨ nuits, 📅 nouvel an, 🕌 vendredi, 📖 commémorations. Le tableau est dans `calendrier.js` (`EMOJI_ID`, `EMOJI_CAT`).
+  - La description contient l'explication, puis la liste « À faire », puis la date hégirienne.
+
+## Agenda du téléphone
+
+L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y tient : les dates corrigées après une annonce doivent arriver toutes seules.
+
+- La section Réglages, « Agenda du téléphone », contient :
+  - l'option « Rappel la veille », qui choisit le fichier `-rappels` ;
+  - un bouton « Ajouter à Google Agenda », qui ouvre `https://calendar.google.com/calendar/r?cid=<webcal encodé>` ;
+  - l'adresse `https://…/ics/<pays>(-rappels).ics` avec un bouton Copier.
+- Le bouton webcal « Ajouter à mon agenda » a été **retiré à la demande de Haytham**. Sur iPhone, Mac et Outlook, l'utilisateur copie l'adresse et l'ajoute comme calendrier avec abonnement.
+- Limites connues de Google Agenda :
+  - Le lien `cid` ne fonctionne que **depuis un ordinateur**. L'appli mobile n'ajoute rien.
+  - Le premier chargement peut prendre des heures.
+  - Sur iPhone, il faut activer l'agenda dans calendar.google.com/calendar/syncselect.
+  - Google ignore les `VALARM` des agendas abonnés. Haytham l'a accepté.
+- **Problème ouvert (décembre 2026).** Haytham dit que l'ajout sur Google Agenda « n'importe rien ». Le fichier est valide (910 événements lus sans erreur par la bibliothèque Python `icalendar`) et servi en `text/calendar`. La cause la plus probable est un ajout depuis le téléphone ou le délai de Google. Il n'a pas encore précisé.
+
+## Annonces de début de mois (Nuit du doute)
+
+1. Le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da, `rappel-annonce.yml` ouvre une issue de rappel qui mentionne `@Yumhira`.
+2. Tout le monde peut proposer une annonce avec le formulaire d'issue `annonce.yml`. La source est obligatoire.
+3. Quand Haytham ajoute le label **`validée`**, `appliquer-annonce.yml` lance `scripts/appliquer-annonce.js`. Le script lit le formulaire, valide les données, réécrit `js/ajustements.js` et commit. `agenda.yml` régénère ensuite les `.ics`.
+
+## Contenu religieux : règles à respecter
+
+- Chaque affirmation cite sa source (Boukhari, Muslim, Tirmidhi, Nasa'i, sourate). Choisis l'avis le plus répandu et reste neutre sur les sujets qui divisent.
+- Pour les événements marqués `disc`, écris d'abord qu'aucun acte n'est prescrit pour cette date, puis propose seulement des actes valables toute l'année.
+- Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion d'un proche de Haytham : une courte explication du jour, puis les étapes, par exemple pour le jour de l'Aïd. Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
+- **Ces textes n'ont pas encore été validés par une personne de savoir.** Après chaque modification de `js/langues.js`, relance `node scripts/relecture.js` pour mettre à jour `docs/relecture-textes.md`.
+- Les trois langues doivent dire la même chose. Toute nouvelle clé se met dans `fr`, `en` et `ar`, et le français fait foi.
+
+## Interface et style
+
+- Les choix de design ont été faits pour éviter un rendu « généré par IA ». Les événements doivent se repérer d'un coup d'œil : couleurs par catégorie, barres qui s'étendent sur plusieurs jours dans la vue Mois, pastilles pour le lundi et le jeudi.
+- Les libellés ne doivent jamais être coupés au milieu d'un mot. La fonction `ajuster()` (vue Mois) essaie des versions plus courtes et des tailles plus petites, et ne passe à la ligne qu'entre deux mots. L'audit vérifie ce point.
+- Pour l'arabe, utilise les propriétés CSS logiques (`padding-inline-start`, etc.).
+- Le site affiche « Créé par Haytham » dans « À propos ». Le README, le `LICENSE` (« Haytham et contributeurs ») et le `package.json` le mentionnent aussi.
+
+## Façon de travailler avec Haytham
+
+- Il écrit en français, de façon informelle, et attend qu'on fasse le travail directement, sans longue proposition préalable.
+- Il préfère les explications courtes et concrètes. Réponds-lui en français.
+- Messages de commit en français, à l'impératif ou au nominatif, qui décrivent le changement visible.
+- Ne fais pas de push forcé sur `main`. Le workflow `agenda.yml` peut avoir ajouté un commit de `.ics` entre-temps : fais `git pull --rebase` avant de pousser.
+
+## Pistes envisagées, non faites
+
+- Un abonnement par catégorie (fêtes, jeûnes, nuits, etc.) pour que chaque catégorie ait sa propre couleur dans l'agenda. Proposé, mais Haytham a choisi les emojis dans un seul lien.
+- Remplir `js/ajustements.js` au fil des annonces réelles, à commencer par le Ramadan 1448 (février 2027).
+- Faire relire `docs/relecture-textes.md` par un imam ou un enseignant.
