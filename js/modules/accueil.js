@@ -126,6 +126,29 @@ APP.module({
 .faire li{margin:6px 0;padding-inline-start:4px}
 .faire li::marker{color:var(--c)}
 .ev.n>p{margin:0}
+/* Mouvement */
+.ciel.entree .lune{animation:lever 1s var(--sortie) both}
+@keyframes lever{from{opacity:0;transform:translateY(18px) rotate(-12deg)}}
+.ciel.entree .hj,.ciel.entree .gd{animation:apparait .5s var(--sortie) both}
+.ciel.entree .hj{animation-delay:.06s}
+.ciel.entree .grad button{transform-origin:bottom;animation:pousse .5s var(--sortie) both;animation-delay:calc(.25s + var(--i) * 16ms)}
+@keyframes pousse{from{transform:scaleY(0)}}
+.c{transition:background-color .15s}
+.mos.suiv,.mos.prec{animation:glisse .26s var(--sortie)}
+.mos.suiv{--sx:1}.mos.prec{--sx:-1}
+:root[dir=rtl] .mos.suiv{--sx:-1}:root[dir=rtl] .mos.prec{--sx:1}
+@keyframes glisse{from{opacity:0;transform:translateX(calc(var(--sx) * 28px))}}
+.mos.suiv .b,.mos.prec .b{transform-origin:left;animation:etire .4s .08s var(--sortie) both}
+:root[dir=rtl] .mos.suiv .b,:root[dir=rtl] .mos.prec .b{transform-origin:right}
+@keyframes etire{from{transform:scaleX(0)}}
+.fiche[open]{animation:fiche-in .3s var(--sortie)}
+.fiche[open]::backdrop{animation:voile .3s ease-out}
+@keyframes fiche-in{from{opacity:0;transform:translateY(24px) scale(.98)}}
+@media(max-width:639px){.fiche[open]{animation-name:fiche-bas}@keyframes fiche-bas{from{transform:translateY(100%)}}}
+@keyframes voile{from{opacity:0}}
+.fiche .suiv,.fiche .prec{animation:glisse .24s var(--sortie)}
+.fiche .suiv{--sx:1}.fiche .prec{--sx:-1}
+:root[dir=rtl] .fiche .suiv{--sx:-1}:root[dir=rtl] .fiche .prec{--sx:1}
 .ev .conf{margin:8px 0 0;font-size:15px}
 /* Premier lancement */
 .bv .fb{padding:8px 20px calc(24px + var(--sb))}
@@ -193,10 +216,11 @@ APP.module({
   init() {
     const { $, parse, key, add, etat: E } = APP;
     const fiche = $("fiche");
-    APP.ouvrirJour = d => {
+    APP.ouvrirJour = (d, sens) => {
       E.sel = d;
       if (d.getMonth() !== E.view.getMonth() || d.getFullYear() !== E.view.getFullYear()) E.view = new Date(d.getFullYear(), d.getMonth(), 1, 12);
       APP.tout(); this.fiche();
+      if (sens && fiche.open) for (const id of ["tete", "evs", "suiviIn"]) APP.rejouer($(id), sens > 0 ? "suiv" : "prec");
       if (!fiche.open) { try { fiche.showModal(); } catch (e) { fiche.setAttribute("open", ""); } }
       fiche.querySelector(".fb").scrollTop = 0;
       try { history.replaceState(null, "", "#d-" + key(d)); } catch (e) {}
@@ -205,8 +229,8 @@ APP.module({
     fiche.addEventListener("close", () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} });
     fiche.addEventListener("click", e => { if (e.target === fiche) fermer(); });
     $("ficheX").onclick = fermer;
-    $("jPrec").onclick = () => APP.ouvrirJour(add(E.sel, -1));
-    $("jSuiv").onclick = () => APP.ouvrirJour(add(E.sel, 1));
+    $("jPrec").onclick = () => APP.ouvrirJour(add(E.sel, -1), -1);
+    $("jSuiv").onclick = () => APP.ouvrirJour(add(E.sel, 1), 1);
 
     const ouvrirDe = e => { const b = e.target.closest("[data-d]"); if (b) APP.ouvrirJour(parse(b.dataset.d)); };
     for (const id of ["grid", "mlist", "prochains", "strip"]) $(id).addEventListener("click", ouvrirDe);
@@ -214,10 +238,10 @@ APP.module({
     $("ajd").onclick = () => APP.ouvrirJour(new Date(E.T0));
     $("toutVoir").onclick = () => APP.va("avenir");
 
-    const moisDe = n => { E.view = new Date(E.view.getFullYear(), E.view.getMonth() + n, 1, 12); this.mois(); };
+    const moisDe = n => { E.view = new Date(E.view.getFullYear(), E.view.getMonth() + n, 1, 12); this.mois(); APP.rejouer($("grid"), n > 0 ? "suiv" : "prec"); };
     $("prev").onclick = () => moisDe(-1);
     $("nextM").onclick = () => moisDe(1);
-    $("tod").onclick = () => { E.view = new Date(E.T0.getFullYear(), E.T0.getMonth(), 1, 12); this.mois(); };
+    $("tod").onclick = () => { const avant = E.view; E.view = new Date(E.T0.getFullYear(), E.T0.getMonth(), 1, 12); this.mois(); if (avant - E.view) APP.rejouer($("grid"), avant < E.view ? "suiv" : "prec"); };
     document.addEventListener("keydown", e => {
       if (APP.vue !== "jour" || e.target.closest("input,select,textarea")) return;
       if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
@@ -228,7 +252,7 @@ APP.module({
     $("suiviIn").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) APP.noter(E.sel, b.dataset.s); });
     $("cNoter").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) APP.noter(E.T0, b.dataset.s); });
     APP.glisser($("grid"), n => moisDe(n));
-    APP.glisser(fiche, n => APP.ouvrirJour(add(E.sel, n)));
+    APP.glisser(fiche, n => APP.ouvrirJour(add(E.sel, n), n));
     this.bienvenue();
     $("share").onclick = async () => {
       const U = APP.U, Ev = APP.C.evs(E.sel, E.on).filter(x => !x.minor || x.cat === "heb"), h = APP.C.hij(E.sel);
@@ -238,6 +262,9 @@ APP.module({
       try { await navigator.clipboard.writeText(texte + "\n" + url); APP.toast(U.copie); } catch (e) { APP.toast(url); }
     };
 
+    // Ouverture de l'appli : la Lune se lève, la graduation du mois pousse. Une seule fois.
+    $("ciel").classList.add("entree");
+    setTimeout(() => $("ciel").classList.remove("entree"), 1600);
     new ResizeObserver(() => APP.ajuster($("grid"))).observe($("grid"));
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => APP.ajuster($("grid")));
   },
@@ -323,7 +350,7 @@ APP.module({
       const dt = add(d1, i), E2 = C.evs(dt, E.on), cat = APP.categorie(E2);
       const lab = (i + 1) + " " + T.mois[h.m - 1] + ", " + F.L.format(dt) + (E2.length ? ". " + E2.map(e => e.t).join(", ") : "");
       const fait = h.m === 9 && E.S[key(dt)] === "j";
-      s += `<button data-d="${key(dt)}" class="${APP.isT(dt) ? "td" : fait ? "f" : cat ? (cat === "int" ? "x" : "k") : ""}" ${cat && cat !== "int" ? `style="--c:var(--c-${cat})"` : ""} aria-label="${esc(lab + (E.S[key(dt)] ? ". " + U[APP.ETATS[E.S[key(dt)]]] : ""))}"></button>`;
+      s += `<button data-d="${key(dt)}" class="${APP.isT(dt) ? "td" : fait ? "f" : cat ? (cat === "int" ? "x" : "k") : ""}" style="--i:${i}${cat && cat !== "int" ? `;--c:var(--c-${cat})` : ""}" aria-label="${esc(lab + (E.S[key(dt)] ? ". " + U[APP.ETATS[E.S[key(dt)]]] : ""))}"></button>`;
     }
     $("strip").innerHTML = s;
     $("sa").textContent = U.premier + ", " + APP.sansPt(F.D.format(d1));
@@ -370,7 +397,7 @@ APP.module({
       const lab = F.L.format(dt) + ", " + APP.hs(hd) + (j.Ev.length ? ". " + j.Ev.map(x => x.t).join(", ") : "") + (v ? ". " + U[APP.ETATS[v]] : "");
       const bcls = j.cat === "int" ? "x" : j.prin && j.prin.disc ? "d" : "";
       h += `<button class="${cls}" data-d="${k}" aria-label="${esc(lab)}" aria-haspopup="dialog"${APP.isT(dt) ? ' aria-current="date"' : ""} style="--run:${run}${j.cat ? `;--c:var(--c-${j.cat})` : ""}">` +
-        `<span class="g num">${dt.getDate()}</span>${v ? `<span class="ok${v === "m" ? " m" : ""}">${v === "m" ? "" : APP.ICONES.check}</span>` : ""}` +
+        `<span class="g num">${dt.getDate()}</span>${v ? `<span class="ok${v === "m" ? " m" : ""}${APP.vientDe === k + v ? " pop" : ""}">${v === "m" ? "" : APP.ICONES.check}</span>` : ""}` +
         `<span class="hd num${hd.d === 1 ? " m1" : ""}">${hd.d === 1 ? `<span class="mn">${T.mois[hd.m - 1].split(" ")[0]} </span>` : ""}${hd.d}</span>` +
         (j.cat ? `<span class="b ${bcls}${debut ? " s" : ""}${fin ? " e" : ""}"></span>` : "") +
         (j.cat2 ? `<span class="b2" style="--c2:var(--c-${j.cat2})"></span>` : "") +

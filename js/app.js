@@ -91,9 +91,10 @@ APP.choixJeune = (d, court) => {
 };
 APP.boutonsJeune = (d, court) => {
   const v = E.S[key(d)];
-  return `<div class="choix">${APP.choixJeune(d, court).map(c => `<button data-s="${c}" class="${c}" aria-pressed="${v === c}">${v === c ? ICONES.check : ""}${APP.U[APP.ETATS[c]]}</button>`).join("")}</div>`;
+  return `<div class="choix">${APP.choixJeune(d, court).map(c => `<button data-s="${c}" class="${c}${APP.vientDe === key(d) + c ? " pop" : ""}" aria-pressed="${v === c}">${v === c ? ICONES.check : ""}${APP.U[APP.ETATS[c]]}</button>`).join("")}</div>`;
 };
-APP.noter = (d, s) => { const k = key(d); if (E.S[k] === s) delete E.S[k]; else E.S[k] = s; APP.enregistrerJeunes(); APP.tout(); };
+// APP.vientDe marque le choix qui vient d'être fait, pour l'animer une seule fois.
+APP.noter = (d, s) => { const k = key(d); if (E.S[k] === s) delete E.S[k]; else { E.S[k] = s; APP.vientDe = k + s; } APP.enregistrerJeunes(); APP.tout(); APP.vientDe = null; };
 
 // Glisser vers la gauche ou la droite (téléphone) : suivant(+1) ou précédent(−1), en tenant compte de l'arabe.
 APP.glisser = (el, f) => {
@@ -105,6 +106,13 @@ APP.glisser = (el, f) => {
     if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
     f((dx < 0) !== (APP.T.dir === "rtl") ? 1 : -1);
   }, { passive: true });
+};
+
+// Rejoue une animation : retire la classe, force le calcul, la remet.
+// La classe est retirée ensuite, pour qu'un nouveau rendu ne rejoue pas l'animation.
+APP.rejouer = (el, cls) => {
+  el.classList.remove("suiv", "prec"); void el.offsetWidth; el.classList.add(cls);
+  clearTimeout(el._anim); el._anim = setTimeout(() => el.classList.remove(cls), 700);
 };
 
 APP.categorie = (Ev) => APP.PRIO.find(c => Ev.some(e => e.cat === c));
