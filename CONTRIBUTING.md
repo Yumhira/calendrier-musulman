@@ -46,7 +46,7 @@ L'application est découpée en modules : un fichier par fonction dans `js/modul
    - `id` : nom court (`"dhikr"`), qui sert aussi d'adresse (`#dhikr`) ;
    - `titre` : clé du texte du titre dans `ui` (`"tDhikr"`) ;
    - `icone` : nom d'une icône de `APP.ICONES` (ajoute-la dans `js/app.js` si besoin) ;
-   - `place` : `"outil"` pour apparaître en tuile dans « Plus » et dans le menu latéral, `"principal"` pour la barre du bas (elle en a déjà 4, à garder au maximum à 5) ;
+   - `place` : `"outil"` pour apparaître en tuile dans « Plus » et dans le menu latéral, `"principal"` pour la barre du bas (elle en a 3, à garder au maximum à 5) ;
    - `ordre` : position dans les menus ;
    - `css` : les styles propres au module, qui n'utilisent que les variables de `css/app.css` ;
    - `html()` : le contenu de la page ; `init()` : les événements ; `rendre()` : la mise à jour quand la date, la langue ou les réglages changent.

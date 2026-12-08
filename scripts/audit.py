@@ -33,7 +33,7 @@ JS = r"""
       out.push({type: 'coupé', el: nom(el), texte: el.textContent.trim().slice(0, 40), voulu: el.scrollWidth, dispo: el.clientWidth});
     }
   }
-  for (const el of document.querySelectorAll('main *, .top *')) {
+  for (const el of document.querySelectorAll('main *, .top *, dialog[open] *')) {
     if (!vis(el) || el.closest('.sheet,[hidden],svg')) continue;
     const r = el.getBoundingClientRect();
     if (r.right > innerWidth + 1 || r.left < -1) { out.push({type: 'sort de l\'écran', el: nom(el), texte: el.textContent.trim().slice(0, 30)}); }
@@ -75,11 +75,16 @@ async def main():
                         k = json.dumps({k: v for k, v in x.items() if k not in ("voulu", "dispo", "w", "h")}, ensure_ascii=False)
                         problemes.setdefault(k, set()).add(f"{lang} {theme} {w}px {lieu}")
 
-                for v in ["jour", "mois", "jeunes", "avenir", "plus"]:
+                # fiche du jour (fenêtre) sur un jour à événements, puis fermée
+                await pg.evaluate("APP.choisirJour(new Date(2027, 2, 9, 12))")
+                await pg.wait_for_timeout(250)
+                await releve("fiche")
+                await pg.evaluate("document.getElementById('fiche').close()")
+                for v in ["jour", "jeunes", "avenir", "plus"]:
                     await pg.evaluate(f"APP.va('{v}')")
                     await pg.wait_for_timeout(150)
                     await releve(v)
-                    if v == "mois":
+                    if v == "jour":
                         for i in range(nmois):
                             await pg.click("#nextM")
                             await pg.wait_for_timeout(60)

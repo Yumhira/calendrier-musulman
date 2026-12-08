@@ -129,11 +129,12 @@ APP.va = (id, garder) => {
   if (m.ouvrir) m.ouvrir();
   scrollTo(0, 0);
 };
+// Ouvre la fiche d'un jour (fenêtre de l'accueil) ; « rester » ne fait que choisir le jour.
 APP.choisirJour = (d, rester) => {
   E.sel = d;
   if (d.getMonth() !== E.view.getMonth() || d.getFullYear() !== E.view.getFullYear()) E.view = new Date(d.getFullYear(), d.getMonth(), 1, 12);
-  APP.tout();
-  if (!rester) APP.va("jour");
+  if (rester || !APP.ouvrirJour) { APP.tout(); return; }
+  APP.va("jour", true); APP.ouvrirJour(d);
 };
 
 // Textes fixes : éléments [data-t] (texte) et [data-ta] (aria-label).
@@ -159,8 +160,9 @@ function menu() {
 
 function lireAdresse() {
   const h = location.hash.slice(1), m = h.match(/^d-(\d{4})-(\d{1,2})-(\d{1,2})$/);
-  if (m) { const d = new Date(+m[1], +m[2] - 1, +m[3], 12); if (!isNaN(d)) { APP.choisirJour(d, true); APP.va("jour", true); } }
+  if (m) { const d = new Date(+m[1], +m[2] - 1, +m[3], 12); if (!isNaN(d)) APP.choisirJour(d); }
   else if (h === "reg") APP.va("plus", true);
+  else if (h === "mois") APP.va("jour", true);
   else if (APP.modules.some(x => x.id === h)) APP.va(h, true);
 }
 
