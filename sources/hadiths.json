@@ -60,7 +60,10 @@
     {"evenements": ["bara"], "affirmation": "Il jeûnait Cha'bane plus que tout autre mois hors Ramadan", "livre": "sahih-al-bukhari", "numero": 1969, "cle": "شعبان"},
     {"evenements": ["bara"], "affirmation": "Le dernier tiers de la nuit, propice à l'invocation", "livre": "sahih-al-bukhari", "numero": 1145, "cle": "ينزل"},
     {"evenements": ["bara"], "affirmation": "Le dernier tiers de la nuit, propice à l'invocation", "livre": "sahih-muslim", "numero": 758, "cle": "ينزل"},
-    {"evenements": ["doute"], "affirmation": "Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours", "livre": "sahih-al-bukhari", "numero": 1909, "cle": "لرؤيته"}
+    {"evenements": ["doute"], "affirmation": "Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours", "livre": "sahih-al-bukhari", "numero": 1909, "cle": "لرؤيته"},
+    {"evenements": ["noms"], "affirmation": "Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis", "livre": "sahih-al-bukhari", "numero": 2736, "cle": "أحصاها"},
+    {"evenements": ["noms"], "affirmation": "Même hadith", "livre": "sahih-muslim", "numero": 2677, "cle": "أحصاها"},
+    {"evenements": ["noms"], "affirmation": "La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…)", "livre": "jami-al-tirmidhi", "numero": 3507, "cle": "الرحمن"}
   ],
   "hors_bayan": [
     {"evenements": ["dix"], "affirmation": "Ibn 'Omar et Abou Hourayra disaient le takbir au marché", "source": "Boukhari, mentionné sans chaîne (mu'allaq) au début du chapitre des dix jours"},

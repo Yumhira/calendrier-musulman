@@ -75,6 +75,12 @@ for (const [m, nom] of NOTES) {
   l.push(`- **Français :** ${L.fr.notes[m]}`, `- **English:** ${L.en.notes[m]}`, `- **العربية:** ${L.ar.notes[m]}`, "");
   l.push("- [ ] Validé", "- Remarque :", "");
 }
+l.push("## Les 99 noms d'Allah", "");
+l.push("Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Aladhan, corrigés ; la translittération et les sens français et anglais ont été rédigés pour ce projet (fichier [`js/noms.js`](../js/noms.js)). En arabe, l'appli n'affiche que le nom.", "");
+l.push(`- **Introduction :** ${L.fr.ui.nomsIntro}`, `- **Note sur la liste :** ${L.fr.ui.nomsListe}`, "");
+l.push("| N° | Nom | Translittération | Sens (français) | Sens (anglais) |", "|---|---|---|---|---|");
+require("../js/noms.js").forEach(([a, t, fr, en], i) => l.push(`| ${i + 1} | ${a} | ${t} | ${fr} | ${en} |`));
+l.push("", "- [ ] Validé", "- Remarque :", "");
 l.push("## Choix de classement", "");
 l.push("Ces choix ne sont pas des textes mais engagent aussi le contenu :", "");
 l.push("- Le Mawlid, l'Isra wal-Mi'raj et la nuit de la mi-Cha'bane sont rangés dans « Commémorations discutées », affichés avec la mention « divergence », et peuvent être masqués.");

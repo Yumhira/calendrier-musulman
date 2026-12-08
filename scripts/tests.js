@@ -29,6 +29,12 @@ const rap = C.ics(CM.parse("2027-01-01"), 365, { rappel: true, stamp: new Date(2
 assert.ok(/Nuit du doute[\s\S]*?TRIGGER:PT17H/.test(rap), "rappel de la nuit du doute à 17 h");
 assert.ok(/croissant/.test(rap), "mention « à confirmer » dans l'agenda");
 
+// Les 99 noms : 99 entrées complètes, sans doublon
+const NOMS = require("../js/noms.js");
+assert.strictEqual(NOMS.length, 99, "99 noms");
+assert.ok(NOMS.every(n => n.length === 4 && n.every(x => typeof x === "string" && x.trim())), "chaque nom a arabe, translittération, sens fr et en");
+assert.strictEqual(new Set(NOMS.map(n => n[0])).size, 99, "pas de nom arabe en double");
+
 // Jeûne interdit : jamais de jeûne recommandé ni de jour « à jeûner » ce jour-là
 for (let i = 0; i < 800; i++) {
   const E = C.evs(CM.add(CM.parse("2026-12-01"), i));

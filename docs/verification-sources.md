@@ -2,72 +2,75 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-08. **60 référence(s) sur 60** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-08. **63 référence(s) sur 63** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
 | Événement | Affirmation du calendrier | Référence | Vérification | Jugement |
 |---|---|---|---|---|
-| ram | Prenez le sahour, il contient une bénédiction | [Boukhari 1923](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1923) | ✅ texte conforme | [object Object] |
-| ram | Prenez le sahour, il contient une bénédiction | [Muslim 1095](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1095) | ✅ texte conforme | [object Object] |
-| ram | Préserver son jeûne du mensonge et des disputes | [Boukhari 1903](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1903) | ✅ texte conforme | [object Object] |
+| ram | Prenez le sahour, il contient une bénédiction | [Boukhari 1923](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1923) | ✅ texte conforme | صحيح |
+| ram | Prenez le sahour, il contient une bénédiction | [Muslim 1095](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1095) | ✅ texte conforme | صحيح |
+| ram | Préserver son jeûne du mensonge et des disputes | [Boukhari 1903](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1903) | ✅ texte conforme | صحيح |
 | ram | Rompre avec des dattes fraîches, sinon sèches, sinon de l'eau | [Abou Dawoud 2356](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/2356) | ✅ texte conforme | non indiqué par Bayan |
 | ram | Rompre avec des dattes fraîches, sinon sèches, sinon de l'eau | [Tirmidhi 696](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/696) | ✅ texte conforme | Tirmidhi : « حسن غريب » |
 | ram | Invocation de rupture : Dhahaba dh-dhama'ou… | [Abou Dawoud 2357](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/2357) | ✅ texte conforme | non indiqué par Bayan |
 | ram | Qui offre à manger à un jeûneur a la même récompense | [Tirmidhi 807](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/807) | ✅ texte conforme | Tirmidhi : « حسن صحيح » |
-| ram | Qui prie les nuits de Ramadan avec foi et espérance est pardonné | [Boukhari 37](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/37) | ✅ texte conforme | [object Object] |
-| ram | Qui prie les nuits de Ramadan avec foi et espérance est pardonné | [Muslim 759](https://bayan.alwa7i.com/hadith/sahih-muslim/n/759) | ✅ texte conforme | [object Object] |
-| ram | Le Prophète ﷺ n'était jamais aussi généreux qu'en Ramadan | [Boukhari 6](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/6) | ✅ texte conforme | [object Object] |
+| ram | Qui prie les nuits de Ramadan avec foi et espérance est pardonné | [Boukhari 37](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/37) | ✅ texte conforme | صحيح |
+| ram | Qui prie les nuits de Ramadan avec foi et espérance est pardonné | [Muslim 759](https://bayan.alwa7i.com/hadith/sahih-muslim/n/759) | ✅ texte conforme | صحيح |
+| ram | Le Prophète ﷺ n'était jamais aussi généreux qu'en Ramadan | [Boukhari 6](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/6) | ✅ texte conforme | صحيح |
 | ram | L'invocation du jeûneur n'est pas rejetée | [Tirmidhi 3598](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3598) | ✅ texte conforme | Tirmidhi : « حسن » |
-| dixn | Il veillait les dix dernières nuits et réveillait sa famille | [Boukhari 2024](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2024) | ✅ texte conforme | [object Object] |
-| dixn | Il veillait les dix dernières nuits et réveillait sa famille | [Muslim 1174](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1174) | ✅ texte conforme | [object Object] |
-| dixn | Chercher Laylat al-Qadr dans les nuits impaires des dix dernières | [Boukhari 2017](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2017) | ✅ texte conforme | [object Object] |
-| qadr | Qui prie la nuit du Destin avec foi et espérance est pardonné | [Boukhari 1901](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1901) | ✅ texte conforme | [object Object] |
-| qadr | Qui prie la nuit du Destin avec foi et espérance est pardonné | [Muslim 760](https://bayan.alwa7i.com/hadith/sahih-muslim/n/760) | ✅ texte conforme | [object Object] |
+| dixn | Il veillait les dix dernières nuits et réveillait sa famille | [Boukhari 2024](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2024) | ✅ texte conforme | صحيح |
+| dixn | Il veillait les dix dernières nuits et réveillait sa famille | [Muslim 1174](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1174) | ✅ texte conforme | صحيح |
+| dixn | Chercher Laylat al-Qadr dans les nuits impaires des dix dernières | [Boukhari 2017](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2017) | ✅ texte conforme | صحيح |
+| qadr | Qui prie la nuit du Destin avec foi et espérance est pardonné | [Boukhari 1901](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1901) | ✅ texte conforme | صحيح |
+| qadr | Qui prie la nuit du Destin avec foi et espérance est pardonné | [Muslim 760](https://bayan.alwa7i.com/hadith/sahih-muslim/n/760) | ✅ texte conforme | صحيح |
 | qadr | Invocation : Allahoumma innaka 'afouwwoun… | [Tirmidhi 3513](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3513) | ✅ texte conforme | Tirmidhi : « حسن صحيح » |
-| fitr | Zakat al-fitr : un sa' de nourriture par personne, enfants compris | [Boukhari 1503](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1503) | ✅ texte conforme | [object Object] |
-| fitr | Zakat al-fitr : un sa' de nourriture par personne, enfants compris | [Muslim 984](https://bayan.alwa7i.com/hadith/sahih-muslim/n/984) | ✅ texte conforme | [object Object] |
-| fitr | On peut la donner un ou deux jours avant l'Aïd | [Boukhari 1511](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1511) | ✅ texte conforme | [object Object] |
-| fitr | Manger des dattes en nombre impair avant de sortir | [Boukhari 953](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/953) | ✅ texte conforme | [object Object] |
-| fitr | Femmes et enfants sont invités à la prière de l'Aïd | [Muslim 890](https://bayan.alwa7i.com/hadith/sahih-muslim/n/890) | ✅ texte conforme | [object Object] |
-| fitr, adha | Rentrer par un autre chemin | [Boukhari 986](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/986) | ✅ texte conforme | [object Object] |
-| chaw | Six jours de Chawwal après le Ramadan : comme jeûner toute l'année | [Muslim 1164](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1164) | ✅ texte conforme | [object Object] |
-| dix | Les dix jours sont les meilleurs pour les bonnes œuvres | [Boukhari 969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/969) | ✅ texte conforme | [object Object] |
-| dix | Qui va sacrifier ne coupe ni cheveux ni ongles | [Muslim 1977](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1977) | ✅ texte conforme | [object Object] |
-| arafa, achoura, lj, mawlid | Jeûne de Arafat (deux ans), d'Achoura (un an), le lundi jour de sa naissance | [Muslim 1162](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1162) | ✅ texte conforme | [object Object] |
+| fitr | Zakat al-fitr : un sa' de nourriture par personne, enfants compris | [Boukhari 1503](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1503) | ✅ texte conforme | صحيح |
+| fitr | Zakat al-fitr : un sa' de nourriture par personne, enfants compris | [Muslim 984](https://bayan.alwa7i.com/hadith/sahih-muslim/n/984) | ✅ texte conforme | صحيح |
+| fitr | On peut la donner un ou deux jours avant l'Aïd | [Boukhari 1511](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1511) | ✅ texte conforme | صحيح |
+| fitr | Manger des dattes en nombre impair avant de sortir | [Boukhari 953](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/953) | ✅ texte conforme | صحيح |
+| fitr | Femmes et enfants sont invités à la prière de l'Aïd | [Muslim 890](https://bayan.alwa7i.com/hadith/sahih-muslim/n/890) | ✅ texte conforme | صحيح |
+| fitr, adha | Rentrer par un autre chemin | [Boukhari 986](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/986) | ✅ texte conforme | صحيح |
+| chaw | Six jours de Chawwal après le Ramadan : comme jeûner toute l'année | [Muslim 1164](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1164) | ✅ texte conforme | صحيح |
+| dix | Les dix jours sont les meilleurs pour les bonnes œuvres | [Boukhari 969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/969) | ✅ texte conforme | صحيح |
+| dix | Qui va sacrifier ne coupe ni cheveux ni ongles | [Muslim 1977](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1977) | ✅ texte conforme | صحيح |
+| arafa, achoura, lj, mawlid | Jeûne de Arafat (deux ans), d'Achoura (un an), le lundi jour de sa naissance | [Muslim 1162](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1162) | ✅ texte conforme | صحيح |
 | arafa | La meilleure invocation est celle du jour de Arafat | [Tirmidhi 3585](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3585) | ✅ texte conforme | Tirmidhi : « غريب » |
-| arafa | Aucun jour Allah n'affranchit autant de gens du Feu | [Muslim 1348](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1348) | ✅ texte conforme | [object Object] |
+| arafa | Aucun jour Allah n'affranchit autant de gens du Feu | [Muslim 1348](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1348) | ✅ texte conforme | صحيح |
 | adha | Ne rien manger avant la prière de l'Aïd al-Adha | [Tirmidhi 542](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/542) | ✅ texte conforme | Tirmidhi : « غريب » |
-| adha | Une bête égorgée avant la prière n'est pas un sacrifice | [Boukhari 5546](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/5546) | ✅ texte conforme | [object Object] |
-| adha | Une bête égorgée avant la prière n'est pas un sacrifice | [Muslim 1961](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1961) | ✅ texte conforme | [object Object] |
-| adha | Un bovin ou un chameau pour sept personnes | [Muslim 1318](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1318) | ✅ texte conforme | [object Object] |
-| adha | Égorger en disant Bismillah, Allahou akbar | [Boukhari 5565](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/5565) | ✅ texte conforme | [object Object] |
-| adha | Égorger en disant Bismillah, Allahou akbar | [Muslim 1966](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1966) | ✅ texte conforme | [object Object] |
-| adha | Ne pas payer le boucher avec le sacrifice | [Boukhari 1716](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1716) | ✅ texte conforme | [object Object] |
-| adha | Ne pas payer le boucher avec le sacrifice | [Muslim 1317](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1317) | ✅ texte conforme | [object Object] |
-| tach | Jours où l'on mange, boit et évoque Allah | [Muslim 1141](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1141) | ✅ texte conforme | [object Object] |
-| nouv | Mouharram, le meilleur mois pour jeûner après le Ramadan | [Muslim 1163](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1163) | ✅ texte conforme | [object Object] |
-| tasua | Intention de jeûner aussi le 9 | [Muslim 1134](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1134) | ✅ texte conforme | [object Object] |
-| achoura | Moïse jeûnait Achoura par gratitude | [Boukhari 2004](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2004) | ✅ texte conforme | [object Object] |
-| achoura | Moïse jeûnait Achoura par gratitude | [Muslim 1130](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1130) | ✅ texte conforme | [object Object] |
+| adha | Une bête égorgée avant la prière n'est pas un sacrifice | [Boukhari 5546](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/5546) | ✅ texte conforme | صحيح |
+| adha | Une bête égorgée avant la prière n'est pas un sacrifice | [Muslim 1961](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1961) | ✅ texte conforme | صحيح |
+| adha | Un bovin ou un chameau pour sept personnes | [Muslim 1318](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1318) | ✅ texte conforme | صحيح |
+| adha | Égorger en disant Bismillah, Allahou akbar | [Boukhari 5565](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/5565) | ✅ texte conforme | صحيح |
+| adha | Égorger en disant Bismillah, Allahou akbar | [Muslim 1966](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1966) | ✅ texte conforme | صحيح |
+| adha | Ne pas payer le boucher avec le sacrifice | [Boukhari 1716](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1716) | ✅ texte conforme | صحيح |
+| adha | Ne pas payer le boucher avec le sacrifice | [Muslim 1317](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1317) | ✅ texte conforme | صحيح |
+| tach | Jours où l'on mange, boit et évoque Allah | [Muslim 1141](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1141) | ✅ texte conforme | صحيح |
+| nouv | Mouharram, le meilleur mois pour jeûner après le Ramadan | [Muslim 1163](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1163) | ✅ texte conforme | صحيح |
+| tasua | Intention de jeûner aussi le 9 | [Muslim 1134](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1134) | ✅ texte conforme | صحيح |
+| achoura | Moïse jeûnait Achoura par gratitude | [Boukhari 2004](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2004) | ✅ texte conforme | صحيح |
+| achoura | Moïse jeûnait Achoura par gratitude | [Muslim 1130](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1130) | ✅ texte conforme | صحيح |
 | bid | Jeûner les 13, 14 et 15 | [Tirmidhi 761](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/761) | ✅ texte conforme | Tirmidhi : « حسن » |
 | bid | Jeûner les 13, 14 et 15 | [Nasa'i 2424](https://bayan.alwa7i.com/hadith/sunan-al-nasai/n/2424) | ✅ texte conforme | non indiqué par Bayan |
-| bid | Trois jours par mois : comme jeûner toute l'année | [Boukhari 1979](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1979) | ✅ texte conforme | [object Object] |
-| bid | Trois jours par mois : comme jeûner toute l'année | [Muslim 1159](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1159) | ✅ texte conforme | [object Object] |
+| bid | Trois jours par mois : comme jeûner toute l'année | [Boukhari 1979](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1979) | ✅ texte conforme | صحيح |
+| bid | Trois jours par mois : comme jeûner toute l'année | [Muslim 1159](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1159) | ✅ texte conforme | صحيح |
 | lj | Il jeûnait le lundi et le jeudi | [Tirmidhi 745](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/745) | ✅ texte conforme | Tirmidhi : « حسن غريب » |
 | lj | Il jeûnait le lundi et le jeudi | [Nasa'i 2361](https://bayan.alwa7i.com/hadith/sunan-al-nasai/n/2361) | ✅ texte conforme | non indiqué par Bayan |
 | lj | Les actes sont présentés à Allah le lundi et le jeudi | [Tirmidhi 747](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/747) | ✅ texte conforme | Tirmidhi : « حسن غريب » |
-| lj | Intention du jeûne surérogatoire prise dans la journée | [Muslim 1154](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1154) | ✅ texte conforme | [object Object] |
-| jum | Ghousl, siwak et parfum le vendredi | [Boukhari 880](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/880) | ✅ texte conforme | [object Object] |
-| jum | Arriver tôt à la prière du vendredi | [Boukhari 881](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/881) | ✅ texte conforme | [object Object] |
-| jum | Arriver tôt à la prière du vendredi | [Muslim 850](https://bayan.alwa7i.com/hadith/sahih-muslim/n/850) | ✅ texte conforme | [object Object] |
-| jum | Prier ce que l'on peut puis écouter le sermon en silence | [Boukhari 883](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/883) | ✅ texte conforme | [object Object] |
+| lj | Intention du jeûne surérogatoire prise dans la journée | [Muslim 1154](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1154) | ✅ texte conforme | صحيح |
+| jum | Ghousl, siwak et parfum le vendredi | [Boukhari 880](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/880) | ✅ texte conforme | صحيح |
+| jum | Arriver tôt à la prière du vendredi | [Boukhari 881](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/881) | ✅ texte conforme | صحيح |
+| jum | Arriver tôt à la prière du vendredi | [Muslim 850](https://bayan.alwa7i.com/hadith/sahih-muslim/n/850) | ✅ texte conforme | صحيح |
+| jum | Prier ce que l'on peut puis écouter le sermon en silence | [Boukhari 883](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/883) | ✅ texte conforme | صحيح |
 | jum | Multiplier les salutations sur le Prophète ﷺ le vendredi | [Abou Dawoud 1047](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1047) | ✅ texte conforme | non indiqué par Bayan |
 | jum | L'heure exaucée, la dernière avant le maghrib | [Abou Dawoud 1048](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1048) | ✅ texte conforme | non indiqué par Bayan |
-| bara | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | [object Object] |
-| bara | Le dernier tiers de la nuit, propice à l'invocation | [Boukhari 1145](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1145) | ✅ texte conforme | [object Object] |
-| bara | Le dernier tiers de la nuit, propice à l'invocation | [Muslim 758](https://bayan.alwa7i.com/hadith/sahih-muslim/n/758) | ✅ texte conforme | [object Object] |
-| doute | Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours | [Boukhari 1909](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1909) | ✅ texte conforme | [object Object] |
+| bara | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | صحيح |
+| bara | Le dernier tiers de la nuit, propice à l'invocation | [Boukhari 1145](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1145) | ✅ texte conforme | صحيح |
+| bara | Le dernier tiers de la nuit, propice à l'invocation | [Muslim 758](https://bayan.alwa7i.com/hadith/sahih-muslim/n/758) | ✅ texte conforme | صحيح |
+| doute | Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours | [Boukhari 1909](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1909) | ✅ texte conforme | صحيح |
+| noms | Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis | [Boukhari 2736](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2736) | ✅ texte conforme | صحيح |
+| noms | Même hadith | [Muslim 2677](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2677) | ✅ texte conforme | صحيح |
+| noms | La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…) | [Tirmidhi 3507](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3507) | ✅ texte conforme | Tirmidhi : « غريب » |
 
 ## Sources hors Bayan, à vérifier à la main
 

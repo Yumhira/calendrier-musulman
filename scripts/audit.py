@@ -87,7 +87,7 @@ async def main():
                 await pg.wait_for_timeout(250)
                 await releve("fiche")
                 await pg.evaluate("document.getElementById('fiche').close()")
-                for v in ["jour", "jeunes", "avenir", "plus"]:
+                for v in ["jour", "jeunes", "noms", "avenir", "plus"]:
                     await pg.evaluate(f"APP.va('{v}')")
                     await pg.wait_for_timeout(150)
                     await releve(v)
