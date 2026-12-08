@@ -154,7 +154,7 @@
         const uid = (g.x.g + (g.x.cat === "heb" ? "-" + ymd(g.start) : "")).replace(/[^\w-]+/g, "-").toLowerCase();
         L.push("BEGIN:VEVENT", "UID:" + uid + "@calendrier-musulman", "DTSTAMP:" + stamp,
           "DTSTART;VALUE=DATE:" + ymd(g.start), "DTEND;VALUE=DATE:" + ymd(add(g.end, 1)),
-          "SUMMARY:" + esc(emoji(g.x) + " " + g.x.gt), "DESCRIPTION:" + esc(g.x.desc + (g.x.faire.length ? "\n\n" + T.ui.aFaire + "\n" + g.x.faire.map(f => "• " + f).join("\n") : "") + "\n\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
+          "SUMMARY:" + esc(emoji(g.x) + " " + g.x.gt), "DESCRIPTION:" + esc(g.x.desc + (g.x.faire.length ? "\n\n" + T.ui.aFaire + "\n" + g.x.faire.map(f => f.startsWith("§ ") ? "\n" + f.slice(2) : "• " + f).join("\n") : "") + "\n\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
         if (op.rappel && (!g.x.minor || g.x.jeune) && g.x.cat !== "int")
           L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:-PT4H", "END:VALARM");
         L.push("END:VEVENT");
