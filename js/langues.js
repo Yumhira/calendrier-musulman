@@ -80,7 +80,7 @@
       sources: { calcul: "Calcul Umm al-Qura", arabie: "Arabie saoudite", france: "France", belgique: "Belgique", maroc: "Maroc", algerie: "Algérie", tunisie: "Tunisie" },
       ui: {
         titre: "Calendrier musulman", auteur: "Créé par Haytham", installer: "Installer", reglages: "Réglages", fermer: "Fermer",
-        tJour: "Jour", tMois: "Mois", tJeunes: "Jeûnes", tAvenir: "À venir", tAccueil: "Accueil", tCalendrier: "Calendrier", tPlus: "Plus", outils: "Outils", toutVoir: "Tout voir", prochains: "Prochainement", voirJour: "Voir le détail du jour", jourPrec: "Jour précédent", jourSuiv: "Jour suivant",
+        tJour: "Jour", tMois: "Mois", tJeunes: "Jeûnes", tAvenir: "À venir", tAccueil: "Accueil", tCalendrier: "Calendrier", tPlus: "Plus", outils: "Outils", toutVoir: "Tout voir", prochains: "Prochainement", voirJour: "Ouvrir la journée", jourPrec: "Jour précédent", jourSuiv: "Jour suivant", bientot: "{e} dans {n} jours", bientot1: "{e} demain", detteN: "Jours de Ramadan à rattraper : {n}",
         retour: "Revenir à aujourd'hui", partager: "Partager", copie: "Lien copié", aujourdhui: "Aujourd'hui",
         moisPrec: "Mois précédent", moisSuiv: "Mois suivant", et: "et", ceMois: "Ce mois-ci", aucunMois: "Pas d'événement ce mois-ci avec ces réglages.",
         aucunJour: "Pas d'événement particulier ce jour.", aVenir: "À venir", aucunAvenir: "Aucun événement avec ces réglages.",
@@ -179,7 +179,7 @@
       sources: { calcul: "Umm al-Qura calculation", arabie: "Saudi Arabia", france: "France", belgique: "Belgium", maroc: "Morocco", algerie: "Algeria", tunisie: "Tunisia" },
       ui: {
         titre: "Muslim calendar", auteur: "Created by Haytham", installer: "Install", reglages: "Settings", fermer: "Close",
-        tJour: "Day", tMois: "Month", tJeunes: "Fasts", tAvenir: "Upcoming", tAccueil: "Home", tCalendrier: "Calendar", tPlus: "More", outils: "Tools", toutVoir: "See all", prochains: "Coming up", voirJour: "See the day in detail", jourPrec: "Previous day", jourSuiv: "Next day",
+        tJour: "Day", tMois: "Month", tJeunes: "Fasts", tAvenir: "Upcoming", tAccueil: "Home", tCalendrier: "Calendar", tPlus: "More", outils: "Tools", toutVoir: "See all", prochains: "Coming up", voirJour: "Open today", jourPrec: "Previous day", jourSuiv: "Next day", bientot: "{e} in {n} days", bientot1: "{e} tomorrow", detteN: "Ramadan days to make up: {n}",
         retour: "Back to today", partager: "Share", copie: "Link copied", aujourdhui: "Today",
         moisPrec: "Previous month", moisSuiv: "Next month", et: "and", ceMois: "This month", aucunMois: "No events this month with these settings.",
         aucunJour: "Nothing in particular on this day.", aVenir: "Upcoming", aucunAvenir: "No events with these settings.",
@@ -275,7 +275,7 @@
       sources: { calcul: "حساب أم القرى", arabie: "السعودية", france: "فرنسا", belgique: "بلجيكا", maroc: "المغرب", algerie: "الجزائر", tunisie: "تونس" },
       ui: {
         titre: "التقويم الإسلامي", auteur: "من إعداد هيثم", installer: "تثبيت", reglages: "الإعدادات", fermer: "إغلاق",
-        tJour: "اليوم", tMois: "الشهر", tJeunes: "الصيام", tAvenir: "القادم", tAccueil: "الرئيسية", tCalendrier: "التقويم", tPlus: "المزيد", outils: "الأدوات", toutVoir: "عرض الكل", prochains: "قريبًا", voirJour: "تفاصيل اليوم", jourPrec: "اليوم السابق", jourSuiv: "اليوم التالي",
+        tJour: "اليوم", tMois: "الشهر", tJeunes: "الصيام", tAvenir: "القادم", tAccueil: "الرئيسية", tCalendrier: "التقويم", tPlus: "المزيد", outils: "الأدوات", toutVoir: "عرض الكل", prochains: "قريبًا", voirJour: "تفاصيل اليوم", jourPrec: "اليوم السابق", jourSuiv: "اليوم التالي", bientot: "{e} بعد {n} يومًا", bientot1: "{e} غدًا", detteN: "أيام رمضان للقضاء: {n}",
         retour: "العودة إلى اليوم", partager: "مشاركة", copie: "تم نسخ الرابط", aujourdhui: "اليوم",
         moisPrec: "الشهر السابق", moisSuiv: "الشهر التالي", et: "و", ceMois: "هذا الشهر", aucunMois: "لا مناسبات هذا الشهر بهذه الإعدادات.",
         aucunJour: "لا مناسبة خاصة في هذا اليوم.", aVenir: "القادم", aucunAvenir: "لا مناسبات بهذه الإعدادات.",

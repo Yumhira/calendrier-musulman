@@ -14,11 +14,11 @@ const LS = {
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const svg = (d, extra = "") => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}>${d}</svg>`;
+const svg = (d, extra = "") => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}>${d}</svg>`;
 
 // Icônes au trait, dessinées pour le projet.
 const ICONES = {
-  khatam: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="18" height="18" rx="1.5"/><rect x="7" y="7" width="18" height="18" rx="1.5" transform="rotate(45 16 16)"/><circle cx="16" cy="16" r="3.2" fill="currentColor" stroke="none"/></svg>',
+  hilal: '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#171B3F"/><path d="M19.5 6.2a10 10 0 1 0 0 19.6a8.2 8.2 0 1 1 0-19.6z" fill="#F3D36B"/></svg>',
   jour: svg('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'),
   mois: svg('<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>'),
   jeunes: svg('<circle cx="12" cy="12" r="8.5"/><path d="M8 12.2l2.7 2.7L16.2 9.4"/>'),
@@ -201,7 +201,7 @@ function installation() {
 APP.demarrer = () => {
   trie();
   $("instBtn").innerHTML = ICONES.installer + '<span data-t="installer"></span>';
-  $("marque").innerHTML = ICONES.khatam + '<span data-t="titre"></span>';
+  $("marque").innerHTML = ICONES.hilal + '<span data-t="titre"></span>';
   const main = $("app");
   for (const m of APP.modules) {
     if (m.css) { const s = document.createElement("style"); s.textContent = m.css; document.head.appendChild(s); }

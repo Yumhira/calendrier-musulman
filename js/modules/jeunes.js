@@ -2,37 +2,38 @@
 APP.module({
   id: "jeunes", titre: "tJeunes", icone: "jeunes", place: "principal", ordre: 30,
   css: `
-.jg{display:grid;gap:24px}
+.jg{display:grid;gap:8px 56px}
 @media(min-width:1100px){.jg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
-.dette{--c:var(--violet);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:18px;border-radius:var(--r-carte);background:color-mix(in srgb,var(--violet) 10%,var(--surface))}
-@media(max-width:400px){.dette{grid-template-columns:minmax(0,1fr)}}
-.dette h3{font-size:17px;color:color-mix(in srgb,var(--violet) 80%,var(--encre))}
-.dette p{grid-column:1/-1;margin:0;font-size:14px;color:var(--doux)}
-.dette .nb{display:flex;align-items:center;gap:10px}
-.dette strong{font:600 44px/1 var(--f-titre);color:var(--violet);min-width:1.4em;text-align:center}
-.bil li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;min-height:46px;font-size:15px}
-.bil li b{font:600 19px var(--f-titre);white-space:nowrap}
-.bil li.tot b{color:var(--lapis);font-size:24px}
-.sauv p{margin:0 0 12px;font-size:14px;color:var(--doux)}
+.dette{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--trait)}
+.dette strong{font-size:64px;font-weight:600;line-height:1;color:var(--c-int);min-width:1.2em;text-align:center}
+.dette h3{font-size:19px;line-height:1.3}
+.dette .nb{display:flex;gap:10px}
+.dette p{grid-column:1/-1;margin:0;font-size:15px;color:var(--doux)}
+@media(max-width:420px){.dette{grid-template-columns:auto minmax(0,1fr)}.dette .nb{grid-column:1/-1}}
+.bil .ligne{min-height:52px}
+.bil .ligne b{font-size:20px;font-weight:600;white-space:nowrap}
+.bil li.tot .ligne b{color:var(--accent);font-size:26px}
+.sauv .acts{margin-top:12px}
 .sauv label.btn{cursor:pointer}
 .sauv input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
-.msg{font-size:14px;color:var(--emeraude);margin:10px 0 0;min-height:1.2em}
+.msg{font-size:15px;color:var(--c-sun);margin:10px 0 0;min-height:1.2em}
 `,
   html: () => `
 <h2 class="titre-page" data-t="mesJeunes"></h2>
 <div class="jg">
  <div>
   <div class="dette">
+   <strong class="num" id="dette" aria-live="polite">0</strong>
    <h3 data-t="aRattraper"></h3>
-   <div class="nb"><button class="ico" id="dMoins" data-ta="moins">−</button><strong class="num" id="dette" aria-live="polite">0</strong><button class="ico" id="dPlus" data-ta="plus">+</button></div>
+   <div class="nb"><button class="ico" id="dMoins" data-ta="moins">−</button><button class="ico" id="dPlus" data-ta="plus">+</button></div>
    <p data-t="aRattraperAide"></p>
   </div>
-  <div class="carte sauv bloc"><h3 data-t="sauvegarde"></h3><p data-t="sauvegardeAide"></p>
-   <div class="acts"><button class="btn g s" id="exp" data-t="exporter"></button><label class="btn g s" for="imp"><span data-t="importer"></span><input type="file" id="imp" accept="application/json,.json"></label></div>
+  <div class="section sauv"><h3 data-t="sauvegarde"></h3><p class="aide" data-t="sauvegardeAide"></p>
+   <div class="acts"><button class="btn g" id="exp" data-t="exporter"></button><label class="btn g" for="imp"><span data-t="importer"></span><input type="file" id="imp" accept="application/json,.json"></label></div>
    <p class="msg" id="impMsg" aria-live="polite"></p>
   </div>
  </div>
- <div class="carte bil"><h3 id="bilT"></h3><ul class="lignes" id="bil"></ul></div>
+ <div class="section bil"><h3 id="bilT"></h3><ul class="lignes" id="bil"></ul></div>
 </div>`,
 
   init() {
@@ -74,6 +75,6 @@ APP.module({
     }
     $("bilT").textContent = fill(U.bilan, { y: hy });
     const L = [[U.bRam, b.ram], [U.bLj, b.lj], [U.bBid, b.bid], [U.bChaw, Math.min(b.chaw, 6) + " / 6"], [U.bDix, b.dix + " / 9"], [U.bArafa, b.arafa ? U.oui : U.non], [U.bAchoura, b.achoura + " / 2"]];
-    $("bil").innerHTML = L.map(([n, v]) => `<li><span>${n}</span><b class="num" dir="ltr">${v}</b></li>`).join("") + `<li class="tot"><span>${U.bTotal}</span><b class="num">${b.tot}</b></li>`;
+    $("bil").innerHTML = L.map(([n, v]) => `<li><div class="ligne"><span>${n}</span><b class="num" dir="ltr">${v}</b></div></li>`).join("") + `<li class="tot"><div class="ligne"><span>${U.bTotal}</span><b class="num">${b.tot}</b></div></li>`;
   }
 });

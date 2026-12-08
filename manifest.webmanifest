@@ -9,8 +9,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#F7F9FC",
-  "theme_color": "#1E4C8F",
+  "background_color": "#FFFFFF",
+  "theme_color": "#171B3F",
   "categories": ["lifestyle", "utilities"],
   "icons": [
     { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
