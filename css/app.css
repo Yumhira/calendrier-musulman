@@ -1,0 +1,122 @@
+/* Calendrier musulman : système graphique « Hilal ».
+   IDÉE       le mois hégirien suit la Lune. Un seul élément fort : le ciel de nuit en haut de l'accueil,
+              avec la Lune à sa vraie phase et la date hégirienne en grand. Le reste est blanc, sans cadres.
+   LISIBILITÉ texte de base 17 px, cibles de 48 px, contrastes AA, mots à côté des couleurs.
+   TYPE       Alexandria (latin et arabe), une seule famille.
+   Les couleurs, tailles et rayons ci-dessous sont les seuls à utiliser dans les modules. */
+
+:root{color-scheme:light dark;
+--fond:light-dark(#FFFFFF,#101225);
+--voile:light-dark(#F2F3F8,#1A1D36);
+--trait:light-dark(#E2E4EE,#2A2E4C);
+--encre:light-dark(#191B2E,#ECEDF6);
+--doux:light-dark(#575B74,#A5A9C4);
+--nuit:#171B3F;--nuit-2:#262B66;--sur-nuit:#FFFFFF;--sur-nuit-doux:#BEC2E6;
+--lune:#F3D36B;
+--accent:light-dark(#3346C8,#9AA8FF);
+/* Catégories d'événements */
+--c-ram:light-dark(#3346C8,#8E9CFF);
+--c-fete:light-dark(#C8294F,#FF7D99);
+--c-sun:light-dark(#0E7F67,#4FD1AE);
+--c-int:light-dark(#7444B0,#C29BF0);
+--c-nuit:light-dark(#A86F00,#F2C14E);
+--c-heb:light-dark(#8B8FA6,#7F84A0);
+--sur-ev:light-dark(#FFFFFF,#101225);
+--f:"Alexandria",system-ui,sans-serif;
+--r:14px;
+--tab:68px;--sb:env(safe-area-inset-bottom,0px);--lat:220px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--fond);color:var(--encre);font:400 17px/1.55 var(--f);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4{margin:0;line-height:1.2;font-weight:600;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.ar{direction:rtl;unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+:root[dir=rtl] svg.sens{transform:scaleX(-1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---- Cadre ---- */
+.top{position:sticky;top:0;z-index:5;background:var(--fond);padding:calc(8px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
+.top>div{display:flex;align-items:center;gap:10px;min-height:44px;max-width:1240px;margin:0 auto}
+.marque{display:flex;align-items:center;gap:10px;margin-inline-end:auto;font-weight:600;font-size:18px;white-space:nowrap;overflow:hidden}
+.marque svg{width:30px;height:30px;flex:none}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--encre);color:var(--fond);font-size:15px;font-weight:500;white-space:nowrap;flex:none}
+.pill svg{width:18px;height:18px}
+
+.cadre{max-width:1240px;margin:0 auto}
+.app{padding:4px max(16px,env(safe-area-inset-right,0px)) calc(var(--tab) + var(--sb) + 32px) max(16px,env(safe-area-inset-left,0px))}
+.view{display:none}
+.view.on{display:block}
+
+.menu .lat{display:none}
+.menu .bas{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:calc(var(--tab) + var(--sb));padding:0 6px var(--sb);background:var(--fond);border-top:1px solid var(--trait)}
+.menu button{border:0;background:none;color:var(--doux);font-weight:500}
+.menu .bas button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:13px;white-space:nowrap;overflow:hidden}
+.menu svg{width:26px;height:26px;flex:none}
+.menu .bas button[aria-current=page]{color:var(--encre);font-weight:600}
+.menu .bas button[aria-current=page] svg{background:var(--voile);border-radius:15px;width:58px;height:32px;padding:3px 16px}
+
+@media(min-width:960px){
+ .cadre{display:grid;grid-template-columns:var(--lat) minmax(0,1fr);gap:40px;padding:0 max(24px,env(safe-area-inset-right,0px)) 0 max(24px,env(safe-area-inset-left,0px))}
+ .top>div{padding:0 8px}
+ .app{padding:8px 0 64px}
+ .menu .bas{display:none}
+ .menu .lat{display:flex;flex-direction:column;gap:2px;position:sticky;top:72px;padding-top:8px}
+ .menu .lat button{display:flex;align-items:center;gap:14px;min-height:50px;padding:0 16px;border-radius:25px;font-size:17px;text-align:start;color:var(--encre)}
+ .menu .lat button:hover{background:var(--voile)}
+ .menu .lat button[aria-current=page]{background:var(--voile);font-weight:600}
+ .menu .lat svg{width:24px;height:24px}
+ .menu .sec{margin:22px 16px 6px;font-size:14px;color:var(--doux)}
+}
+
+/* ---- Composants ---- */
+.titre-page{font-size:clamp(28px,4vw,34px);margin:12px 0 20px}
+.section{margin-top:36px}
+.section>h2,.section>h3{font-size:20px;margin-bottom:6px}
+.aide{margin:6px 0 0;font-size:15px;color:var(--doux)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:24px;border:0;background:var(--encre);color:var(--fond);font-weight:500;font-size:16px;white-space:nowrap;text-decoration:none}
+.btn.g{background:var(--voile);color:var(--encre)}
+.btn svg{width:18px;height:18px;flex:none}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.ico{width:48px;height:48px;border-radius:24px;border:0;background:var(--voile);display:grid;place-items:center;flex:none;font-size:24px;font-weight:500}
+.ico svg{width:22px;height:22px}
+.choix{display:flex;flex-wrap:wrap;gap:10px}
+.choix button{min-height:48px;padding:0 18px;border-radius:24px;border:2px solid var(--trait);background:var(--fond);font-size:16px;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+.choix button svg{width:16px;height:16px}
+.choix button[aria-pressed=true]{background:var(--encre);border-color:var(--encre);color:var(--fond)}
+.choix button.m[aria-pressed=true]{background:var(--c-int);border-color:var(--c-int);color:var(--sur-ev)}
+
+/* Listes simples, séparées par un filet */
+.lignes{list-style:none;margin:0;padding:0}
+.lignes>li{border-bottom:1px solid var(--trait)}
+.lignes>li:last-child{border-bottom:0}
+.ligne{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;min-height:60px;padding:8px 0;border:0;background:none;text-align:start;font-size:17px;color:var(--encre)}
+.ligne b{font-weight:500}
+.ligne small{display:block;font-size:14px;color:var(--doux)}
+.ligne .q{font-size:15px;color:var(--doux);white-space:nowrap}
+button.ligne:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* Trait de catégorie (légendes, listes) : la couleur vient de --c */
+.trait{display:inline-block;width:20px;height:6px;border-radius:3px;background:var(--c);flex:none;vertical-align:middle}
+.trait.d{background:none;border:2px dashed var(--c);height:8px}
+.trait.h{background:repeating-linear-gradient(-45deg,var(--c-int) 0 2px,transparent 2px 4px)}
+
+/* Lune */
+.lune-fond{fill:var(--nuit-2)}
+.lune-clair{fill:var(--lune)}
+
+/* Messages */
+.toast{position:fixed;left:50%;bottom:calc(var(--tab) + var(--sb) + 16px);transform:translateX(-50%);background:var(--encre);color:var(--fond);padding:12px 18px;border-radius:24px;font-size:15px;z-index:30}
+.inst{position:fixed;left:50%;bottom:calc(var(--tab) + var(--sb) + 12px);transform:translateX(-50%);width:min(520px,calc(100% - 24px));background:var(--fond);border:1px solid var(--trait);border-radius:var(--r);box-shadow:0 16px 48px rgba(16,18,37,.22);padding:16px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:2px 14px;align-items:center;z-index:9;animation:monte .32s cubic-bezier(.2,.8,.2,1)}
+.inst img{width:52px;height:52px;border-radius:12px;grid-row:span 2}
+.inst b{font-size:17px;font-weight:600}
+.inst p{margin:0;font-size:15px;color:var(--doux)}
+.inst .acts{grid-column:1/-1;justify-content:flex-end;margin-top:10px}
+@keyframes monte{from{transform:translate(-50%,20px);opacity:0}}
+@media(min-width:960px){.toast,.inst{bottom:24px}}
+.foot{margin:20px 0 0;font-size:14px;color:var(--doux);max-width:64ch}

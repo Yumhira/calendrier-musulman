@@ -38,6 +38,23 @@ python3 -m http.server 8765      # puis ouvre http://localhost:8765
 
 Ne fais jamais de push forcé sur `main` : des robots GitHub y ajoutent eux-mêmes des commits, par exemple pour régénérer les agendas.
 
+## Ajouter une fonction
+
+L'application est découpée en modules : un fichier par fonction dans `js/modules/`. Pour en ajouter une, par exemple le dhikr :
+
+1. Crée `js/modules/dhikr.js` sur le modèle de `js/modules/avenir.js`. Il appelle `APP.module({...})` avec :
+   - `id` : nom court (`"dhikr"`), qui sert aussi d'adresse (`#dhikr`) ;
+   - `titre` : clé du texte du titre dans `ui` (`"tDhikr"`) ;
+   - `icone` : nom d'une icône de `APP.ICONES` (ajoute-la dans `js/app.js` si besoin) ;
+   - `place` : `"outil"` pour apparaître dans les outils de « Plus » et dans le menu latéral, `"principal"` pour la barre du bas (elle en a 3, à garder au maximum à 5) ;
+   - `ordre` : position dans les menus ;
+   - `css` : les styles propres au module, qui n'utilisent que les variables de `css/app.css` ;
+   - `html()` : le contenu de la page ; `init()` : les événements ; `rendre()` : la mise à jour quand la date, la langue ou les réglages changent.
+2. Ajoute `<script src="js/modules/dhikr.js"></script>` dans `index.html`, avant `APP.demarrer()`.
+3. Ajoute le fichier à la liste `FICHIERS` de `sw.js` et augmente `VERSION`.
+4. Ajoute ses textes dans la partie `ui` de `js/langues.js`, en fr, en et ar (les tests vérifient que rien ne manque).
+5. Utilise les composants communs : `.section`, `.lignes`/`.ligne`, `.trait`, `.ico`, `.btn`, `.choix`, et les couleurs `--c-ram`, `--c-fete`, `--c-sun`, `--c-int`, `--c-nuit`, `--c-heb`. Pas de cartes ni de boîtes colorées : des lignes et du texte (style « Hilal », voir `CLAUDE.md`).
+
 ## Règles du projet
 
 - **Pas d'heures de prière** : le projet reste un calendrier.
