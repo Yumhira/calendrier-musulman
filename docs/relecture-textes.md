@@ -551,9 +551,9 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 1. Jeûner les 13, 14 et 15 du mois lunaire (Tirmidhi, Nasa'i)  
    Fast the 13th, 14th and 15th of the lunar month (Tirmidhi, Nasa'i)  
    صيام الثالث عشر والرابع عشر والخامس عشر من الشهر القمري (الترمذي والنسائي)
-2. Trois jours par mois valent un jeûne de toute l'année, chaque bonne action valant dix (Boukhari, Muslim)  
-   Three days a month equal a whole year of fasting, each good deed counting ten (Bukhari, Muslim)  
-   صيام ثلاثة أيام من كل شهر كصيام الدهر، فالحسنة بعشر أمثالها (البخاري ومسلم)
+2. Chaque bonne action vaut dix : trois jours de jeûne valent trente jours, soit un mois entier. Le faire chaque mois, c'est comme jeûner toute l'année (Boukhari, Muslim)  
+   Each good deed counts ten: three days of fasting are worth thirty, a whole month. Doing it every month is like fasting the whole year (Bukhari, Muslim)  
+   الحسنة بعشر أمثالها، فصيام ثلاثة أيام يعدل ثلاثين يومًا أي شهرًا كاملًا، ومن صامها كل شهر فكأنما صام الدهر كله (البخاري ومسلم)
 3. Si ces jours ne conviennent pas, jeûner trois autres jours du mois  
    If those days do not suit you, fast any three other days of the month  
    إن لم تتيسر هذه الأيام فثلاثة أيام أخرى من الشهر

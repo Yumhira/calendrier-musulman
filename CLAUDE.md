@@ -36,7 +36,7 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 | `js/calendrier.js` | Le moteur, en module UMD (navigateur et Node). `CM.creer({adj, ajustements, langue})` renvoie `{hij, evs, groups, ics, adj, T}`. |
 | `js/langues.js` | Tous les textes en fr, en et ar : `mois`, `notes`, `cats`, `ev` (titres), `court`, `desc` (explications), `faire` (listes « À faire »), `sources`, `ui`. |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie`, `tunisie`). Toutes les listes sont vides pour l'instant. |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v12`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v13`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA. `short_name` vaut « Calendrier musulman ». |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
 | `scripts/generer-ics.js` | Régénère les 17 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
