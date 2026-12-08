@@ -134,7 +134,8 @@ Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
 index.html                 la page : cadre, menu, chargement des modules
 css/app.css                système graphique « Hilal » (couleurs, police, composants)
 js/app.js                  noyau : état, textes, navigation, registre des modules
-js/modules/                un fichier par fonction : accueil (calendrier et fiche du jour), jeunes, avenir, plus
+js/modules/                un fichier par fonction : accueil (calendrier et fiche du jour), jeunes, noms, avenir, plus
+js/noms.js                 les 99 noms d'Allah (arabe, translittération, sens)
 manifest.webmanifest       description de l'application installable
 sw.js                      fonctionnement hors ligne (change VERSION si tu ajoutes un fichier)
 icones/                    icônes de l'application
