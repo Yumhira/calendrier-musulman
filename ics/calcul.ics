@@ -504,6 +504,19 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-8-1446-8@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Cha'bane 1446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jum-1446-8-20250228@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250228
@@ -754,6 +767,19 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
  ran\, faire du dhikr et demander pardon (istighfar)\n• Faire une aumône
  \, même petite\n• Ne pas tout miser sur une seule nuit : la date exact
  e n'est pas connue\n\n29 Ramadan 1446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:doute-9-1446-9@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Ramadan 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1275,6 +1301,19 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
  r de sa naissance et du début de la révélation (Muslim)\n• Pour ce je
  ûne surérogatoire\, l'intention peut être prise dans la matinée si l'o
  n n'a rien mangé depuis l'aube (Muslim)\n\n28 Dhou al-qi'da 1446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:doute-11-1446-11@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Dhou al-qi'da 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3593,6 +3632,19 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-8-1447-8@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Cha'bane 1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ram-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260218
@@ -3620,7 +3672,8 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
  ne fois dans le mois\n\nTout le mois\n• Multiplier les aumônes : le Pr
  ophète ﷺ n'était jamais aussi généreux qu'en Ramadan (Boukhari)\n•
   Multiplier les invocations : celle du jeûneur n'est pas rejetée (Tirmi
- dhi)\n\n1 Ramadan 1447
+ dhi)\n\nDate calculée\, à confirmer à la vue du croissant : elle peut 
+ changer d'un jour.\n\n1 Ramadan 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3826,6 +3879,19 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-9-1447-9@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Ramadan 1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fitr-1447-10@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260320
@@ -3851,7 +3917,9 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
   Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
  proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\n1 Chawwal 1447
+ aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
+ à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
+ hawwal 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4351,6 +4419,19 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-11-1447-11@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Dhou al-qi'da 1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dix-1447-12@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260518
@@ -4471,7 +4552,8 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
  e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
  e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\n9 Dhou al-hijja 1447
+ sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
+ t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4501,7 +4583,8 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
  la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\n10 Dhou al-hijja 1447
+ r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
+ du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6666,6 +6749,19 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-8-1448-8@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Cha'bane 1448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ram-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -6693,7 +6789,8 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
  ne fois dans le mois\n\nTout le mois\n• Multiplier les aumônes : le Pr
  ophète ﷺ n'était jamais aussi généreux qu'en Ramadan (Boukhari)\n•
   Multiplier les invocations : celle du jeûneur n'est pas rejetée (Tirmi
- dhi)\n\n1 Ramadan 1448
+ dhi)\n\nDate calculée\, à confirmer à la vue du croissant : elle peut 
+ changer d'un jour.\n\n1 Ramadan 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6899,6 +6996,19 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-9-1448-9@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Ramadan 1448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fitr-1448-10@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270309
@@ -6924,7 +7034,9 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
   Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
  proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\n1 Chawwal 1448
+ aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
+ à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
+ hawwal 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7404,6 +7516,19 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-11-1448-11@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Dhou al-qi'da 1448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1448-11-20270506@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270506
@@ -7544,7 +7669,8 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
  e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
  e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\n9 Dhou al-hijja 1448
+ sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
+ t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7574,7 +7700,8 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
  la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\n10 Dhou al-hijja 1448
+ r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
+ du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9719,6 +9846,19 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-8-1449-8@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Cha'bane 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1449-8-20280127@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280127
@@ -9762,7 +9902,8 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
  ne fois dans le mois\n\nTout le mois\n• Multiplier les aumônes : le Pr
  ophète ﷺ n'était jamais aussi généreux qu'en Ramadan (Boukhari)\n•
   Multiplier les invocations : celle du jeûneur n'est pas rejetée (Tirmi
- dhi)\n\n1 Ramadan 1449
+ dhi)\n\nDate calculée\, à confirmer à la vue du croissant : elle peut 
+ changer d'un jour.\n\n1 Ramadan 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9968,6 +10109,19 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-9-1449-9@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Ramadan 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jum-1449-9-20280225@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280225
@@ -10013,7 +10167,9 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
   Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
  proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\n1 Chawwal 1449
+ aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
+ à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
+ hawwal 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10493,6 +10649,19 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-11-1449-11@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280425
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Dhou al-qi'da 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lundi-1449-11-20280424@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280424
@@ -10613,7 +10782,8 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
  e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
  e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\n9 Dhou al-hijja 1449
+ sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
+ t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10659,7 +10829,8 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
  la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\n10 Dhou al-hijja 1449
+ r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
+ du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12808,6 +12979,19 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-8-1450-8@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Cha'bane 1450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lundi-1450-8-20290115@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20290115
@@ -12851,7 +13035,8 @@ DESCRIPTION:4e pilier de l'islam. Jeûne de l'aube au coucher du soleil\, o
  ne fois dans le mois\n\nTout le mois\n• Multiplier les aumônes : le Pr
  ophète ﷺ n'était jamais aussi généreux qu'en Ramadan (Boukhari)\n•
   Multiplier les invocations : celle du jeûneur n'est pas rejetée (Tirmi
- dhi)\n\n1 Ramadan 1450
+ dhi)\n\nDate calculée\, à confirmer à la vue du croissant : elle peut 
+ changer d'un jour.\n\n1 Ramadan 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13057,6 +13242,19 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-9-1450-9@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Ramadan 1450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fitr-1450-10@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20290214
@@ -13082,7 +13280,9 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
   Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
  proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\n1 Chawwal 1450
+ aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
+ à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
+ hawwal 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13578,6 +13778,19 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:doute-11-1450-11@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290414
+SUMMARY:🔭 Nuit du doute
+DESCRIPTION:Ce soir\, on guette le croissant. S'il est vu\, le nouveau mois
+  commence demain \; sinon\, le mois en cours compte 30 jours. Le Prophèt
+ e ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue \; s'il vous est
+  caché\, complétez Cha'bane à trente jours » (Boukhari). Suis l'annon
+ ce de ton pays\, choisie dans Plus.\n\n29 Dhou al-qi'da 1450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jum-1450-11-20290413@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20290413
@@ -13702,7 +13915,8 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
  e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
  e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\n9 Dhou al-hijja 1450
+ sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
+ t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13748,7 +13962,8 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
  la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\n10 Dhou al-hijja 1450
+ r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
+ du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

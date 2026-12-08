@@ -82,6 +82,31 @@ APP.plage = (a, b) => {
 APP.dette = () => { let n = E.dette0; for (const v of Object.values(E.S)) { if (v === "m") n++; if (v === "r") n--; } return Math.max(0, n); };
 APP.enregistrerJeunes = () => { LS.set("jeunes", E.S); LS.set("dette0", E.dette0); };
 APP.toast = t => { const e = $("toast"); e.textContent = t; e.hidden = false; clearTimeout(APP.toast.h); APP.toast.h = setTimeout(() => { e.hidden = true; }, 2200); };
+// Suivi des jeûnes : jour notable ? quels choix ? noter ou effacer.
+APP.peutNoter = d => days(E.T0, d) <= 0 && !APP.C.evs(d).some(x => x.cat === "int");
+APP.choixJeune = (d, court) => {
+  if (APP.C.hij(d).m === 9) return ["j", "m"];
+  // Sur l'accueil, « rattrapage » n'apparaît que s'il reste des jours à rattraper.
+  return court && APP.dette() === 0 && E.S[key(d)] !== "r" ? ["j"] : ["j", "r"];
+};
+APP.boutonsJeune = (d, court) => {
+  const v = E.S[key(d)];
+  return `<div class="choix">${APP.choixJeune(d, court).map(c => `<button data-s="${c}" class="${c}" aria-pressed="${v === c}">${v === c ? ICONES.check : ""}${APP.U[APP.ETATS[c]]}</button>`).join("")}</div>`;
+};
+APP.noter = (d, s) => { const k = key(d); if (E.S[k] === s) delete E.S[k]; else E.S[k] = s; APP.enregistrerJeunes(); APP.tout(); };
+
+// Glisser vers la gauche ou la droite (téléphone) : suivant(+1) ou précédent(−1), en tenant compte de l'arabe.
+APP.glisser = (el, f) => {
+  let x0 = null, y0 = 0;
+  el.addEventListener("touchstart", e => { if (e.touches.length !== 1) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  el.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    f((dx < 0) !== (APP.T.dir === "rtl") ? 1 : -1);
+  }, { passive: true });
+};
+
 APP.categorie = (Ev) => APP.PRIO.find(c => Ev.some(e => e.cat === c));
 
 // La Lune du jour, à sa phase.
@@ -185,7 +210,7 @@ function installation() {
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const recent = Date.now() - LS.get("inst-ignore", 0) < 14 * 864e5;
   let invite = null;
-  const montrer = () => { if (!recent) $("inst").hidden = false; }, cacher = () => { $("inst").hidden = true; };
+  const montrer = () => { if (!recent && !($("bienvenue") && $("bienvenue").open)) $("inst").hidden = false; }, cacher = () => { $("inst").hidden = true; };
   if (ios) { $("instTxt").dataset.t = "instIos"; $("instOui").dataset.t = "compris"; }
   if (APP.hebergee && !autonome) {
     addEventListener("beforeinstallprompt", e => { e.preventDefault(); invite = e; $("instBtn").hidden = false; setTimeout(montrer, 2500); });
@@ -214,6 +239,7 @@ APP.demarrer = () => {
   for (const m of APP.modules) if (m.init) m.init();
   installation();
   APP.preparer(); APP.textes(); APP.tout(); APP.va(APP.vue, true); lireAdresse();
+  if (APP.nouveau && !location.hash && APP.bienvenue) APP.bienvenue();
   addEventListener("hashchange", lireAdresse);
   // Changement de jour à minuit, sans recharger la page.
   setInterval(() => { const d = midi(new Date()); if (key(d) !== key(E.T0)) { const suivre = APP.isT(E.sel); E.T0 = d; if (suivre) E.sel = new Date(E.T0); APP.tout(); } }, 60000);

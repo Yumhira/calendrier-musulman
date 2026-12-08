@@ -75,6 +75,13 @@ async def main():
                         k = json.dumps({k: v for k, v in x.items() if k not in ("voulu", "dispo", "w", "h")}, ensure_ascii=False)
                         problemes.setdefault(k, set()).add(f"{lang} {theme} {w}px {lieu}")
 
+                # premier lancement : les trois étapes
+                await pg.evaluate("APP.bienvenue()")
+                for etape in (1, 2, 3):
+                    await pg.wait_for_timeout(150)
+                    await releve(f"bienvenue {etape}")
+                    if etape < 3: await pg.click("#bvSuiv")
+                await pg.evaluate("document.getElementById('bienvenue').close()")
                 # fiche du jour (fenêtre) sur un jour à événements, puis fermée
                 await pg.evaluate("APP.choisirJour(new Date(2027, 2, 9, 12))")
                 await pg.wait_for_timeout(250)

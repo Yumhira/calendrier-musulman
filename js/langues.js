@@ -17,6 +17,7 @@
       notes: { 1: "mois sacré, meilleur mois pour jeûner après le Ramadan", 7: "mois sacré", 8: "le Prophète ﷺ y jeûnait plus qu'en tout autre mois hors Ramadan", 9: "mois du jeûne obligatoire et du Coran", 11: "mois sacré", 12: "mois sacré, mois du Hajj" },
       cats: { ram: "Ramadan", fete: "Fêtes", sun: "Jeûnes recommandés", int: "Jeûne interdit", nuit: "Nuits et occasions", heb: "Lundi, jeudi et vendredi", disc: "Commémorations discutées" },
       ev: {
+        doute: ["Nuit du doute"],
         ram: ["Ramadan, jour {d}", "Ramadan"], dixn: ["Dix dernières nuits"], nuit: ["Nuit impaire du {d}", "Nuit du {d}"],
         qadr27: ["27e nuit, Laylat al-Qadr ?"], badr: ["Bataille de Badr"], fitr: ["Aïd al-Fitr"], interdit: ["Jeûne interdit"],
         chaw: ["6 jours de Chawwal"], dix: ["Dix premiers jours"], tarw: ["Yawm at-Tarwiya"], arafa: ["Jour de Arafat"],
@@ -25,6 +26,7 @@
         bid: ["Jour blanc", "Jours blancs (13, 14, 15)"], lundi: ["Jeûne du lundi"], jeudi: ["Jeûne du jeudi"], jum: ["Joumou'a"]
       },
       court: {
+        doute: ["Nuit du doute", "Doute"],
         ram: ["Ramadan", "Ram."], fitr: ["Aïd al-Fitr", "Aïd"], adha: ["Aïd al-Adha", "Aïd"], arafa: ["Jour de Arafat", "Arafat"],
         bid: ["Jours blancs (13, 14, 15)", "Jours blancs", "Blancs"], chaw: ["6 jours de Chawwal", "6 jours", "6 j."],
         dix: ["Dix premiers jours", "10 premiers jours", "10 jours", "10 j."], dixn: ["Dix dernières nuits", "10 dernières nuits", "10 nuits"],
@@ -56,6 +58,7 @@
         bara: ["Aucun acte particulier n'est établi de façon sûre pour cette nuit", "Jeûner une partie de Cha'bane, comme le Prophète ﷺ, qui jeûnait ce mois plus que tout autre en dehors du Ramadan (Boukhari)", "Rattraper les jours de Ramadan manqués avant le prochain Ramadan", "Se réconcilier avec ceux avec qui l'on est en froid", "Comme chaque nuit, profiter du dernier tiers pour l'invocation et le pardon (Boukhari, Muslim)"]
       },
       desc: {
+        doute: "Ce soir, on guette le croissant. S'il est vu, le nouveau mois commence demain ; sinon, le mois en cours compte 30 jours. Le Prophète ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours » (Boukhari). Suis l'annonce de ton pays, choisie dans Plus.",
         ram: "4e pilier de l'islam. Jeûne de l'aube au coucher du soleil, obligatoire pour tout musulman pubère, sain d'esprit et en capacité (malades et voyageurs rattrapent plus tard).",
         dixn: "Les dix dernières nuits du Ramadan : le Prophète ﷺ y redoublait d'efforts et faisait la retraite spirituelle (i'tikaf) à la mosquée (Boukhari, Muslim). La 21e nuit commence au coucher du soleil le 20.",
         qadr: "Laylat al-Qadr est « meilleure que mille mois » (sourate 97). On la recherche dans les nuits impaires des dix derniers jours ; chaque nuit commence au coucher du soleil la veille.",
@@ -106,6 +109,7 @@
         evCopies: "Téléchargement impossible ici : le contenu du fichier ({n} événements) a été copié.", exportKo: "Export impossible dans cette vue.",
         apropos: "À propos", aproposT: "Projet libre et gratuit, sans publicité ni traceur. Code source, corrections et annonces :",
         instT: "Installer le calendrier", instTxt: "Garde-le sur ton écran d'accueil : il s'ouvre en un geste et fonctionne sans connexion.", instIos: "Touche Partager dans Safari, puis « Sur l'écran d'accueil ».", plusTard: "Plus tard", compris: "J'ai compris",
+        aConfirmer: "date à confirmer", aConfirmerLong: "Date calculée, à confirmer à la vue du croissant : elle peut changer d'un jour.", ramDix: "Les dix dernières nuits commencent le soir du 20, dans {n} jours", ramDix1: "Les dix dernières nuits commencent ce soir", ramDixR: "Dix dernières nuits : encore {n}", ramNotes: "Jeûnes notés ce Ramadan : {j} sur {d}", demainJ: "Demain : {e}", noterAria: "Noter mon jeûne d'aujourd'hui", bvT1: "Bienvenue", bvA1: "Choisis ta langue.", bvT2: "Quel début de mois suis-tu ?", bvA2: "Les mois commencent à la vue du croissant, et les pays ne l'annoncent pas toujours le même jour. Choisis l'annonce que suit ta mosquée. Tu pourras changer ce choix dans Plus.", bvT3: "Les dates dans ton agenda", bvA3: "Relie ton agenda au calendrier : chaque fête, chaque jour de jeûne et un rappel la veille à 20 h. Les dates corrigées arrivent toutes seules.", bvAgenda: "Relier mon agenda", suivant: "Suivant", commencer: "Commencer", passer: "Passer", etape: "Étape {n} sur 3",
         dows: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
       }
     },
@@ -116,6 +120,7 @@
       notes: { 1: "sacred month, the best month to fast after Ramadan", 7: "sacred month", 8: "the Prophet ﷺ fasted more in it than in any month other than Ramadan", 9: "month of obligatory fasting and of the Qur'an", 11: "sacred month", 12: "sacred month, month of Hajj" },
       cats: { ram: "Ramadan", fete: "Eids", sun: "Recommended fasts", int: "Fasting forbidden", nuit: "Nights and occasions", heb: "Monday, Thursday and Friday", disc: "Disputed commemorations" },
       ev: {
+        doute: ["Night of doubt"],
         ram: ["Ramadan, day {d}", "Ramadan"], dixn: ["Last ten nights"], nuit: ["Odd night {d}", "Night {d}"],
         qadr27: ["27th night, Laylat al-Qadr?"], badr: ["Battle of Badr"], fitr: ["Eid al-Fitr"], interdit: ["Fasting forbidden"],
         chaw: ["Six days of Shawwal"], dix: ["First ten days"], tarw: ["Day of Tarwiyah"], arafa: ["Day of Arafah"],
@@ -124,6 +129,7 @@
         bid: ["White day", "White days (13, 14, 15)"], lundi: ["Monday fast"], jeudi: ["Thursday fast"], jum: ["Jumu'ah"]
       },
       court: {
+        doute: ["Night of doubt", "Doubt"],
         ram: ["Ramadan", "Ram."], fitr: ["Eid al-Fitr", "Eid"], adha: ["Eid al-Adha", "Eid"], arafa: ["Day of Arafah", "Arafah"],
         bid: ["White days (13, 14, 15)", "White days", "White"], chaw: ["Six days of Shawwal", "6 days", "6 d."],
         dix: ["First ten days", "10 days", "10 d."], dixn: ["Last ten nights", "10 nights"],
@@ -155,6 +161,7 @@
         bara: ["No particular act is firmly established for this night", "Fast part of Sha'ban, like the Prophet ﷺ, who fasted this month more than any other apart from Ramadan (Bukhari)", "Make up missed Ramadan days before next Ramadan", "Make peace with anyone you have fallen out with", "As on every night, use the last third for supplication and asking forgiveness (Bukhari, Muslim)"]
       },
       desc: {
+        doute: "Tonight, people look for the crescent. If it is seen, the new month starts tomorrow; if not, the current month has 30 days. The Prophet ﷺ said: \"Fast when you see it and break your fast when you see it; if it is hidden from you, complete Sha'ban as thirty days\" (Bukhari). Follow the announcement of your country, chosen in More.",
         ram: "Fourth pillar of Islam. Fasting from dawn to sunset, obligatory for every adult Muslim who is sane and able (the sick and travellers make up the days later).",
         dixn: "The last ten nights of Ramadan: the Prophet ﷺ strove hardest in them and made spiritual retreat (i'tikaf) in the mosque (Bukhari, Muslim). The 21st night begins at sunset on the 20th.",
         qadr: "Laylat al-Qadr is \"better than a thousand months\" (Surah 97). It is sought in the odd nights of the last ten days; each night begins at sunset the evening before.",
@@ -203,6 +210,7 @@
         evCopies: "Download not possible here: the file content ({n} events) has been copied.", exportKo: "Export not possible in this view.",
         apropos: "About", aproposT: "Free and open project, no ads and no trackers. Source code, corrections and announcements:",
         instT: "Install the calendar", instTxt: "Keep it on your home screen: it opens in one tap and works offline.", instIos: "Tap Share in Safari, then \"Add to Home Screen\".", plusTard: "Later", compris: "Got it",
+        aConfirmer: "date to be confirmed", aConfirmerLong: "Calculated date, to be confirmed by the moon sighting: it may move by one day.", ramDix: "The last ten nights start on the evening of the 20th, in {n} days", ramDix1: "The last ten nights start tonight", ramDixR: "Last ten nights: {n} left", ramNotes: "Fasts recorded this Ramadan: {j} of {d}", demainJ: "Tomorrow: {e}", noterAria: "Record today's fast", bvT1: "Welcome", bvA1: "Choose your language.", bvT2: "Which month start do you follow?", bvA2: "Months start with the sighting of the crescent, and countries do not always announce it on the same day. Choose the announcement your mosque follows. You can change it later in More.", bvT3: "The dates in your calendar", bvA3: "Connect your calendar to this one: every Eid, every fasting day and a reminder the evening before at 8 pm. Corrected dates arrive on their own.", bvAgenda: "Connect my calendar", suivant: "Next", commencer: "Start", passer: "Skip", etape: "Step {n} of 3",
         dows: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
       }
     },
@@ -213,6 +221,7 @@
       notes: { 1: "شهر حرام، وأفضل الصيام بعد رمضان", 7: "شهر حرام", 8: "كان النبي ﷺ يكثر فيه الصيام أكثر من غيره بعد رمضان", 9: "شهر الصيام والقرآن", 11: "شهر حرام", 12: "شهر حرام، شهر الحج" },
       cats: { ram: "رمضان", fete: "الأعياد", sun: "الصيام المستحب", int: "صيام محرم", nuit: "الليالي والمناسبات", heb: "الاثنين والخميس والجمعة", disc: "مناسبات مختلف فيها" },
       ev: {
+        doute: ["ليلة تحري الهلال"],
         ram: ["رمضان، اليوم {d}", "رمضان"], dixn: ["العشر الأواخر"], nuit: ["الليلة الوترية {d}", "ليلة {d}"],
         qadr27: ["ليلة السابع والعشرين، ليلة القدر؟"], badr: ["غزوة بدر"], fitr: ["عيد الفطر"], interdit: ["يحرم الصيام"],
         chaw: ["ست من شوال"], dix: ["عشر ذي الحجة"], tarw: ["يوم التروية"], arafa: ["يوم عرفة"],
@@ -221,6 +230,7 @@
         bid: ["من الأيام البيض", "الأيام البيض"], lundi: ["صيام الاثنين"], jeudi: ["صيام الخميس"], jum: ["الجمعة"]
       },
       court: {
+        doute: ["ليلة تحري الهلال", "تحري الهلال", "الهلال"],
         ram: ["رمضان"], fitr: ["عيد الفطر", "العيد"], adha: ["عيد الأضحى", "العيد"], arafa: ["يوم عرفة", "عرفة"],
         bid: ["الأيام البيض", "البيض"], chaw: ["ست من شوال", "ست شوال"], dix: ["عشر ذي الحجة", "العشر"], dixn: ["العشر الأواخر", "العشر"],
         qadr27: ["ليلة السابع والعشرين، ليلة القدر؟", "ليلة القدر؟", "ليلة 27"], nouv: ["رأس السنة الهجرية", "رأس السنة"],
@@ -251,6 +261,7 @@
         bara: ["لم يثبت عمل مخصوص لهذه الليلة على وجه اليقين", "صيام بعض شعبان اقتداء بالنبي ﷺ، فقد كان يصوم منه أكثر من غيره بعد رمضان (البخاري)", "قضاء ما فات من رمضان قبل رمضان القادم", "الصلح مع من بينك وبينه خصومة", "اغتنام الثلث الأخير من الليل للدعاء والاستغفار كسائر الليالي (البخاري ومسلم)"]
       },
       desc: {
+        doute: "الليلة يُتحرّى الهلال. فإن رُئي بدأ الشهر الجديد غدًا، وإلا أُكمل الشهر الحالي ثلاثين يومًا. قال النبي ﷺ: «صوموا لرؤيته وأفطروا لرؤيته، فإن غُبّي عليكم فأكملوا عدة شعبان ثلاثين» (البخاري). اتبع إعلان بلدك الذي تختاره في المزيد.",
         ram: "الركن الرابع من أركان الإسلام. صيام من الفجر إلى غروب الشمس، واجب على كل مسلم بالغ عاقل قادر، ويقضي المريض والمسافر لاحقًا.",
         dixn: "العشر الأواخر من رمضان: كان النبي ﷺ يجتهد فيها ويعتكف في المسجد (البخاري ومسلم). تبدأ ليلة الحادي والعشرين بغروب شمس اليوم العشرين.",
         qadr: "ليلة القدر خير من ألف شهر (سورة القدر). تُلتمس في الليالي الوترية من العشر الأواخر، وتبدأ كل ليلة بغروب شمس اليوم الذي قبلها.",
@@ -299,6 +310,7 @@
         evCopies: "التنزيل غير ممكن هنا: تم نسخ محتوى الملف ({n} مناسبة).", exportKo: "التصدير غير ممكن هنا.",
         apropos: "حول", aproposT: "مشروع حر ومجاني، بلا إعلانات ولا تتبع. الشيفرة المصدرية والتصحيحات والإعلانات:",
         instT: "تثبيت التقويم", instTxt: "ضعه على شاشتك الرئيسية: يُفتح بلمسة ويعمل دون اتصال.", instIos: "اضغط مشاركة في Safari ثم «إضافة إلى الشاشة الرئيسية».", plusTard: "لاحقًا", compris: "فهمت",
+        aConfirmer: "تاريخ يُؤكَّد لاحقًا", aConfirmerLong: "تاريخ محسوب يُؤكَّد برؤية الهلال، وقد يتغير بيوم واحد.", ramDix: "تبدأ العشر الأواخر مساء يوم 20، بعد {n} أيام", ramDix1: "تبدأ العشر الأواخر الليلة", ramDixR: "العشر الأواخر: بقي {n}", ramNotes: "الأيام المسجلة في رمضان: {j} من {d}", demainJ: "غدًا: {e}", noterAria: "تسجيل صيام اليوم", bvT1: "أهلًا بك", bvA1: "اختر لغتك.", bvT2: "أي إعلان لبداية الشهر تتبع؟", bvA2: "تبدأ الشهور برؤية الهلال، ولا تعلنها البلدان دائمًا في اليوم نفسه. اختر الإعلان الذي يتبعه مسجدك. يمكنك تغييره لاحقًا في المزيد.", bvT3: "التواريخ في تقويمك", bvA3: "اربط تقويمك بهذا التقويم: كل عيد وكل يوم صيام وتذكير في الليلة السابقة الساعة 8 مساءً. تصل التواريخ المصححة تلقائيًا.", bvAgenda: "ربط تقويمي", suivant: "التالي", commencer: "ابدأ", passer: "تخطَّ", etape: "الخطوة {n} من 3",
         dows: ["اثن", "ثلا", "أرب", "خمي", "جمع", "سبت", "أحد"]
       }
     }

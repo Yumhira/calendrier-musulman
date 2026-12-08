@@ -2,7 +2,7 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-08. **59 référence(s) sur 59** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-08. **60 référence(s) sur 60** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
@@ -67,6 +67,7 @@ Dernière vérification : 2026-12-08. **59 référence(s) sur 59** ont un texte 
 | bara | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | [object Object] |
 | bara | Le dernier tiers de la nuit, propice à l'invocation | [Boukhari 1145](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1145) | ✅ texte conforme | [object Object] |
 | bara | Le dernier tiers de la nuit, propice à l'invocation | [Muslim 758](https://bayan.alwa7i.com/hadith/sahih-muslim/n/758) | ✅ texte conforme | [object Object] |
+| doute | Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours | [Boukhari 1909](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1909) | ✅ texte conforme | [object Object] |
 
 ## Sources hors Bayan, à vérifier à la main
 

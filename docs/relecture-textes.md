@@ -722,6 +722,19 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 - [ ] Validé
 - Remarque :
 
+### Nuit du doute
+
+**Affiché :** 29 Cha'bane, 29 Ramadan et 29 Dhou al-qi'da
+
+**À vérifier :** On guette le croissant ce soir-là ; hadith « Jeûnez à sa vue… » (Boukhari 1909).
+
+- **Français :** Ce soir, on guette le croissant. S'il est vu, le nouveau mois commence demain ; sinon, le mois en cours compte 30 jours. Le Prophète ﷺ a dit : « Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours » (Boukhari). Suis l'annonce de ton pays, choisie dans Plus.
+- **English:** Tonight, people look for the crescent. If it is seen, the new month starts tomorrow; if not, the current month has 30 days. The Prophet ﷺ said: "Fast when you see it and break your fast when you see it; if it is hidden from you, complete Sha'ban as thirty days" (Bukhari). Follow the announcement of your country, chosen in More.
+- **العربية:** الليلة يُتحرّى الهلال. فإن رُئي بدأ الشهر الجديد غدًا، وإلا أُكمل الشهر الحالي ثلاثين يومًا. قال النبي ﷺ: «صوموا لرؤيته وأفطروا لرؤيته، فإن غُبّي عليكم فأكملوا عدة شعبان ثلاثين» (البخاري). اتبع إعلان بلدك الذي تختاره في المزيد.
+
+- [ ] Validé
+- Remarque :
+
 ## Notes sur les mois
 
 ### Mouharram
