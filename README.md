@@ -127,7 +127,10 @@ Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
 ## Organisation du code
 
 ```
-index.html                 la page (interface)
+index.html                 la page : cadre, menu, chargement des modules
+css/app.css                système graphique (couleurs, types, composants)
+js/app.js                  noyau : état, textes, navigation, registre des modules
+js/modules/                un fichier par fonction : jour (accueil), mois, jeunes, avenir, plus
 manifest.webmanifest       description de l'application installable
 sw.js                      fonctionnement hors ligne (change VERSION si tu ajoutes un fichier)
 icones/                    icônes de l'application
@@ -145,7 +148,7 @@ docs/                      document de relecture
 ics/                       agendas générés (ne pas modifier à la main)
 ```
 
-Les modules `js/*.js` fonctionnent à la fois dans le navigateur et dans Node.
+`js/langues.js`, `js/calendrier.js` et `js/ajustements.js` fonctionnent à la fois dans le navigateur et dans Node. Pour ajouter une fonction à l'application, voir « Ajouter une fonction » dans [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Publier le site
 

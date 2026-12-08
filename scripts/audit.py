@@ -43,7 +43,7 @@ JS = r"""
   for (const el of document.querySelectorAll('button, a, input, select, label.sw')) {
     if (!vis(el) || el.closest('.sheet:not(.on),[hidden],label.sw') || el.matches('p a, input[type=file]')) continue;
     const r = el.getBoundingClientRect();
-    if (el.matches('.strip button')) continue; // frise : petites cibles assumées, doublées par la grille
+    if (el.matches('#strip button')) continue; // frise : petites cibles assumées, doublées par la grille
     if (r.height < 32 || r.width < 32) out.push({type: 'cible petite', el: nom(el), w: Math.round(r.width), h: Math.round(r.height)});
   }
   return out;
@@ -75,23 +75,16 @@ async def main():
                         k = json.dumps({k: v for k, v in x.items() if k not in ("voulu", "dispo", "w", "h")}, ensure_ascii=False)
                         problemes.setdefault(k, set()).add(f"{lang} {theme} {w}px {lieu}")
 
-                vues = ["jour", "mois", "jeunes", "avenir"] if w < 960 else ["bureau"]
-                for v in vues:
-                    if v != "bureau":
-                        await pg.click(f'.tabs [data-go="{v}"]')
+                for v in ["jour", "mois", "jeunes", "avenir", "plus"]:
+                    await pg.evaluate(f"APP.va('{v}')")
                     await pg.wait_for_timeout(150)
                     await releve(v)
-                    if v in ("mois", "bureau"):
+                    if v == "mois":
                         for i in range(nmois):
                             await pg.click("#nextM")
                             await pg.wait_for_timeout(60)
                             await releve(v + f" +{i+1} mois")
                         await pg.click("#tod")
-                # réglages
-                if w < 960: await pg.click('.tabs [data-go="reg"]')
-                else: await pg.click("#regTop")
-                await pg.wait_for_timeout(400)
-                await releve("réglages")
                 await ctx.close()
         await b.close()
     print(f"{len(problemes)} problème(s) distinct(s), {len(set(erreurs))} erreur(s) JS")

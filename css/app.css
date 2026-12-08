@@ -1,0 +1,134 @@
+/* Calendrier musulman : système graphique « Zellige ».
+   IDÉE      les carreaux émaillés des medersas : lapis, émeraude, safran et grenat sur une glaçure blanche.
+   SIGNATURE le mois se lit comme une mosaïque de carreaux pleins ; tout le reste reste calme.
+   TYPES     Reem Kufi (coufique géométrique, latin et arabe) pour les chiffres et les titres,
+             IBM Plex Sans Arabic (latin et arabe) pour le texte.
+   STRUCTURE une page par module ; barre du bas sur téléphone, menu latéral sur grand écran.
+   Les couleurs, tailles et rayons ci-dessous sont les seuls à utiliser dans les modules. */
+
+:root{color-scheme:light dark;
+/* Surfaces et texte */
+--fond:light-dark(#F7F9FC,#0B1320);
+--surface:light-dark(#FFFFFF,#111B2C);
+--carreau:light-dark(#EAF0F7,#172338);
+--trait:light-dark(#DBE3EE,#23314B);
+--encre:light-dark(#13213A,#E7EEF8);
+--doux:light-dark(#55657D,#9DAAC0);
+/* Émaux */
+--lapis:light-dark(#1E4C8F,#86ABEB);
+--emeraude:light-dark(#157456,#5CC79D);
+--safran:light-dark(#C4860F,#F1C04C);
+--grenat:light-dark(#B12E48,#F27D93);
+--violet:light-dark(#6A3C90,#C59DE8);
+--gris:light-dark(#7E8BA0,#7F8DA6);
+--sur-email:light-dark(#FFFFFF,#0B1320);
+/* Catégories d'événements */
+--ram:var(--lapis);--fete:var(--grenat);--sun:var(--emeraude);--int:var(--violet);--nuit:var(--safran);--heb:var(--gris);
+/* Typographie */
+--f-titre:"Reem Kufi",var(--f-texte);
+--f-texte:"IBM Plex Sans Arabic",system-ui,sans-serif;
+/* Rayons, mesures */
+--r-carreau:6px;--r-carte:14px;--r-bouton:10px;
+--tab:66px;--sb:env(safe-area-inset-bottom,0px);--lat:232px}
+:root[lang=ar]{--f-titre:var(--f-texte)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--fond);color:var(--encre);font:16px/1.55 var(--f-texte);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4{margin:0;line-height:1.15;font-weight:600;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.ar{direction:rtl;unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2.5px solid var(--lapis);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+:root[dir=rtl] svg.sens{transform:scaleX(-1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---- Cadre : en-tête, menu, pages ---- */
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--fond) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.top>div{display:flex;align-items:center;gap:10px;min-height:40px;max-width:1240px;margin:0 auto}
+.marque{display:flex;align-items:center;gap:10px;margin-inline-end:auto;font:600 18px/1 var(--f-titre);white-space:nowrap;overflow:hidden}
+.marque svg{width:28px;height:28px;color:var(--lapis);flex:none}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px 0 11px;border-radius:var(--r-bouton);border:0;background:var(--lapis);color:var(--sur-email);font-size:15px;font-weight:500;white-space:nowrap;flex:none}
+.pill svg{width:17px;height:17px}
+
+.cadre{max-width:1240px;margin:0 auto}
+.app{padding:8px max(16px,env(safe-area-inset-right,0px)) calc(var(--tab) + var(--sb) + 28px) max(16px,env(safe-area-inset-left,0px))}
+.view{display:none}
+.view.on{display:block}
+
+.menu .lat{display:none}
+.menu .bas{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:calc(var(--tab) + var(--sb));padding:0 4px var(--sb);background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--trait)}
+.menu button{border:0;background:none;color:var(--doux);font-weight:500}
+.menu .bas button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;white-space:nowrap;overflow:hidden;position:relative}
+.menu svg{width:24px;height:24px;flex:none}
+.menu button[aria-current=page]{color:var(--lapis)}
+.menu .bas button[aria-current=page]::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--lapis)}
+
+@media(min-width:960px){
+ .cadre{display:grid;grid-template-columns:var(--lat) minmax(0,1fr);gap:40px;padding:0 max(24px,env(safe-area-inset-right,0px)) 0 max(24px,env(safe-area-inset-left,0px))}
+ .top>div{padding:0 8px}
+ .app{padding:12px 0 56px}
+ .menu .bas{display:none}
+ .menu .lat{display:flex;flex-direction:column;gap:2px;position:sticky;top:76px;padding-top:12px}
+ .menu .lat button{display:flex;align-items:center;gap:12px;min-height:46px;padding:0 12px;border-radius:var(--r-bouton);font-size:16px;text-align:start}
+ .menu .lat button:hover{background:var(--carreau);color:var(--encre)}
+ .menu .lat button[aria-current=page]{background:color-mix(in srgb,var(--lapis) 12%,transparent);color:var(--lapis)}
+ .menu .lat svg{width:22px;height:22px}
+ .menu .sec{margin:18px 12px 6px;font-size:13px;color:var(--doux)}
+}
+
+/* ---- Composants ---- */
+.titre-page{font:600 clamp(28px,4vw,36px)/1.1 var(--f-titre);margin:8px 0 18px}
+.sous{margin:-12px 0 18px;color:var(--doux);font-size:15px}
+.carte{background:var(--surface);border:1px solid var(--trait);border-radius:var(--r-carte);padding:16px}
+.carte>h3,.bloc>h3{font-size:17px;margin-bottom:10px}
+.bloc{margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border-radius:var(--r-bouton);border:0;background:var(--lapis);color:var(--sur-email);font-weight:500;font-size:15px;white-space:nowrap;text-decoration:none}
+.btn.g{background:var(--surface);color:var(--encre);border:1px solid var(--trait)}
+.btn.s{min-height:38px;padding:0 13px;font-size:14px}
+.btn svg{width:16px;height:16px;flex:none}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.ico{width:44px;height:44px;border-radius:var(--r-bouton);border:1px solid var(--trait);background:var(--surface);display:grid;place-items:center;flex:none;font-size:20px;font-weight:500}
+.ico svg{width:20px;height:20px}
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.choix button{min-height:42px;padding:0 14px;border-radius:var(--r-bouton);border:1px solid var(--trait);background:var(--surface);font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:7px}
+.choix button svg{width:15px;height:15px}
+.choix button[aria-pressed=true]{background:var(--lapis);border-color:var(--lapis);color:var(--sur-email)}
+.choix button.m[aria-pressed=true]{background:var(--violet);border-color:var(--violet)}
+
+/* Tuiles : un chiffre, une étiquette ; la couleur vient de --c */
+.tuiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:10px}
+.tuile{--c:var(--lapis);display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;border-radius:var(--r-carte);border:0;background:color-mix(in srgb,var(--c) 11%,var(--surface));color:color-mix(in srgb,var(--c) 78%,var(--encre));text-align:start;text-decoration:none}
+.tuile b{font:600 32px/1 var(--f-titre);color:var(--c)}
+.tuile b small{font:500 14px var(--f-texte);margin-inline-start:4px}
+.tuile span{font-size:14px;font-weight:500;line-height:1.3}
+.tuile small.d{display:block;font-weight:400;color:var(--doux);font-size:13px}
+.tuile svg{width:26px;height:26px;color:var(--c)}
+
+/* Listes de lignes */
+.lignes{list-style:none;margin:0;padding:0}
+.lignes li{border-bottom:1px solid var(--trait)}
+.lignes li:last-child{border-bottom:0}
+
+/* Pastilles d'émail (légendes, listes) */
+.email{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);flex:none}
+.email.d{background:transparent;box-shadow:inset 0 0 0 2px var(--c)}
+.email.h{background:repeating-linear-gradient(-45deg,var(--violet) 0 2px,transparent 2px 4px)}
+
+/* Lune */
+.lune-fond{fill:color-mix(in srgb,var(--lapis) 16%,var(--surface))}
+.lune-clair{fill:var(--safran)}
+
+/* Messages */
+.toast{position:fixed;left:50%;bottom:calc(var(--tab) + var(--sb) + 16px);transform:translateX(-50%);background:var(--encre);color:var(--fond);padding:10px 16px;border-radius:var(--r-bouton);font-size:14px;z-index:30}
+.inst{position:fixed;left:50%;bottom:calc(var(--tab) + var(--sb) + 12px);transform:translateX(-50%);width:min(520px,calc(100% - 24px));background:var(--surface);border:1px solid var(--trait);border-radius:var(--r-carte);box-shadow:0 12px 40px rgba(11,19,32,.2);padding:14px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:2px 14px;align-items:center;z-index:9;animation:monte .32s cubic-bezier(.2,.8,.2,1)}
+.inst img{width:52px;height:52px;border-radius:12px;grid-row:span 2}
+.inst b{font-size:17px;font-weight:600}
+.inst p{margin:0;font-size:14px;color:var(--doux)}
+.inst .acts{grid-column:1/-1;justify-content:flex-end;margin-top:10px}
+@keyframes monte{from{transform:translate(-50%,20px);opacity:0}}
+@media(min-width:960px){.toast,.inst{bottom:24px}}
+.foot{margin:18px 0 0;font-size:13px;color:var(--doux);max-width:64ch}

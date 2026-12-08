@@ -28,15 +28,22 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 - **Les heures de prière.** Haytham a demandé explicitement de ne garder que le calendrier.
 - **Les bibliothèques et les étapes de build.** Le projet reste en HTML, CSS et JS écrits à la main, servis tels quels.
 
+### Ce qui est prévu
+
+Le projet ne restera pas seulement un calendrier : d'autres fonctions sont prévues, peut-être le **dhikr et les invocations** et le **calcul de la zakat** (pas encore décidé). L'interface a été refaite en décembre 2026 pour les accueillir : chaque fonction est un module (voir « Interface et style » et `CONTRIBUTING.md`).
+
 ## Organisation des fichiers
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Toute l'interface (HTML, CSS, JS dans un seul fichier). Onglets Jour, Mois, Jeûnes, À venir et Réglages. Bandeau d'installation PWA, avec un cas iOS (« Sur l'écran d'accueil »). |
+| `index.html` | Cadre de la page seulement : en-tête, menu, bandeau d'installation, chargement des scripts. Le contenu vient des modules. |
+| `css/app.css` | Système graphique « Zellige » : couleurs, typographies, rayons et composants communs (`.carte`, `.tuile`, `.lignes`, `.btn`, `.choix`, `.email`). |
+| `js/app.js` | Noyau : état partagé (`APP.etat`), textes (`APP.textes`), navigation (`APP.va`, `APP.choisirJour`), registre des modules (`APP.module`), icônes (`APP.ICONES`), installation PWA, partage et fichiers. |
+| `js/modules/*.js` | Un fichier par fonction : `jour` (Accueil), `mois` (Calendrier en mosaïque), `jeunes`, `avenir` (outil), `plus` (outils et réglages). Chaque module apporte son HTML, son CSS et son rendu. |
 | `js/calendrier.js` | Le moteur, en module UMD (navigateur et Node). `CM.creer({adj, ajustements, langue})` renvoie `{hij, evs, groups, ics, adj, T}`. |
 | `js/langues.js` | Tous les textes en fr, en et ar : `mois`, `notes`, `cats`, `ev` (titres), `court`, `desc` (explications), `faire` (listes « À faire »), `sources`, `ui`. |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie`, `tunisie`). Toutes les listes sont vides pour l'instant. |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v13`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v14`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA. `short_name` vaut « Calendrier musulman ». |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
 | `scripts/generer-ics.js` | Régénère les 17 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
@@ -58,7 +65,7 @@ node scripts/generer-ics.js    # npm run ics
 node scripts/relecture.js      # npm run relecture
 node scripts/verifier-sources.js # npm run sources (accès réseau requis)
 python3 -m http.server 8765 &  # puis :
-python3 scripts/audit.py       # npm run audit (Playwright requis)
+python3 scripts/audit.py       # npm run audit (Playwright requis) : parcourt les 5 pages avec APP.va()
 ```
 
 Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régénère les `.ics`, lance l'audit (qui doit afficher « 0 problème(s) ») et incrémente `VERSION` dans `sw.js`. Sans ce dernier point, les utilisateurs installés garderont l'ancienne version en cache.
@@ -109,7 +116,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 - Chaque affirmation cite sa source (Boukhari, Muslim, Tirmidhi, Nasa'i, sourate). Choisis l'avis le plus répandu et reste neutre sur les sujets qui divisent.
 - Pour les événements marqués `disc`, écris d'abord qu'aucun acte n'est prescrit pour cette date, puis propose seulement des actes valables toute l'année.
 - Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion de Diae, puis approfondies : chaque action est détaillée et sourcée (environ 130 lignes pour 20 événements). Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
-- **Intertitres.** Dans une liste, une ligne qui commence par `§ ` est un intertitre qui découpe la journée (« § Le matin », « § La prière », « § Le sacrifice »…). L'interface l'affiche en sous-titre (`listeFaire()` dans `index.html`), l'agenda en ligne seule sans puce. Les intertitres doivent être aux mêmes places dans les trois langues : `scripts/tests.js` le vérifie.
+- **Intertitres.** Dans une liste, une ligne qui commence par `§ ` est un intertitre qui découpe la journée (« § Le matin », « § La prière », « § Le sacrifice »…). L'interface l'affiche en sous-titre (dans `js/modules/jour.js`), l'agenda en ligne seule sans puce. Les intertitres doivent être aux mêmes places dans les trois langues : `scripts/tests.js` le vérifie.
 - En français, mets une espace insécable avant `:`, `;`, `»` et après `«` dans ces textes, pour éviter qu'un signe se retrouve seul en début de ligne.
 - **Sources vérifiées avec Bayan (décembre 2026).** Les 59 références de hadiths citées ont été retrouvées à leur numéro (59 sur 59 conformes). Les jugements de Tirmidhi relevés montrent que trois hadiths utilisés sont classés « gharib » par lui : l'invocation du jour de Arafat (3585), ne rien manger avant la prière de l'Aïd al-Adha (542) et, en « hasan gharib », la rupture avec des dattes (696). D'autres savants les renforcent par d'autres chaînes, mais un relecteur doit trancher. Quatre sources ne sont pas dans Bayan (section « hors Bayan » du rapport). Quand tu ajoutes ou modifies une affirmation sourcée, ajoute sa référence dans `sources/hadiths.json` et relance `npm run sources`.
 - **Ces textes n'ont pas encore été validés par une personne de savoir.** Après chaque modification de `js/langues.js`, relance `node scripts/relecture.js` pour mettre à jour `docs/relecture-textes.md`.
@@ -117,8 +124,11 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 
 ## Interface et style
 
-- Les choix de design ont été faits pour éviter un rendu « généré par IA ». Les événements doivent se repérer d'un coup d'œil : couleurs par catégorie, barres qui s'étendent sur plusieurs jours dans la vue Mois, pastilles pour le lundi et le jeudi.
-- Les libellés ne doivent jamais être coupés au milieu d'un mot. La fonction `ajuster()` (vue Mois) essaie des versions plus courtes et des tailles plus petites, et ne passe à la ligne qu'entre deux mots. L'audit vérifie ce point.
+- **Refonte « Zellige » (décembre 2026).** Inspirée des carreaux émaillés : lapis (`--lapis`, Ramadan et couleur principale), émeraude (jeûnes recommandés), safran (nuits), grenat (fêtes), violet (jeûne interdit, rayé) sur une glaçure blanche ou, en mode sombre, un bleu nuit. Typographies : **Reem Kufi** (coufique, chiffres et titres) et **IBM Plex Sans Arabic** (texte, latin et arabe). En arabe, les titres passent en Plex, plus lisible.
+- **Signature : le mois en mosaïque.** Chaque jour est un carreau plein de l'émail de son événement principal ; une bande en bas signale un second événement, un point gris le jeûne du lundi ou du jeudi, une pastille sombre un jeûne noté. Le carreau d'aujourd'hui a un contour plein, le jour choisi un contour pointillé. Sur grand écran, le nom de l'événement s'écrit dans le carreau. La liste « Ce mois-ci » détaille tout. Le reste de l'interface reste sobre.
+- **Navigation.** Téléphone : barre du bas à 4 entrées (Accueil, Calendrier, Jeûnes, Plus). Grand écran : menu latéral avec tous les modules, dont les outils. Les réglages sont une page (« Plus »), plus une feuille. Adresses : `#mois`, `#jeunes`, `#avenir`, `#plus`, `#d-AAAA-M-J` pour un jour ; `#reg` redirige vers `#plus`.
+- **Modules.** Ajouter une fonction = un fichier `js/modules/<nom>.js` qui appelle `APP.module({id, titre, icone, place, ordre, css, html, init, rendre})`. `place: "outil"` le met en tuile dans « Plus » et dans le menu latéral sans toucher au reste. Procédure complète dans `CONTRIBUTING.md`. Garde la barre du bas à 4 ou 5 entrées au maximum.
+- Les libellés ne doivent jamais être coupés au milieu d'un mot. `APP.ajuster()` essaie les versions courtes (`court` dans `langues.js`), puis une taille plus petite, puis un retour à la ligne entre deux mots, et sinon n'affiche rien (la couleur du carreau suffit). L'audit vérifie ce point.
 - Pour l'arabe, utilise les propriétés CSS logiques (`padding-inline-start`, etc.).
 - Le site affiche « Créé par Haytham » dans « À propos ». Le README, le `LICENSE` (« Haytham et contributeurs ») et le `package.json` le mentionnent aussi.
 

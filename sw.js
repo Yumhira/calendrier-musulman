@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v13";
+const VERSION = "v14";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
@@ -13,6 +13,13 @@ const FICHIERS = [
   "js/langues.js",
   "js/calendrier.js",
   "js/ajustements.js",
+  "css/app.css",
+  "js/app.js",
+  "js/modules/jour.js",
+  "js/modules/mois.js",
+  "js/modules/jeunes.js",
+  "js/modules/avenir.js",
+  "js/modules/plus.js",
   "icones/icone-192.png",
   "icones/icone-512.png",
   "icones/apple-touch-icon.png",
