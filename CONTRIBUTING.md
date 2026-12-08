@@ -54,6 +54,7 @@ L'application est découpée en modules : un fichier par fonction dans `js/modul
 3. Ajoute le fichier à la liste `FICHIERS` de `sw.js` et augmente `VERSION`.
 4. Ajoute ses textes dans la partie `ui` de `js/langues.js`, en fr, en et ar (les tests vérifient que rien ne manque).
 5. Utilise les composants communs : `.section`, `.lignes`/`.ligne`, `.trait`, `.ico`, `.btn`, `.choix`, et les couleurs `--c-ram`, `--c-fete`, `--c-sun`, `--c-int`, `--c-nuit`, `--c-heb`. Pas de cartes ni de boîtes colorées : des lignes et du texte (style « Hilal », voir `CLAUDE.md`).
+6. Animations : seulement `transform` et `opacity`, courtes (moins de 0,5 s), en réponse à un geste. `prefers-reduced-motion` les coupe toutes ; ne mets jamais de `!important` qui l'en empêcherait.
 
 ## Règles du projet
 

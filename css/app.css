@@ -120,3 +120,19 @@ button.ligne:hover b{text-decoration:underline;text-underline-offset:4px}
 @keyframes monte{from{transform:translate(-50%,20px);opacity:0}}
 @media(min-width:960px){.toast,.inst{bottom:24px}}
 .foot{margin:20px 0 0;font-size:14px;color:var(--doux);max-width:64ch}
+
+/* ---- Mouvement : court, sur transform et opacity seulement ; coupé si l'appareil demande moins d'animations ---- */
+:root{--sortie:cubic-bezier(.2,.8,.2,1)}
+.view.on{animation:apparait .28s var(--sortie)}
+@keyframes apparait{from{opacity:0;transform:translateY(8px)}}
+.menu button svg{transition:background-color .2s}
+.menu .bas button[aria-current=page] svg{animation:pilule .3s var(--sortie)}
+@keyframes pilule{from{transform:scaleX(.55);opacity:.4}}
+.toast:not([hidden]){animation:toast .26s var(--sortie)}
+@keyframes toast{from{opacity:0;transform:translate(-50%,12px)}}
+.choix button{transition:background-color .18s,border-color .18s,color .18s,transform .12s}
+.choix button:active,.btn:active,.ico:active{transform:scale(.96)}
+.btn,.ico{transition:transform .12s,background-color .18s}
+.pop svg,.pop.ok{animation:pop .42s var(--sortie)}
+@keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+
