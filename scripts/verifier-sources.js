@@ -40,7 +40,7 @@ async function lire(livre, numero, seq) {
 // Jugement : celui de Bayan s'il existe, sinon le verdict du compilateur à la fin du texte (Tirmidhi),
 // sinon l'authenticité reconnue des deux Sahih.
 function jugement(livre, h) {
-  if (h.grade) return h.grade;
+  if (h.grade) return typeof h.grade === "object" ? (h.grade.label || "") : h.grade;
   const t = normal(h.fullText || h.text);
   // Verdict du compilateur : « حديث حسن صحيح », « حديث غريب »… (le dernier du texte compte)
   const v = [...t.matchAll(/حديث ((?:حسن|صحيح|غريب|ضعيف|منكر)(?: (?:حسن|صحيح|غريب))*)/g)];

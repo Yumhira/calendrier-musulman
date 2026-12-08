@@ -23,6 +23,7 @@ const ICONES = {
   mois: svg('<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>'),
   jeunes: svg('<circle cx="12" cy="12" r="8.5"/><path d="M8 12.2l2.7 2.7L16.2 9.4"/>'),
   avenir: svg('<path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/>'),
+  noms: svg('<path d="M12.0 2.5L14.8 5.3L18.7 5.3L18.7 9.2L21.5 12.0L18.7 14.8L18.7 18.7L14.8 18.7L12.0 21.5L9.2 18.7L5.3 18.7L5.3 14.8L2.5 12.0L5.3 9.2L5.3 5.3L9.2 5.3z"/>'),
   plus: svg('<circle cx="5.5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18.5" cy="12" r="1.6"/>'),
   installer: svg('<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>'),
   partager: svg('<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>'),
@@ -176,6 +177,7 @@ APP.textes = () => {
   document.documentElement.lang = E.lang; document.documentElement.dir = APP.T.dir; document.title = U.titre;
   for (const el of document.querySelectorAll("[data-t]")) el.textContent = U[el.dataset.t];
   for (const el of document.querySelectorAll("[data-ta]")) el.setAttribute("aria-label", U[el.dataset.ta]);
+  for (const el of document.querySelectorAll("[data-tp]")) el.placeholder = U[el.dataset.tp];
   for (const m of APP.modules) { const sec = $("v-" + m.id); if (sec) sec.setAttribute("aria-label", U[m.titre]); if (m.textes) m.textes(); }
 };
 

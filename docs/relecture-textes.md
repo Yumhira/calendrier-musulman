@@ -791,6 +791,118 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 - [ ] Validé
 - Remarque :
 
+## Les 99 noms d'Allah
+
+Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Aladhan, corrigés ; la translittération et les sens français et anglais ont été rédigés pour ce projet (fichier [`js/noms.js`](../js/noms.js)). En arabe, l'appli n'affiche que le nom.
+
+- **Introduction :** Le Prophète ﷺ a dit : « Allah a quatre-vingt-dix-neuf noms, cent moins un. Celui qui les dénombre entre au Paradis » (Boukhari, Muslim).
+- **Note sur la liste :** La liste ci-dessous est celle de Tirmidhi, la plus connue. Les savants discutent de son authenticité et proposent d'autres listes tirées du Coran et de la Sunna.
+
+| N° | Nom | Translittération | Sens (français) | Sens (anglais) |
+|---|---|---|---|---|
+| 1 | الرَّحْمَنُ | Ar-Rahmân | Le Tout Miséricordieux | The Most Gracious |
+| 2 | الرَّحِيمُ | Ar-Rahîm | Le Très Miséricordieux | The Most Merciful |
+| 3 | الْمَلِكُ | Al-Malik | Le Roi | The King |
+| 4 | الْقُدُّوسُ | Al-Quddûs | Le Saint, le Pur | The Holy |
+| 5 | السَّلَامُ | As-Salâm | La Paix, Celui qui est exempt de tout défaut | The Source of Peace |
+| 6 | الْمُؤْمِنُ | Al-Mu'min | Celui qui donne la sécurité et confirme la foi | The Giver of Security |
+| 7 | الْمُهَيْمِنُ | Al-Muhaymin | Le Protecteur qui veille sur tout | The Guardian |
+| 8 | الْعَزِيزُ | Al-'Azîz | Le Tout-Puissant, l'Invincible | The Almighty |
+| 9 | الْجَبَّارُ | Al-Jabbâr | Celui qui contraint et qui répare | The Compeller |
+| 10 | الْمُتَكَبِّرُ | Al-Mutakabbir | Celui à qui revient toute grandeur | The Supreme in Greatness |
+| 11 | الْخَالِقُ | Al-Khâliq | Le Créateur | The Creator |
+| 12 | الْبَارِئُ | Al-Bâri' | Celui qui produit du néant | The Originator |
+| 13 | الْمُصَوِّرُ | Al-Musawwir | Celui qui donne forme | The Fashioner |
+| 14 | الْغَفَّارُ | Al-Ghaffâr | Celui qui pardonne sans cesse | The Ever-Forgiving |
+| 15 | الْقَهَّارُ | Al-Qahhâr | Le Dominateur suprême | The Subduer |
+| 16 | الْوَهَّابُ | Al-Wahhâb | Celui qui donne sans compter | The Bestower |
+| 17 | الرَّزَّاقُ | Ar-Razzâq | Celui qui pourvoit à la subsistance | The Provider |
+| 18 | الْفَتَّاحُ | Al-Fattâh | Celui qui ouvre et qui tranche | The Opener |
+| 19 | الْعَلِيمُ | Al-'Alîm | L'Omniscient | The All-Knowing |
+| 20 | الْقَابِضُ | Al-Qâbid | Celui qui restreint | The Withholder |
+| 21 | الْبَاسِطُ | Al-Bâsit | Celui qui étend ses dons | The Extender |
+| 22 | الْخَافِضُ | Al-Khâfid | Celui qui abaisse | The Abaser |
+| 23 | الرَّافِعُ | Ar-Râfi' | Celui qui élève | The Exalter |
+| 24 | الْمُعِزُّ | Al-Mu'izz | Celui qui donne la puissance | The Giver of Honour |
+| 25 | الْمُذِلُّ | Al-Mudhill | Celui qui humilie | The Giver of Dishonour |
+| 26 | السَّمِيعُ | As-Samî' | Celui qui entend tout | The All-Hearing |
+| 27 | الْبَصِيرُ | Al-Basîr | Celui qui voit tout | The All-Seeing |
+| 28 | الْحَكَمُ | Al-Hakam | Le Juge | The Judge |
+| 29 | الْعَدْلُ | Al-'Adl | Le Juste | The Just |
+| 30 | اللَّطِيفُ | Al-Latîf | Le Bienveillant, le Subtil | The Subtle, the Kind |
+| 31 | الْخَبِيرُ | Al-Khabîr | Celui qui est informé de tout | The All-Aware |
+| 32 | الْحَلِيمُ | Al-Halîm | Le Longanime | The Forbearing |
+| 33 | الْعَظِيمُ | Al-'Azîm | L'Immense | The Magnificent |
+| 34 | الْغَفُورُ | Al-Ghafûr | Celui qui pardonne beaucoup | The All-Forgiving |
+| 35 | الشَّكُورُ | Ash-Shakûr | Le Reconnaissant, qui récompense le peu | The Appreciative |
+| 36 | الْعَلِيُّ | Al-'Aliyy | Le Très-Haut | The Most High |
+| 37 | الْكَبِيرُ | Al-Kabîr | Le Très-Grand | The Most Great |
+| 38 | الْحَفِيظُ | Al-Hafîz | Celui qui préserve | The Preserver |
+| 39 | الْمُقِيتُ | Al-Muqît | Celui qui nourrit et maintient | The Sustainer |
+| 40 | الْحَسِيبُ | Al-Hasîb | Celui qui suffit et qui demande des comptes | The Reckoner |
+| 41 | الْجَلِيلُ | Al-Jalîl | Le Majestueux | The Majestic |
+| 42 | الْكَرِيمُ | Al-Karîm | Le Généreux | The Generous |
+| 43 | الرَّقِيبُ | Ar-Raqîb | Celui qui observe | The Watchful |
+| 44 | الْمُجِيبُ | Al-Mujîb | Celui qui exauce | The Responsive |
+| 45 | الْوَاسِعُ | Al-Wâsi' | Celui dont la grâce embrasse tout | The All-Encompassing |
+| 46 | الْحَكِيمُ | Al-Hakîm | Le Sage | The All-Wise |
+| 47 | الْوَدُودُ | Al-Wadûd | Celui qui aime | The Loving |
+| 48 | الْمَجِيدُ | Al-Majîd | Le Glorieux | The Glorious |
+| 49 | الْبَاعِثُ | Al-Bâ'ith | Celui qui ressuscite | The Resurrector |
+| 50 | الشَّهِيدُ | Ash-Shahîd | Le Témoin | The Witness |
+| 51 | الْحَقُّ | Al-Haqq | La Vérité | The Truth |
+| 52 | الْوَكِيلُ | Al-Wakîl | Le Garant, en qui l'on place sa confiance | The Trustee |
+| 53 | الْقَوِيُّ | Al-Qawiyy | Le Fort | The Strong |
+| 54 | الْمَتِينُ | Al-Matîn | L'Inébranlable | The Firm |
+| 55 | الْوَلِيُّ | Al-Waliyy | Le Protecteur, l'Allié | The Protecting Friend |
+| 56 | الْحَمِيدُ | Al-Hamîd | Le Digne de louange | The Praiseworthy |
+| 57 | الْمُحْصِي | Al-Muhsî | Celui qui dénombre tout | The Accounter |
+| 58 | الْمُبْدِئُ | Al-Mubdi' | Celui qui commence la création | The Originator |
+| 59 | الْمُعِيدُ | Al-Mu'îd | Celui qui la recommence | The Restorer |
+| 60 | الْمُحْيِي | Al-Muhyî | Celui qui donne la vie | The Giver of Life |
+| 61 | الْمُمِيتُ | Al-Mumît | Celui qui donne la mort | The Taker of Life |
+| 62 | الْحَيُّ | Al-Hayy | Le Vivant | The Ever-Living |
+| 63 | الْقَيُّومُ | Al-Qayyûm | Celui qui subsiste par Lui-même et fait tout subsister | The Self-Sustaining |
+| 64 | الْوَاجِدُ | Al-Wâjid | Celui qui ne manque de rien | The Finder |
+| 65 | الْمَاجِدُ | Al-Mâjid | L'Illustre | The Illustrious |
+| 66 | الْوَاحِدُ | Al-Wâhid | L'Unique | The One |
+| 67 | الْأَحَدُ | Al-Ahad | L'Un | The Unique |
+| 68 | الصَّمَدُ | As-Samad | Celui vers qui tout se tourne | The Eternal Refuge |
+| 69 | الْقَادِرُ | Al-Qâdir | Le Capable | The All-Powerful |
+| 70 | الْمُقْتَدِرُ | Al-Muqtadir | Le Tout-Puissant | The Omnipotent |
+| 71 | الْمُقَدِّمُ | Al-Muqaddim | Celui qui avance | The Expediter |
+| 72 | الْمُؤَخِّرُ | Al-Mu'akhkhir | Celui qui retarde | The Delayer |
+| 73 | الْأَوَّلُ | Al-Awwal | Le Premier | The First |
+| 74 | الْآخِرُ | Al-Âkhir | Le Dernier | The Last |
+| 75 | الظَّاهِرُ | Az-Zâhir | L'Apparent | The Manifest |
+| 76 | الْبَاطِنُ | Al-Bâtin | Le Caché | The Hidden |
+| 77 | الْوَالِي | Al-Wâlî | Celui qui gouverne | The Governor |
+| 78 | الْمُتَعَالِي | Al-Muta'âlî | Le Très-Élevé | The Most Exalted |
+| 79 | الْبَرُّ | Al-Barr | Le Bienfaisant | The Source of Goodness |
+| 80 | التَّوَّابُ | At-Tawwâb | Celui qui accepte le repentir | The Accepter of Repentance |
+| 81 | الْمُنْتَقِمُ | Al-Muntaqim | Celui qui punit les coupables | The Avenger |
+| 82 | الْعَفُوُّ | Al-'Afuww | Celui qui efface les péchés | The Pardoner |
+| 83 | الرَّؤُوفُ | Ar-Ra'ûf | Le Très Doux | The Most Kind |
+| 84 | مَالِكُ الْمُلْكِ | Mâlik al-Mulk | Le Maître de la royauté | Owner of Sovereignty |
+| 85 | ذُو الْجَلَالِ وَالْإِكْرَامِ | Dhû al-Jalâli wa al-Ikrâm | Le Détenteur de la majesté et de la générosité | Lord of Majesty and Generosity |
+| 86 | الْمُقْسِطُ | Al-Muqsit | L'Équitable | The Equitable |
+| 87 | الْجَامِعُ | Al-Jâmi' | Celui qui rassemble | The Gatherer |
+| 88 | الْغَنِيُّ | Al-Ghaniyy | Celui qui se suffit à Lui-même | The Self-Sufficient |
+| 89 | الْمُغْنِي | Al-Mughnî | Celui qui enrichit | The Enricher |
+| 90 | الْمَانِعُ | Al-Mâni' | Celui qui empêche | The Preventer |
+| 91 | الضَّارُّ | Ad-Dârr | Celui qui peut nuire | The Distresser |
+| 92 | النَّافِعُ | An-Nâfi' | Celui qui est utile | The Benefactor |
+| 93 | النُّورُ | An-Nûr | La Lumière | The Light |
+| 94 | الْهَادِي | Al-Hâdî | Le Guide | The Guide |
+| 95 | الْبَدِيعُ | Al-Badî' | Celui qui crée sans modèle | The Incomparable Originator |
+| 96 | الْبَاقِي | Al-Bâqî | Le Permanent | The Everlasting |
+| 97 | الْوَارِثُ | Al-Wârith | L'Héritier | The Inheritor |
+| 98 | الرَّشِيدُ | Ar-Rashîd | Celui qui guide avec sagesse | The Guide to the Right Path |
+| 99 | الصَّبُورُ | As-Sabûr | Le Patient | The Patient |
+
+- [ ] Validé
+- Remarque :
+
 ## Choix de classement
 
 Ces choix ne sont pas des textes mais engagent aussi le contenu :

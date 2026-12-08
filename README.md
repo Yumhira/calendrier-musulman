@@ -27,6 +27,8 @@ Pour chaque jour, le calendrier montre :
 - une courte explication de chaque événement, avec sa source (Boukhari, Muslim…) ;
 - un bouton pour noter son jeûne, et un bouton Partager qui envoie la date avec un lien direct vers ce jour.
 
+L'onglet **99 noms** présente les noms d'Allah (liste de Tirmidhi) avec leur translittération et leur sens, un nom du jour et une recherche.
+
 En haut de l'accueil, un geste suffit pour noter le jeûne du jour, et le calendrier annonce ce qui arrive le lendemain. Pendant le Ramadan, il suit les dix dernières nuits et les jeûnes notés. La veille du début du Ramadan, de l'Aïd al-Fitr et du mois du Hajj, la **nuit du doute** rappelle de guetter le croissant, et les grandes dates restent marquées « à confirmer » tant qu'aucune annonce n'est enregistrée. À la première ouverture, trois questions règlent la langue, l'annonce suivie et l'agenda.
 
 ## Suivre ses jeûnes
