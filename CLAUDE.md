@@ -122,7 +122,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 - Haytham et Diae écrivent en français, de façon informelle, et attendent qu'on fasse le travail directement, sans longue proposition préalable.
 - Ils préfèrent les explications courtes et concrètes. Réponds en français.
 - Messages de commit en français, à l'impératif ou au nominatif, qui décrivent le changement visible.
-- Pour un changement qui n'est pas trivial, travaille sur une branche et ouvre une pull request vers `main`, que Haytham relit. Une petite correction évidente peut aller directement sur `main`. `main` n'est pas protégée, parce que les workflows y poussent eux-mêmes.
+- **Ne pousse jamais directement sur `main`.** Avant tout commit, crée une branche distincte pour chaque changement (`git switch -c nom-du-changement`), une branche par sujet, puis ouvre une pull request vers `main`, que Haytham relit et fusionne. Cette règle vaut aussi pour les petites corrections. `main` n'est pas protégée techniquement, parce que les workflows y poussent eux-mêmes : c'est donc à chacun de respecter la règle.
 - Ne fais pas de push forcé sur `main`. Le workflow `agenda.yml` peut avoir ajouté un commit de `.ics` entre-temps : fais `git pull --rebase` avant de pousser.
 
 ## Pistes envisagées, non faites
