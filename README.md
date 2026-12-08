@@ -98,6 +98,8 @@ Google Agenda relit les abonnements de lui-même, parfois avec plusieurs heures 
 
 ## Relecture des textes religieux
 
+Les hadiths cités sont vérifiés automatiquement avec l'API [Bayan](https://bayan.alwa7i.com) : [`docs/verification-sources.md`](docs/verification-sources.md) donne pour chacun le numéro, le lien vers le texte et le jugement disponible.
+
 Toutes les explications, dans les trois langues, sont rassemblées dans [`docs/relecture-textes.md`](docs/relecture-textes.md), avec ce qu'il faut vérifier pour chacune. Si tu as la formation pour le faire (imam, enseignant, étudiant en sciences islamiques), ta relecture est la contribution la plus utile au projet.
 
 ## Contribuer
