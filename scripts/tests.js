@@ -42,6 +42,15 @@ for (const [code, L] of Object.entries(CM.LANGUES)) {
   assert.ok(E.some(x => x.id === "arafa" && x.t && x.desc), code + " : Arafat traduit");
 }
 
+// Les listes « À faire » ont la même structure dans chaque langue (mêmes lignes, intertitres aux mêmes places)
+for (const code of Object.keys(CM.LANGUES)) {
+  for (const [id, liste] of Object.entries(CM.LANGUES.fr.faire)) {
+    const autre = CM.LANGUES[code].faire[id];
+    assert.ok(autre && autre.length === liste.length, code + " : « À faire » de " + id + " complet");
+    liste.forEach((f, i) => assert.strictEqual(f.startsWith("§ "), autre[i].startsWith("§ "), code + " : intertitre " + id + "[" + i + "]"));
+  }
+}
+
 // Chaque pays d'annonce a un nom dans chaque langue et des annonces bien formées
 for (const [pays, liste] of Object.entries(ANNONCES)) {
   for (const L of Object.values(CM.LANGUES)) assert.ok(L.sources[pays], "nom du pays " + pays);

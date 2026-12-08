@@ -36,7 +36,7 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 | `js/calendrier.js` | Le moteur, en module UMD (navigateur et Node). `CM.creer({adj, ajustements, langue})` renvoie `{hij, evs, groups, ics, adj, T}`. |
 | `js/langues.js` | Tous les textes en fr, en et ar : `mois`, `notes`, `cats`, `ev` (titres), `court`, `desc` (explications), `faire` (listes « À faire »), `sources`, `ui`. |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie`, `tunisie`). Toutes les listes sont vides pour l'instant. |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v11`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v12`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA. `short_name` vaut « Calendrier musulman ». |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
 | `scripts/generer-ics.js` | Régénère les 17 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
@@ -106,7 +106,9 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 
 - Chaque affirmation cite sa source (Boukhari, Muslim, Tirmidhi, Nasa'i, sourate). Choisis l'avis le plus répandu et reste neutre sur les sujets qui divisent.
 - Pour les événements marqués `disc`, écris d'abord qu'aucun acte n'est prescrit pour cette date, puis propose seulement des actes valables toute l'année.
-- Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion de Diae : une courte explication du jour, puis les étapes, par exemple pour le jour de l'Aïd. Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
+- Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion de Diae, puis approfondies : chaque action est détaillée et sourcée (environ 130 lignes pour 20 événements). Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
+- **Intertitres.** Dans une liste, une ligne qui commence par `§ ` est un intertitre qui découpe la journée (« § Le matin », « § La prière », « § Le sacrifice »…). L'interface l'affiche en sous-titre (`listeFaire()` dans `index.html`), l'agenda en ligne seule sans puce. Les intertitres doivent être aux mêmes places dans les trois langues : `scripts/tests.js` le vérifie.
+- En français, mets une espace insécable avant `:`, `;`, `»` et après `«` dans ces textes, pour éviter qu'un signe se retrouve seul en début de ligne.
 - **Ces textes n'ont pas encore été validés par une personne de savoir.** Après chaque modification de `js/langues.js`, relance `node scripts/relecture.js` pour mettre à jour `docs/relecture-textes.md`.
 - Les trois langues doivent dire la même chose. Toute nouvelle clé se met dans `fr`, `en` et `ar`, et le français fait foi.
 

@@ -30,21 +30,54 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Formuler l'intention de jeûner chaque nuit  
-   Make the intention to fast each night  
-   تبييت نية الصيام كل ليلة
-2. Prendre le sahour avant l'aube, même léger  
-   Eat suhur before dawn, even something light  
-   تناول السحور قبل الفجر ولو بشيء يسير
-3. Rompre le jeûne dès le coucher du soleil, avec des dattes ou de l'eau  
-   Break the fast right at sunset, with dates or water  
-   تعجيل الفطر عند الغروب على تمر أو ماء
-4. Prier les tarawih et lire le Coran  
-   Pray tarawih and read the Quran  
-   صلاة التراويح وقراءة القرآن
-5. Multiplier les aumônes et les invocations  
-   Give more charity and make more supplication  
-   الإكثار من الصدقة والدعاء
+
+*Avant le mois* / *Before the month* / *قبل الشهر*
+
+1. Rattraper les jours du Ramadan précédent encore dus  
+   Make up any days still owed from last Ramadan  
+   قضاء ما بقي من أيام رمضان الماضي
+2. Revoir les règles du jeûne : ce qui l'annule, qui en est dispensé (malade, voyageur, femme enceinte ou qui allaite, personne âgée)  
+   Review the rules of fasting: what breaks it, who is exempt (the sick, travellers, pregnant or nursing women, the elderly)  
+   مراجعة أحكام الصيام: مفسداته ومن يرخص له في الفطر (المريض والمسافر والحامل والمرضع والكبير)
+
+*Chaque jour* / *Every day* / *كل يوم*
+
+3. Avoir l'intention de jeûner avant l'aube : elle est dans le cœur, aucune formule n'est à prononcer  
+   Intend to fast before dawn: the intention is in the heart, no formula needs to be said  
+   نية الصيام قبل الفجر، ومحلها القلب ولا يلزم التلفظ بها
+4. Prendre le sahour, même une gorgée d'eau, et le retarder jusqu'avant l'aube : « Prenez le sahour, il contient une bénédiction » (Boukhari, Muslim)  
+   Eat suhur, even a sip of water, and delay it until just before dawn: "Eat suhur, for in it there is blessing" (Bukhari, Muslim)  
+   تناول السحور ولو بجرعة ماء وتأخيره إلى ما قبل الفجر: «تسحروا فإن في السحور بركة» (البخاري ومسلم)
+5. Préserver son jeûne du mensonge, de la médisance, des disputes et des paroles grossières (Boukhari)  
+   Guard your fast from lying, backbiting, quarrels and foul language (Bukhari)  
+   حفظ الصيام من الكذب والغيبة والخصام والفحش (البخاري)
+6. Rompre dès le coucher du soleil, avec des dattes fraîches, sinon sèches, sinon de l'eau (Abou Dawoud, Tirmidhi)  
+   Break the fast right at sunset, with fresh dates, otherwise dried dates, otherwise water (Abu Dawud, Tirmidhi)  
+   تعجيل الفطر عند الغروب على رطبات، فإن لم تكن فتمرات، فإن لم تكن فماء (أبو داود والترمذي)
+7. En rompant, dire : « Dhahaba dh-dhama'ou wabtallati l-'ourouq wa thabata l-ajrou in cha Allah » (Abou Dawoud)  
+   When breaking it, say: "Dhahaba dh-dhama'u wabtallati l-'uruq wa thabata l-ajru in sha Allah" (Abu Dawud)  
+   قول عند الفطر: «ذهب الظمأ وابتلت العروق وثبت الأجر إن شاء الله» (أبو داود)
+8. Offrir à manger à un jeûneur : on reçoit la même récompense que lui (Tirmidhi)  
+   Feed someone who is fasting: you get the same reward as they do (Tirmidhi)  
+   تفطير صائم، فله مثل أجره (الترمذي)
+
+*Chaque nuit* / *Every night* / *كل ليلة*
+
+9. Prier les tarawih, à la mosquée ou chez soi : qui prie les nuits de Ramadan avec foi et espérance voit ses péchés passés pardonnés (Boukhari, Muslim)  
+   Pray tarawih, at the mosque or at home: whoever prays the nights of Ramadan with faith and hope of reward has their past sins forgiven (Bukhari, Muslim)  
+   صلاة التراويح في المسجد أو في البيت: من قام رمضان إيمانًا واحتسابًا غفر له ما تقدم من ذنبه (البخاري ومسلم)
+10. Lire le Coran chaque jour, et viser à le terminer au moins une fois dans le mois  
+   Read the Quran every day, and aim to finish it at least once during the month  
+   قراءة القرآن كل يوم والحرص على ختمه مرة على الأقل في الشهر
+
+*Tout le mois* / *All month* / *طوال الشهر*
+
+11. Multiplier les aumônes : le Prophète ﷺ n'était jamais aussi généreux qu'en Ramadan (Boukhari)  
+   Give more charity: the Prophet ﷺ was never more generous than in Ramadan (Bukhari)  
+   الإكثار من الصدقة، فقد كان النبي ﷺ أجود ما يكون في رمضان (البخاري)
+12. Multiplier les invocations : celle du jeûneur n'est pas rejetée (Tirmidhi)  
+   Make more supplication: the supplication of a fasting person is not rejected (Tirmidhi)  
+   الإكثار من الدعاء، فدعوة الصائم لا ترد (الترمذي)
 
 - [ ] Validé
 - Remarque :
@@ -61,18 +94,21 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Redoubler d'efforts dans la prière de nuit  
-   Strive harder in night prayer  
-   الاجتهاد في قيام الليل
-2. Faire l'i'tikaf à la mosquée si possible  
-   Make i'tikaf in the mosque if you can  
-   الاعتكاف في المسجد لمن استطاع
-3. Réveiller sa famille pour prier  
-   Wake your family to pray  
-   إيقاظ الأهل للصلاة
-4. Préparer la zakat al-fitr  
-   Get Zakat al-Fitr ready  
-   تجهيز زكاة الفطر
+1. Redoubler d'efforts : le Prophète ﷺ veillait ces nuits, réveillait sa famille et se consacrait à l'adoration (Boukhari, Muslim)  
+   Strive harder: the Prophet ﷺ stayed up these nights, woke his family and devoted himself to worship (Bukhari, Muslim)  
+   الاجتهاد في العبادة: كان النبي ﷺ يحيي الليل ويوقظ أهله ويشد المئزر (البخاري ومسلم)
+2. Faire l'i'tikaf à la mosquée, les dix jours si possible, sinon une nuit ou quelques heures  
+   Make i'tikaf in the mosque, all ten days if you can, otherwise one night or a few hours  
+   الاعتكاف في المسجد العشر كلها لمن استطاع، وإلا فليلة أو بعض ساعات
+3. Chercher Laylat al-Qadr dans les nuits impaires : 21, 23, 25, 27 et 29 (Boukhari)  
+   Seek Laylat al-Qadr in the odd nights: the 21st, 23rd, 25th, 27th and 29th (Bukhari)  
+   تحري ليلة القدر في الليالي الوتر: الحادية والعشرين والثالثة والعشرين والخامسة والعشرين والسابعة والعشرين والتاسعة والعشرين (البخاري)
+4. Chaque nuit commence au coucher du soleil de la veille : la 21e nuit commence le soir du 20  
+   Each night begins at sunset the evening before: the 21st night begins on the evening of the 20th  
+   تبدأ كل ليلة بغروب شمس اليوم الذي قبلها، فليلة الحادي والعشرين تبدأ مساء العشرين
+5. Préparer la zakat al-fitr pour la verser à temps (voir Aïd al-Fitr)  
+   Get Zakat al-Fitr ready so you can pay it on time (see Eid al-Fitr)  
+   تجهيز زكاة الفطر لإخراجها في وقتها (انظر عيد الفطر)
 
 - [ ] Validé
 - Remarque :
@@ -89,15 +125,24 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Prier la nuit avec foi et espoir de la récompense  
-   Pray at night with faith and hope of reward  
-   قيام الليل إيمانًا واحتسابًا
-2. Répéter : « Allahoumma innaka 'afouwwoun touhibbou l-'afwa fa'fou 'anni » (Tirmidhi)  
-   Repeat: "Allahumma innaka 'afuwwun tuhibbu l-'afwa fa'fu 'anni" (Tirmidhi)  
-   الإكثار من: «اللهم إنك عفو تحب العفو فاعف عني» (الترمذي)
-3. Lire le Coran, faire du dhikr et des invocations  
-   Read the Quran, make dhikr and supplication  
-   قراءة القرآن والذكر والدعاء
+1. Commencer dès le maghrib : la nuit précède la journée  
+   Start from maghrib: the night comes before the day  
+   البدء من المغرب، فالليل يسبق النهار
+2. Prier la nuit avec foi et espérance : les péchés passés sont pardonnés (Boukhari, Muslim)  
+   Pray at night with faith and hope of reward: past sins are forgiven (Bukhari, Muslim)  
+   قيام الليل إيمانًا واحتسابًا، فيغفر ما تقدم من الذنوب (البخاري ومسلم)
+3. Répéter l'invocation enseignée à Aïcha : « Allahoumma innaka 'afouwwoun touhibbou l-'afwa fa'fou 'anni » (Tirmidhi)  
+   Repeat the supplication taught to Aisha: "Allahumma innaka 'afuwwun tuhibbu l-'afwa fa'fu 'anni" (Tirmidhi)  
+   الإكثار من الدعاء الذي علمه النبي ﷺ لعائشة: «اللهم إنك عفو تحب العفو فاعف عني» (الترمذي)
+4. Lire le Coran, faire du dhikr et demander pardon (istighfar)  
+   Read the Quran, make dhikr and ask forgiveness (istighfar)  
+   قراءة القرآن والذكر والاستغفار
+5. Faire une aumône, même petite  
+   Give some charity, even a little  
+   التصدق ولو بالقليل
+6. Ne pas tout miser sur une seule nuit : la date exacte n'est pas connue  
+   Do not count on a single night: the exact date is not known  
+   عدم الاقتصار على ليلة واحدة، فتاريخها غير معلوم على وجه اليقين
 
 - [ ] Validé
 - Remarque :
@@ -114,12 +159,15 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Lire le récit de la bataille dans la sourate al-Anfal  
+1. Aucun acte n'est prescrit pour cette date  
+   No act is prescribed for this date  
+   لا عبادة مخصوصة بهذا التاريخ
+2. Lire le récit de la bataille dans la sourate al-Anfal  
    Read the account of the battle in Surah al-Anfal  
    قراءة خبر الغزوة في سورة الأنفال
-2. Méditer la confiance en Allah des premiers musulmans  
-   Reflect on the early Muslims' trust in Allah  
-   التأمل في توكل المسلمين الأوائل على الله
+3. Méditer la confiance en Allah des premiers musulmans, peu nombreux face à une armée trois fois plus grande  
+   Reflect on the trust in Allah of the early Muslims, few in number against an army three times larger  
+   التأمل في توكل المسلمين الأوائل على الله مع قلة عددهم أمام جيش يفوقهم ثلاث مرات
 
 - [ ] Validé
 - Remarque :
@@ -136,27 +184,54 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Verser la zakat al-fitr avant la prière  
-   Pay Zakat al-Fitr before the prayer  
-   إخراج زكاة الفطر قبل الصلاة
-2. Faire le ghousl et mettre ses plus beaux habits  
-   Take a ghusl and wear your best clothes  
-   الاغتسال ولبس أحسن الثياب
-3. Manger quelques dattes, en nombre impair, avant de sortir  
-   Eat a few dates, an odd number, before going out  
-   أكل تمرات وترًا قبل الخروج
-4. Répéter le takbir en allant à la prière  
-   Say the takbir on the way to the prayer  
-   التكبير في الطريق إلى المصلى
-5. Assister à la prière de l'Aïd et au sermon  
-   Attend the Eid prayer and the sermon  
-   حضور صلاة العيد والخطبة
-6. Rentrer par un autre chemin  
-   Come back by a different route  
-   الرجوع من طريق آخر
-7. Rendre visite à ses proches : « Taqabbala Allahou minna wa minkoum »  
-   Visit family: "Taqabbal Allahu minna wa minkum"  
-   زيارة الأقارب: «تقبل الله منا ومنكم»
+
+*Avant l'Aïd* / *Before Eid* / *قبل العيد*
+
+1. Verser la zakat al-fitr pour chaque personne du foyer, enfants compris : un sa' (environ 2,5 à 3 kg) de nourriture de base comme le blé, le riz ou les dattes (Boukhari, Muslim)  
+   Pay Zakat al-Fitr for each person in the household, children included: one sa' (about 2.5 to 3 kg) of staple food such as wheat, rice or dates (Bukhari, Muslim)  
+   إخراج زكاة الفطر عن كل فرد من الأسرة ولو كان صغيرًا: صاع (نحو 2.5 إلى 3 كيلوغرامات) من غالب قوت البلد كالقمح أو الأرز أو التمر (البخاري ومسلم)
+2. Beaucoup de mosquées en fixent un équivalent en argent, selon l'avis hanafite  
+   Many mosques set a cash equivalent, following the Hanafi view  
+   تحدد مساجد كثيرة قيمتها نقدًا على مذهب الحنفية
+3. La verser au plus tard avant la prière de l'Aïd ; il est permis de la donner un ou deux jours avant (Boukhari)  
+   Pay it before the Eid prayer at the latest; giving it one or two days early is allowed (Bukhari)  
+   إخراجها قبل صلاة العيد على الأكثر، ويجوز تقديمها بيوم أو يومين (البخاري)
+4. Commencer le takbir dès l'annonce de l'Aïd, au coucher du soleil, et le poursuivre jusqu'à la prière (sourate al-Baqara, 185)  
+   Start the takbir once Eid is announced, at sunset, and keep it up until the prayer (Surah al-Baqarah, 185)  
+   التكبير من غروب شمس ليلة العيد إلى الصلاة (سورة البقرة، 185)
+
+*Le matin* / *In the morning* / *في الصباح*
+
+5. Faire le ghousl, mettre ses plus beaux habits ; les hommes se parfument  
+   Take a ghusl and wear your best clothes; men wear perfume  
+   الاغتسال ولبس أحسن الثياب، ويتطيب الرجال
+6. Manger quelques dattes, en nombre impair, avant de sortir (Boukhari)  
+   Eat a few dates, an odd number, before going out (Bukhari)  
+   أكل تمرات وترًا قبل الخروج (البخاري)
+7. Répéter le takbir à voix haute en allant à la prière : « Allahou akbar, Allahou akbar, la ilaha illa Allah, wa Allahou akbar, Allahou akbar, wa lillahi l-hamd »  
+   Say the takbir aloud on the way to the prayer: "Allahu akbar, Allahu akbar, la ilaha illa Allah, wa Allahu akbar, Allahu akbar, wa lillahi l-hamd"  
+   الجهر بالتكبير في الطريق إلى المصلى: «الله أكبر، الله أكبر، لا إله إلا الله، والله أكبر، الله أكبر، ولله الحمد»
+
+*La prière* / *The prayer* / *الصلاة*
+
+8. Assister à la prière de l'Aïd, deux unités après le lever du soleil, puis écouter le sermon ; femmes et enfants y sont invités (Boukhari, Muslim)  
+   Attend the Eid prayer, two units after sunrise, then listen to the sermon; women and children are invited too (Bukhari, Muslim)  
+   حضور صلاة العيد، ركعتان بعد طلوع الشمس، ثم الاستماع إلى الخطبة، ويدعى إليها النساء والصبيان (البخاري ومسلم)
+9. Rentrer par un autre chemin qu'à l'aller (Boukhari)  
+   Come back by a different route from the one you took (Bukhari)  
+   الرجوع من طريق غير طريق الذهاب (البخاري)
+
+*Le reste de la journée* / *The rest of the day* / *بقية اليوم*
+
+10. Se souhaiter : « Taqabbala Allahou minna wa minkoum »  
+   Greet each other: "Taqabbal Allahu minna wa minkum"  
+   التهنئة بقول: «تقبل الله منا ومنكم»
+11. Rendre visite à ses parents et à ses proches, et renouer les liens rompus  
+   Visit your parents and relatives, and mend broken ties  
+   زيارة الوالدين والأقارب ووصل ما انقطع من الرحم
+12. Faire plaisir à sa famille et aux enfants ; ce jour-là, le jeûne est interdit  
+   Make your family and the children happy; fasting is forbidden on this day  
+   إدخال السرور على الأهل والأطفال، ويحرم الصيام في هذا اليوم
 
 - [ ] Validé
 - Remarque :
@@ -173,12 +248,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Rattraper si possible les jours manqués du Ramadan  
-   Make up missed Ramadan days first if you can  
-   قضاء ما فات من رمضان أولًا إن أمكن
-2. Jeûner six jours avant la fin de Chawwal  
-   Fast six days before the end of Shawwal  
-   صيام ستة أيام قبل نهاية شوال
+1. Jeûner six jours de Chawwal : avec le Ramadan, c'est comme jeûner toute l'année (Muslim)  
+   Fast six days of Shawwal: together with Ramadan, it is like fasting the whole year (Muslim)  
+   صيام ستة أيام من شوال، فمن صام رمضان وأتبعه ستًا من شوال كان كصيام الدهر (مسلم)
+2. Commencer au plus tôt le 2 Chawwal, jamais le jour de l'Aïd  
+   Start on the 2nd of Shawwal at the earliest, never on Eid day  
+   البدء من الثاني من شوال على الأقل، ولا يصام يوم العيد
+3. Les jours peuvent se suivre ou être séparés, jusqu'à la fin du mois  
+   The days can be in a row or spread out, until the end of the month  
+   يجوز صيامها متتابعة أو متفرقة إلى آخر الشهر
+4. Rattraper si possible d'abord les jours manqués du Ramadan, selon de nombreux savants  
+   If you can, make up missed Ramadan days first, according to many scholars  
+   قضاء ما فات من رمضان أولًا إن أمكن، على قول كثير من العلماء
 
 - [ ] Validé
 - Remarque :
@@ -195,18 +276,27 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner du 1er au 9 si possible  
-   Fast from the 1st to the 9th if you can  
-   صيام الأيام من الأول إلى التاسع لمن استطاع
-2. Répéter le takbir, le tahlil et le tahmid  
-   Say takbir, tahlil and tahmid often  
-   الإكثار من التكبير والتهليل والتحميد
-3. Pour qui sacrifie : ne plus couper cheveux ni ongles jusqu'au sacrifice (Muslim)  
-   If you are sacrificing: do not cut hair or nails until the sacrifice (Muslim)  
-   من أراد أن يضحي فلا يأخذ من شعره ولا أظفاره حتى يضحي (مسلم)
-4. Multiplier les bonnes œuvres et l'aumône  
-   Do more good deeds and give charity  
-   الإكثار من الأعمال الصالحة والصدقة
+1. Ce sont les meilleurs jours de l'année pour les bonnes œuvres (Boukhari)  
+   These are the best days of the year for good deeds (Bukhari)  
+   هي أفضل أيام السنة للعمل الصالح (البخاري)
+2. Jeûner du 1er au 9, ou ce que l'on peut, surtout le jour de Arafat  
+   Fast from the 1st to the 9th, or what you can, especially the day of Arafah  
+   صيام الأيام من الأول إلى التاسع أو ما تيسر منها، وخاصة يوم عرفة
+3. Répéter le takbir à tout moment, à la maison comme dehors : Ibn 'Omar et Abou Hourayra le faisaient au marché (Boukhari)  
+   Say the takbir at any time, at home and outside: Ibn 'Umar and Abu Hurayrah did so in the market (Bukhari)  
+   التكبير في كل وقت في البيت وخارجه، فقد كان ابن عمر وأبو هريرة يخرجان إلى السوق فيكبران (البخاري)
+4. Multiplier aussi le tahlil (la ilaha illa Allah), le tahmid (al-hamdou lillah) et le tasbih (soubhana Allah)  
+   Also say tahlil (la ilaha illa Allah), tahmid (al-hamdu lillah) and tasbih (subhan Allah) often  
+   الإكثار أيضًا من التهليل (لا إله إلا الله) والتحميد (الحمد لله) والتسبيح (سبحان الله)
+5. Pour qui va sacrifier : ne plus couper ses cheveux ni ses ongles dès le 1er, jusqu'au sacrifice (Muslim)  
+   If you are going to sacrifice: do not cut your hair or nails from the 1st until the sacrifice (Muslim)  
+   من أراد أن يضحي فلا يأخذ من شعره ولا أظفاره من أول الشهر حتى يضحي (مسلم)
+6. Réserver sa bête ou son sacrifice auprès d'une association de confiance  
+   Book your animal or your sacrifice with a trustworthy organisation  
+   حجز الأضحية أو توكيل جمعية موثوقة بها
+7. Multiplier l'aumône, la lecture du Coran et les visites aux proches  
+   Give more charity, read more Quran and visit your relatives  
+   الإكثار من الصدقة وقراءة القرآن وزيارة الأقارب
 
 - [ ] Validé
 - Remarque :
@@ -223,12 +313,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner si possible  
+1. Ce jour-là, les pèlerins partent pour Mina et commencent les rites du Hajj  
+   On this day the pilgrims leave for Mina and begin the rites of Hajj  
+   في هذا اليوم يتوجه الحجاج إلى منى ويبدؤون مناسك الحج
+2. Jeûner si possible  
    Fast if you can  
    الصيام لمن استطاع
-2. Continuer le takbir et le dhikr  
-   Keep up takbir and dhikr  
+3. Continuer le takbir et le dhikr  
+   Keep up the takbir and dhikr  
    المداومة على التكبير والذكر
+4. Se préparer pour le jour de Arafat : fixer ses invocations à l'avance  
+   Get ready for the day of Arafah: plan your supplications in advance  
+   الاستعداد ليوم عرفة بتحضير الأدعية مسبقًا
 
 - [ ] Validé
 - Remarque :
@@ -245,18 +341,24 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner, si l'on n'est pas pèlerin  
-   Fast, if you are not on pilgrimage  
-   الصيام لغير الحاج
-2. Invoquer Allah toute la journée, surtout l'après-midi  
-   Call on Allah all day, especially in the afternoon  
-   الدعاء طوال اليوم وخاصة بعد الظهر
-3. Répéter : « La ilaha illa Allah wahdahou la charika lah… » (Tirmidhi)  
-   Repeat: "La ilaha illa Allah wahdahu la sharika lah…" (Tirmidhi)  
-   الإكثار من: «لا إله إلا الله وحده لا شريك له…» (الترمذي)
-4. Dire le takbir après chaque prière, dès le fajr (selon de nombreux savants)  
-   Say takbir after each prayer, from fajr (according to many scholars)  
-   التكبير بعد كل صلاة من فجر هذا اليوم (عند كثير من العلماء)
+1. Jeûner, si l'on n'est pas pèlerin : ce jeûne expie les péchés de l'année passée et de l'année à venir (Muslim)  
+   Fast, if you are not on pilgrimage: it expiates the sins of the past year and the coming year (Muslim)  
+   الصيام لغير الحاج، فهو يكفر السنة الماضية والباقية (مسلم)
+2. Consacrer la journée à l'invocation, surtout de l'après-midi au maghrib : « La meilleure invocation est celle du jour de Arafat » (Tirmidhi)  
+   Devote the day to supplication, especially from the afternoon to maghrib: "The best supplication is that of the day of Arafah" (Tirmidhi)  
+   تخصيص اليوم للدعاء، وخاصة من بعد الظهر إلى المغرب: «خير الدعاء دعاء يوم عرفة» (الترمذي)
+3. Répéter : « La ilaha illa Allah wahdahou la charika lah, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)  
+   Repeat: "La ilaha illa Allah wahdahu la sharika lah, lahu l-mulku wa lahu l-hamdu wa huwa 'ala kulli shay'in qadir" (Tirmidhi)  
+   الإكثار من: «لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير» (الترمذي)
+4. Demander pardon : aucun jour Allah n'affranchit autant de gens du Feu (Muslim)  
+   Ask forgiveness: on no other day does Allah free so many people from the Fire (Muslim)  
+   الاستغفار، فما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة (مسلم)
+5. Commencer le takbir après chaque prière obligatoire, dès le fajr, jusqu'à l'asr du 13 : c'était la pratique de 'Ali et d'Ibn Mas'oud  
+   Start the takbir after each obligatory prayer, from fajr, until asr on the 13th: this was the practice of 'Ali and Ibn Mas'ud  
+   التكبير بعد كل صلاة مفروضة من فجر هذا اليوم إلى عصر اليوم الثالث عشر، وهو فعل علي وابن مسعود
+6. Préparer l'Aïd du lendemain : habits, sacrifice, visites  
+   Prepare for tomorrow's Eid: clothes, sacrifice, visits  
+   الاستعداد للعيد غدًا: الثياب والأضحية والزيارات
 
 - [ ] Validé
 - Remarque :
@@ -273,27 +375,54 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Faire le ghousl et mettre ses plus beaux habits  
-   Take a ghusl and wear your best clothes  
-   الاغتسال ولبس أحسن الثياب
-2. Ne rien manger avant la prière  
-   Eat nothing before the prayer  
-   عدم الأكل قبل الصلاة
-3. Répéter le takbir en allant à la prière  
-   Say the takbir on the way to the prayer  
-   التكبير في الطريق إلى المصلى
-4. Assister à la prière de l'Aïd et au sermon  
-   Attend the Eid prayer and the sermon  
-   حضور صلاة العيد والخطبة
-5. Égorger le sacrifice après la prière (possible jusqu'au 13)  
-   Slaughter the sacrifice after the prayer (possible until the 13th)  
-   ذبح الأضحية بعد الصلاة (ويجوز إلى اليوم الثالث عشر)
-6. Partager la viande : sa famille, ses proches, les pauvres  
-   Share the meat: your family, relatives, the poor  
-   توزيع اللحم على الأهل والأقارب والفقراء
-7. Rentrer par un autre chemin  
-   Come back by a different route  
-   الرجوع من طريق آخر
+
+*Le matin* / *In the morning* / *في الصباح*
+
+1. Faire le ghousl, mettre ses plus beaux habits ; les hommes se parfument  
+   Take a ghusl and wear your best clothes; men wear perfume  
+   الاغتسال ولبس أحسن الثياب، ويتطيب الرجال
+2. Ne rien manger avant la prière, pour manger de son sacrifice ensuite (Tirmidhi)  
+   Eat nothing before the prayer, so as to eat from your sacrifice afterwards (Tirmidhi)  
+   عدم الأكل قبل الصلاة ليأكل من أضحيته بعدها (الترمذي)
+3. Répéter le takbir à voix haute en allant à la prière  
+   Say the takbir aloud on the way to the prayer  
+   الجهر بالتكبير في الطريق إلى المصلى
+
+*La prière* / *The prayer* / *الصلاة*
+
+4. Assister à la prière de l'Aïd, deux unités après le lever du soleil, puis écouter le sermon (Boukhari, Muslim)  
+   Attend the Eid prayer, two units after sunrise, then listen to the sermon (Bukhari, Muslim)  
+   حضور صلاة العيد، ركعتان بعد طلوع الشمس، ثم الاستماع إلى الخطبة (البخاري ومسلم)
+5. Rentrer par un autre chemin qu'à l'aller (Boukhari)  
+   Come back by a different route from the one you took (Bukhari)  
+   الرجوع من طريق غير طريق الذهاب (البخاري)
+
+*Le sacrifice* / *The sacrifice* / *الأضحية*
+
+6. Égorger après la prière, jamais avant : une bête égorgée avant n'est pas un sacrifice (Boukhari, Muslim). C'est possible jusqu'au coucher du soleil du 13  
+   Slaughter after the prayer, never before: an animal slaughtered before is not a sacrifice (Bukhari, Muslim). It can be done until sunset on the 13th  
+   الذبح بعد الصلاة لا قبلها، فمن ذبح قبلها فليست أضحية (البخاري ومسلم)، ويجوز إلى غروب شمس اليوم الثالث عشر
+7. Choisir une bête saine, sans défaut visible : selon l'avis le plus répandu, un mouton d'au moins 6 mois, une chèvre d'un an, un bovin de 2 ans ou un chameau de 5 ans  
+   Choose a healthy animal with no visible defect: according to the most widespread view, a sheep of at least 6 months, a goat of one year, a cow of 2 years or a camel of 5 years  
+   اختيار بهيمة سليمة من العيوب الظاهرة، وعلى القول الأشهر: الضأن ستة أشهر، والمعز سنة، والبقر سنتان، والإبل خمس سنين
+8. Un bovin ou un chameau peut être partagé entre sept personnes (Muslim)  
+   A cow or a camel can be shared between seven people (Muslim)  
+   تجزئ البقرة والبدنة عن سبعة (مسلم)
+9. Égorger soi-même si possible, ou y assister, en disant « Bismillah, Allahou akbar » (Boukhari, Muslim) ; on peut aussi confier le sacrifice à une association de confiance  
+   Slaughter it yourself if you can, or be present, saying "Bismillah, Allahu akbar" (Bukhari, Muslim); you can also entrust the sacrifice to a trustworthy organisation  
+   الذبح بنفسه إن استطاع أو حضور الذبح مع قول «بسم الله، الله أكبر» (البخاري ومسلم)، ويجوز توكيل جمعية موثوقة
+10. Partager la viande : en manger, en offrir aux proches, en donner aux pauvres, souvent par tiers  
+   Share the meat: eat some, give some to relatives, give some to the poor, often in thirds  
+   توزيع اللحم: الأكل منه والإهداء للأقارب والتصدق على الفقراء، وغالبًا أثلاثًا
+11. Ne pas payer le boucher avec la viande ou la peau du sacrifice (Boukhari, Muslim)  
+   Do not pay the butcher with the meat or the skin of the sacrifice (Bukhari, Muslim)  
+   عدم إعطاء الجزار أجرته من لحم الأضحية أو جلدها (البخاري ومسلم)
+
+*Le reste de la journée* / *The rest of the day* / *بقية اليوم*
+
+12. Se souhaiter « Taqabbala Allahou minna wa minkoum » et rendre visite à ses proches ; ce jour-là, le jeûne est interdit  
+   Greet each other with "Taqabbal Allahu minna wa minkum" and visit your relatives; fasting is forbidden on this day  
+   التهنئة بقول «تقبل الله منا ومنكم» وزيارة الأقارب، ويحرم الصيام في هذا اليوم
 
 - [ ] Validé
 - Remarque :
@@ -310,15 +439,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Dire le takbir après chaque prière jusqu'à l'asr du 13  
-   Say takbir after each prayer until asr on the 13th  
-   التكبير بعد كل صلاة إلى عصر اليوم الثالث عشر
-2. Manger, boire et évoquer Allah  
-   Eat, drink and remember Allah  
-   الأكل والشرب وذكر الله
+1. Dire le takbir après chaque prière obligatoire, jusqu'à l'asr du 13  
+   Say the takbir after each obligatory prayer, until asr on the 13th  
+   التكبير بعد كل صلاة مفروضة إلى عصر اليوم الثالث عشر
+2. Ce sont des « jours où l'on mange, boit et évoque Allah » : le jeûne y est interdit (Muslim)  
+   These are "days of eating, drinking and remembering Allah": fasting is forbidden (Muslim)  
+   هي «أيام أكل وشرب وذكر لله»، فيحرم صيامها (مسلم)
 3. Le sacrifice reste possible jusqu'au coucher du soleil du 13  
    The sacrifice is still possible until sunset on the 13th  
    يجوز الذبح إلى غروب شمس اليوم الثالث عشر
+4. Continuer à partager la viande et à recevoir ses proches  
+   Keep sharing the meat and welcoming your relatives  
+   مواصلة توزيع اللحم واستقبال الأقارب
 
 - [ ] Validé
 - Remarque :
@@ -335,12 +467,21 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Faire le bilan de l'année écoulée et prendre de bonnes résolutions  
+1. Aucune prière ni célébration particulière n'est prescrite pour ce jour  
+   No special prayer or celebration is prescribed for this day  
+   لا صلاة ولا احتفال مخصوص بهذا اليوم
+2. Faire le bilan de l'année écoulée et prendre de bonnes résolutions  
    Look back on the past year and make good resolutions  
    محاسبة النفس على العام الماضي والعزم على الخير
-2. Prévoir de jeûner pendant Mouharram, surtout le 9 et le 10  
-   Plan to fast in Muharram, especially the 9th and 10th  
-   التخطيط لصيام المحرم وخاصة التاسع والعاشر
+3. Mouharram est l'un des quatre mois sacrés : y éviter encore plus les péchés et l'injustice (sourate at-Tawba, 36)  
+   Muharram is one of the four sacred months: avoid sin and injustice all the more (Surah at-Tawbah, 36)  
+   المحرم من الأشهر الحرم الأربعة، فيتأكد فيه اجتناب المعاصي والظلم (سورة التوبة، 36)
+4. Jeûner pendant Mouharram : c'est le meilleur mois pour jeûner après le Ramadan (Muslim)  
+   Fast during Muharram: it is the best month for fasting after Ramadan (Muslim)  
+   الصيام في المحرم، فهو أفضل الصيام بعد رمضان (مسلم)
+5. Prévoir le jeûne de Tassou'a et d'Achoura, les 9 et 10  
+   Plan to fast Tasu'a and Ashura, the 9th and 10th  
+   التخطيط لصيام تاسوعاء وعاشوراء، التاسع والعاشر
 
 - [ ] Validé
 - Remarque :
@@ -357,9 +498,12 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner le 9, en plus du 10  
-   Fast the 9th as well as the 10th  
-   صيام التاسع مع العاشر
+1. Jeûner le 9 en plus du 10, comme le Prophète ﷺ en avait l'intention (Muslim)  
+   Fast the 9th as well as the 10th, as the Prophet ﷺ intended to (Muslim)  
+   صيام التاسع مع العاشر كما عزم النبي ﷺ على ذلك (مسلم)
+2. C'est pour se distinguer de ceux qui ne jeûnaient que le 10  
+   This sets it apart from those who fasted only the 10th  
+   وذلك لمخالفة من كانوا يصومون العاشر وحده
 
 - [ ] Validé
 - Remarque :
@@ -376,12 +520,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner ce jour, avec le 9 (ou le 11)  
-   Fast this day, with the 9th (or the 11th)  
-   صيام هذا اليوم مع التاسع (أو الحادي عشر)
-2. Se rappeler comment Allah a sauvé Moïse et les siens  
-   Remember how Allah saved Moses and his people  
-   تذكر نجاة موسى وقومه
+1. Jeûner ce jour : il expie les péchés de l'année passée (Muslim)  
+   Fast this day: it expiates the sins of the past year (Muslim)  
+   صيام هذا اليوم، فهو يكفر السنة الماضية (مسلم)
+2. Le jumeler avec le 9 (Muslim), ou à défaut avec le 11  
+   Pair it with the 9th (Muslim), or failing that with the 11th  
+   ضم التاسع إليه (مسلم)، أو الحادي عشر إن لم يتيسر
+3. Se rappeler que Moïse le jeûnait par gratitude, après qu'Allah l'a sauvé de Pharaon (Boukhari, Muslim)  
+   Remember that Moses fasted it out of gratitude, after Allah saved him from Pharaoh (Bukhari, Muslim)  
+   تذكر أن موسى صامه شكرًا لله بعد أن نجاه من فرعون (البخاري ومسلم)
+4. Aucun autre rite n'est établi pour ce jour  
+   No other rite is established for this day  
+   لم تثبت عبادة أخرى مخصوصة بهذا اليوم
 
 - [ ] Validé
 - Remarque :
@@ -398,12 +548,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner les 13, 14 et 15 du mois  
-   Fast the 13th, 14th and 15th of the month  
-   صيام الثالث عشر والرابع عشر والخامس عشر
-2. Sinon, jeûner trois autres jours du mois  
-   Otherwise, fast any three days of the month  
-   أو صيام ثلاثة أيام أخرى من الشهر
+1. Jeûner les 13, 14 et 15 du mois lunaire (Tirmidhi, Nasa'i)  
+   Fast the 13th, 14th and 15th of the lunar month (Tirmidhi, Nasa'i)  
+   صيام الثالث عشر والرابع عشر والخامس عشر من الشهر القمري (الترمذي والنسائي)
+2. Trois jours par mois valent un jeûne de toute l'année, chaque bonne action valant dix (Boukhari, Muslim)  
+   Three days a month equal a whole year of fasting, each good deed counting ten (Bukhari, Muslim)  
+   صيام ثلاثة أيام من كل شهر كصيام الدهر، فالحسنة بعشر أمثالها (البخاري ومسلم)
+3. Si ces jours ne conviennent pas, jeûner trois autres jours du mois  
+   If those days do not suit you, fast any three other days of the month  
+   إن لم تتيسر هذه الأيام فثلاثة أيام أخرى من الشهر
+4. En Dhou al-hijja, le 13 est un jour de Tachriq où l'on ne jeûne pas : commencer le 14  
+   In Dhu al-Hijjah, the 13th is a day of Tashriq with no fasting: start on the 14th  
+   في ذي الحجة يوم الثالث عشر من أيام التشريق فلا يصام، فيبدأ من الرابع عشر
 
 - [ ] Validé
 - Remarque :
@@ -420,12 +576,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Jeûner ce jour si possible  
-   Fast this day if you can  
-   الصيام لمن استطاع
-2. Faire le bilan de ses actes, présentés à Allah ce jour-là  
-   Review your deeds, presented to Allah on this day  
-   محاسبة النفس فالأعمال تعرض على الله في هذا اليوم
+1. Jeûner le lundi et le jeudi, comme le Prophète ﷺ (Tirmidhi, Nasa'i)  
+   Fast on Mondays and Thursdays, as the Prophet ﷺ did (Tirmidhi, Nasa'i)  
+   صيام الاثنين والخميس اقتداء بالنبي ﷺ (الترمذي والنسائي)
+2. Les actes sont présentés à Allah ces jours-là, et il aimait que les siens le soient pendant qu'il jeûnait (Tirmidhi)  
+   Deeds are presented to Allah on these days, and he liked his to be presented while he was fasting (Tirmidhi)  
+   تعرض الأعمال على الله في هذين اليومين، وكان يحب أن يعرض عمله وهو صائم (الترمذي)
+3. Le lundi est aussi le jour de sa naissance et du début de la révélation (Muslim)  
+   Monday is also the day he was born and the day revelation began (Muslim)  
+   والاثنين يوم ولادته ويوم بدء الوحي (مسلم)
+4. Pour ce jeûne surérogatoire, l'intention peut être prise dans la matinée si l'on n'a rien mangé depuis l'aube (Muslim)  
+   For this voluntary fast, the intention can be made in the morning if you have eaten nothing since dawn (Muslim)  
+   في صيام التطوع تجوز النية في أثناء النهار لمن لم يأكل شيئًا منذ الفجر (مسلم)
 
 - [ ] Validé
 - Remarque :
@@ -442,21 +604,33 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Faire le ghousl, se parfumer, mettre de beaux habits  
-   Take a ghusl, wear perfume and nice clothes  
-   الاغتسال والتطيب ولبس الثياب الحسنة
-2. Arriver tôt à la mosquée  
-   Go early to the mosque  
-   التبكير إلى المسجد
-3. Lire la sourate al-Kahf  
-   Read Surah al-Kahf  
-   قراءة سورة الكهف
-4. Multiplier les salutations sur le Prophète ﷺ  
-   Send many blessings on the Prophet ﷺ  
-   الإكثار من الصلاة على النبي ﷺ
-5. Invoquer dans la dernière heure avant le maghrib  
-   Make supplication in the last hour before maghrib  
-   الدعاء في آخر ساعة قبل المغرب
+
+*Avant la prière* / *Before the prayer* / *قبل الصلاة*
+
+1. Faire le ghousl, se parfumer, se brosser les dents (siwak) et mettre de beaux habits (Boukhari)  
+   Take a ghusl, wear perfume, brush your teeth (siwak) and wear nice clothes (Bukhari)  
+   الاغتسال والتطيب والتسوك ولبس الثياب الحسنة (البخاري)
+2. Arriver tôt à la mosquée : plus on arrive tôt, plus la récompense est grande (Boukhari, Muslim)  
+   Go early to the mosque: the earlier you arrive, the greater the reward (Bukhari, Muslim)  
+   التبكير إلى المسجد، فكلما بكر كان أعظم لأجره (البخاري ومسلم)
+3. Prier ce que l'on peut en arrivant, puis écouter le sermon en silence (Boukhari)  
+   Pray what you can when you arrive, then listen to the sermon in silence (Bukhari)  
+   الصلاة ما تيسر عند الوصول ثم الإنصات للخطبة (البخاري)
+4. La prière du vendredi est obligatoire pour les hommes, sauf excuse valable  
+   The Friday prayer is obligatory for men, unless they have a valid excuse  
+   صلاة الجمعة واجبة على الرجال إلا لعذر
+
+*Toute la journée* / *All day* / *طوال اليوم*
+
+5. Lire la sourate al-Kahf (al-Hakim, al-Bayhaqi)  
+   Read Surah al-Kahf (al-Hakim, al-Bayhaqi)  
+   قراءة سورة الكهف (الحاكم والبيهقي)
+6. Multiplier les salutations sur le Prophète ﷺ (Abou Dawoud)  
+   Send many blessings on the Prophet ﷺ (Abu Dawud)  
+   الإكثار من الصلاة على النبي ﷺ (أبو داود)
+7. Chercher l'heure où l'invocation est exaucée, surtout la dernière heure avant le maghrib (Abou Dawoud)  
+   Seek the hour when supplication is answered, especially the last hour before maghrib (Abu Dawud)  
+   تحري ساعة الإجابة، وخاصة آخر ساعة قبل المغرب (أبو داود)
 
 - [ ] Validé
 - Remarque :
@@ -473,15 +647,18 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Aucun acte prescrit pour cette date ; sa célébration fait débat  
-   No act is prescribed for this date; celebrating it is debated  
-   لا عبادة مخصوصة بهذا التاريخ، والاحتفال به محل خلاف
-2. Apprendre la vie du Prophète ﷺ et suivre sa sounna  
-   Learn the life of the Prophet ﷺ and follow his sunnah  
-   تعلم سيرة النبي ﷺ واتباع سنته
+1. Aucun acte n'est prescrit pour cette date ; sa célébration fait débat entre savants  
+   No act is prescribed for this date; scholars debate whether to celebrate it  
+   لا عبادة مخصوصة بهذا التاريخ، والاحتفال به محل خلاف بين العلماء
+2. Apprendre la vie du Prophète ﷺ (la sîra) et suivre sa sounna au quotidien  
+   Learn the life of the Prophet ﷺ (the sirah) and follow his sunnah day to day  
+   تعلم سيرة النبي ﷺ واتباع سنته في الحياة اليومية
 3. Multiplier les salutations sur lui ﷺ  
    Send many blessings on him ﷺ  
    الإكثار من الصلاة عليه ﷺ
+4. Jeûner le lundi : interrogé sur ce jeûne, il a répondu « C'est le jour où je suis né » (Muslim)  
+   Fast on Monday: asked about that fast, he said "It is the day I was born" (Muslim)  
+   صيام الاثنين، فقد سئل عن صومه فقال: «ذاك يوم ولدت فيه» (مسلم)
 
 - [ ] Validé
 - Remarque :
@@ -498,15 +675,15 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **À faire :**
 
-1. Aucun acte prescrit pour cette date  
+1. Aucun acte n'est prescrit pour cette date  
    No act is prescribed for this date  
    لا عبادة مخصوصة بهذا التاريخ
-2. Lire le début de la sourate al-Isra et la sourate an-Najm  
-   Read the start of Surah al-Isra and Surah an-Najm  
-   قراءة أول سورة الإسراء وسورة النجم
-3. Se rappeler que les cinq prières y ont été prescrites : soigner sa prière  
-   Remember the five prayers were prescribed that night: take care of your prayer  
-   تذكر أن الصلوات الخمس فرضت فيها والمحافظة عليها
+2. Lire le début de la sourate al-Isra et la sourate an-Najm, qui évoquent ce voyage  
+   Read the start of Surah al-Isra and Surah an-Najm, which mention this journey  
+   قراءة أول سورة الإسراء وسورة النجم اللتين تذكران هذه الرحلة
+3. Se rappeler que les cinq prières y ont été prescrites : les faire à l'heure et avec soin  
+   Remember the five prayers were prescribed during it: pray them on time and with care  
+   تذكر أن الصلوات الخمس فرضت فيها، وأداؤها في وقتها بإتقان
 4. Multiplier les salutations sur le Prophète ﷺ  
    Send many blessings on the Prophet ﷺ  
    الإكثار من الصلاة على النبي ﷺ
@@ -528,16 +705,19 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 1. Aucun acte particulier n'est établi de façon sûre pour cette nuit  
    No particular act is firmly established for this night  
-   لم يثبت عمل مخصوص لهذه الليلة بنص صحيح صريح
-2. Jeûner une partie de Cha'bane, comme le Prophète ﷺ (Boukhari)  
-   Fast part of Sha'ban, as the Prophet ﷺ did (Bukhari)  
-   صيام بعض شعبان كما كان يفعل النبي ﷺ (البخاري)
+   لم يثبت عمل مخصوص لهذه الليلة على وجه اليقين
+2. Jeûner une partie de Cha'bane, comme le Prophète ﷺ, qui jeûnait ce mois plus que tout autre en dehors du Ramadan (Boukhari)  
+   Fast part of Sha'ban, like the Prophet ﷺ, who fasted this month more than any other apart from Ramadan (Bukhari)  
+   صيام بعض شعبان اقتداء بالنبي ﷺ، فقد كان يصوم منه أكثر من غيره بعد رمضان (البخاري)
 3. Rattraper les jours de Ramadan manqués avant le prochain Ramadan  
    Make up missed Ramadan days before next Ramadan  
    قضاء ما فات من رمضان قبل رمضان القادم
 4. Se réconcilier avec ceux avec qui l'on est en froid  
    Make peace with anyone you have fallen out with  
    الصلح مع من بينك وبينه خصومة
+5. Comme chaque nuit, profiter du dernier tiers pour l'invocation et le pardon (Boukhari, Muslim)  
+   As on every night, use the last third for supplication and asking forgiveness (Bukhari, Muslim)  
+   اغتنام الثلث الأخير من الليل للدعاء والاستغفار كسائر الليالي (البخاري ومسلم)
 
 - [ ] Validé
 - Remarque :

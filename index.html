@@ -123,6 +123,7 @@ body[data-v=jour] #v-jour,body[data-v=mois] #v-mois,body[data-v=avenir] #v-aveni
 .faire{margin:0;padding-inline-start:20px;font-size:15px;line-height:1.55;color:var(--ink)}
 .faire li{margin:3px 0}
 .faire li::marker{color:var(--c)}
+.ev h5{margin:10px 0 2px;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--mut)}
 .ev.n{background:var(--soft)}
 .ev.n p{margin:0}
 .cd{margin-top:12px;width:100%;text-align:start;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--raise)}
@@ -473,7 +474,9 @@ function jour(){
  $("sb").textContent=fill(U.nieme,{n})+", "+sansPt(FD.format(add(d1,n-1)));
  suivi();
  const E=C.evs(sel,on);
- $("evs").innerHTML=E.length?E.map(x=>`<div class="ev" style="--c:var(--${x.cat})"><h3>${x.t}${x.disc?`<em>${U.divergence}</em>`:""}</h3><p>${x.desc}</p>${x.faire.length?`<h4>${U.aFaire}</h4><ul class="faire">${x.faire.map(f=>`<li>${f}</li>`).join("")}</ul>`:""}</div>`).join(""):`<div class="ev n"><p>${U.aucunJour}${T.notes[h.m]?" "+T.mois[h.m-1]+" : "+T.notes[h.m]+".":""}</p></div>`;
+// Liste « À faire » : une ligne qui commence par « § » est un intertitre (moment de la journée).
+function listeFaire(L){let h="",ouvert=false;for(const f of L){if(f.startsWith("§ ")){if(ouvert)h+="</ul>";h+=`<h5>${f.slice(2)}</h5><ul class="faire">`;ouvert=true}else{if(!ouvert){h+='<ul class="faire">';ouvert=true}h+=`<li>${f}</li>`}}return h+(ouvert?"</ul>":"")}
+ $("evs").innerHTML=E.length?E.map(x=>`<div class="ev" style="--c:var(--${x.cat})"><h3>${x.t}${x.disc?`<em>${U.divergence}</em>`:""}</h3><p>${x.desc}</p>${x.faire.length?`<h4>${U.aFaire}</h4>${listeFaire(x.faire)}`:""}</div>`).join(""):`<div class="ev n"><p>${U.aucunJour}${T.notes[h.m]?" "+T.mois[h.m-1]+" : "+T.notes[h.m]+".":""}</p></div>`;
  const g=aujourd?C.groups(T0,420,on).find(g=>g.x.major&&days(T0,g.start)>0):null;
  if(g){const k=days(T0,g.start);$("cd").hidden=false;$("cd").dataset.d=key(g.start);
   $("cd").innerHTML=`<div><b>${g.x.gt}</b><span>${cap(FJ.format(g.start))}</span></div><strong class="num">${k}<small>${k>1?U.jours:U.jour}</small></strong>`}
