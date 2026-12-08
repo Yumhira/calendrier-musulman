@@ -9,7 +9,8 @@
     "test": "node scripts/tests.js",
     "ics": "node scripts/generer-ics.js",
     "relecture": "node scripts/relecture.js",
-    "audit": "python3 scripts/audit.py"
+    "audit": "python3 scripts/audit.py",
+    "sources": "node scripts/verifier-sources.js"
   },
   "engines": {
     "node": ">=18"

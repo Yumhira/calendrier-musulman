@@ -43,6 +43,7 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 | `scripts/tests.js` | Tests du moteur (dates, événements, ICS). Doit afficher « Tous les tests passent. » |
 | `scripts/audit.py` | Audit visuel Playwright : textes coupés, éléments hors écran, erreurs JS. Il faut un serveur local sur le port 8765. |
 | `scripts/relecture.js` | Génère `docs/relecture-textes.md`, qui rassemble tous les textes religieux dans les trois langues pour une relecture par une personne de savoir. |
+| `scripts/verifier-sources.js`, `sources/hadiths.json` | Vérification des hadiths cités avec l'API [Bayan](https://bayan.alwa7i.com) (sans clé, 120 requêtes par minute). `hadiths.json` relie chaque affirmation à un livre et un numéro, avec des mots arabes attendus (`cle`) et, si plusieurs hadiths partagent le numéro, leur position (`seq`). Le script écrit `docs/verification-sources.md`. |
 | `scripts/rappel-annonce.js`, `scripts/appliquer-annonce.js` | Automatisation des annonces de début de mois (voir plus bas). |
 | `.github/workflows/` | `agenda.yml` régénère les `.ics` (à chaque push qui touche le moteur ou les textes, chaque mois, ou à la main). `rappel-annonce.yml` et `appliquer-annonce.yml` gèrent les annonces. |
 | `.github/ISSUE_TEMPLATE/annonce.yml` | Formulaire d'issue « Annonce d'un début de mois ». |
@@ -55,6 +56,7 @@ Ce fichier explique le projet à un agent (Claude ou autre) ou à un nouveau col
 node scripts/tests.js          # npm test
 node scripts/generer-ics.js    # npm run ics
 node scripts/relecture.js      # npm run relecture
+node scripts/verifier-sources.js # npm run sources (accès réseau requis)
 python3 -m http.server 8765 &  # puis :
 python3 scripts/audit.py       # npm run audit (Playwright requis)
 ```
@@ -109,6 +111,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 - Les listes « À faire » (`faire`) ont été ajoutées en décembre 2026, à la suggestion de Diae, puis approfondies : chaque action est détaillée et sourcée (environ 130 lignes pour 20 événements). Elles sont rangées par identifiant d'événement ou par clé de `desc`. L'événement `interdit` n'a pas de liste, pour ne pas répéter celle de l'Aïd.
 - **Intertitres.** Dans une liste, une ligne qui commence par `§ ` est un intertitre qui découpe la journée (« § Le matin », « § La prière », « § Le sacrifice »…). L'interface l'affiche en sous-titre (`listeFaire()` dans `index.html`), l'agenda en ligne seule sans puce. Les intertitres doivent être aux mêmes places dans les trois langues : `scripts/tests.js` le vérifie.
 - En français, mets une espace insécable avant `:`, `;`, `»` et après `«` dans ces textes, pour éviter qu'un signe se retrouve seul en début de ligne.
+- **Sources vérifiées avec Bayan (décembre 2026).** Les 59 références de hadiths citées ont été retrouvées à leur numéro (59 sur 59 conformes). Les jugements de Tirmidhi relevés montrent que trois hadiths utilisés sont classés « gharib » par lui : l'invocation du jour de Arafat (3585), ne rien manger avant la prière de l'Aïd al-Adha (542) et, en « hasan gharib », la rupture avec des dattes (696). D'autres savants les renforcent par d'autres chaînes, mais un relecteur doit trancher. Quatre sources ne sont pas dans Bayan (section « hors Bayan » du rapport). Quand tu ajoutes ou modifies une affirmation sourcée, ajoute sa référence dans `sources/hadiths.json` et relance `npm run sources`.
 - **Ces textes n'ont pas encore été validés par une personne de savoir.** Après chaque modification de `js/langues.js`, relance `node scripts/relecture.js` pour mettre à jour `docs/relecture-textes.md`.
 - Les trois langues doivent dire la même chose. Toute nouvelle clé se met dans `fr`, `en` et `ar`, et le français fait foi.
 

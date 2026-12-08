@@ -26,6 +26,7 @@ python3 -m http.server 8765      # puis ouvre http://localhost:8765
    npm test            # doit afficher « Tous les tests passent. »
    npm run ics         # régénère les agendas si le moteur ou les textes ont changé
    npm run relecture   # si tu as modifié un texte de js/langues.js
+   npm run sources     # si tu as ajouté ou changé un hadith cité (référence dans sources/hadiths.json)
    npm run audit       # si tu as touché l'interface (serveur local sur le port 8765)
    ```
 
