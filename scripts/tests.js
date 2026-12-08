@@ -21,6 +21,14 @@ assert.strictEqual(a("2027-02-08"), "30/8", "veille décalée = 30 Cha'bane");
 assert.strictEqual(a("2027-02-09"), "1/9", "Ramadan annoncé");
 assert.strictEqual(a("2027-03-10"), "1/10", "Aïd décalé");
 
+// Nuit du doute le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da ; grandes dates « à confirmer » sans annonce
+assert.ok(C.evs(CM.parse("2027-02-06")).some(x => x.id === "doute"), "nuit du doute le 29 Cha'bane 1448");
+assert.ok(C.evs(CM.parse("2027-02-08")).find(x => x.id === "ram").aConfirmer, "Ramadan à confirmer sans annonce");
+assert.ok(!A.evs(CM.parse("2027-02-09")).find(x => x.id === "ram").aConfirmer, "Ramadan confirmé par l'annonce");
+const rap = C.ics(CM.parse("2027-01-01"), 365, { rappel: true, stamp: new Date(2026, 0, 1) });
+assert.ok(/Nuit du doute[\s\S]*?TRIGGER:PT17H/.test(rap), "rappel de la nuit du doute à 17 h");
+assert.ok(/croissant/.test(rap), "mention « à confirmer » dans l'agenda");
+
 // Jeûne interdit : jamais de jeûne recommandé ni de jour « à jeûner » ce jour-là
 for (let i = 0; i < 800; i++) {
   const E = C.evs(CM.add(CM.parse("2026-12-01"), i));

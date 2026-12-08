@@ -15,7 +15,12 @@ APP.module({
 :root[dir=ltr] .ciel .ar{text-align:left}
 .ciel .auj{margin:14px 0 0;font-size:17px}
 .ciel .auj b{font-weight:600;color:var(--lune)}
-.ciel .ouvrir{margin-top:16px;background:var(--sur-nuit);color:var(--nuit)}
+.ciel .dem,.ciel .ramp{margin:8px 0 0;font-size:16px;color:var(--sur-nuit-doux)}
+.ciel .dem b,.ciel .ramp b{color:var(--sur-nuit);font-weight:500}
+.ciel .gestes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ciel .choix button{background:none;border-color:color-mix(in srgb,var(--sur-nuit) 40%,transparent);color:var(--sur-nuit)}
+.ciel .choix button[aria-pressed=true]{background:var(--lune);border-color:var(--lune);color:var(--nuit)}
+.ciel .ouvrir{background:var(--sur-nuit);color:var(--nuit)}
 .ciel .lune{width:clamp(84px,24vw,140px);aspect-ratio:1;grid-row:1/span 5;grid-column:2;align-self:start}
 .ciel .lune svg{width:100%;height:100%;display:block}
 .grad{grid-column:1/-1;margin-top:22px}
@@ -23,6 +28,7 @@ APP.module({
 .grad button{border:0;padding:0;height:18px;border-radius:2px;background:color-mix(in srgb,var(--sur-nuit) 28%,transparent)}
 .grad button.k{background:var(--c);height:26px}
 .grad button.x{background:repeating-linear-gradient(-45deg,var(--sur-nuit-doux) 0 2px,transparent 2px 4px);height:26px}
+.grad button.f{background:var(--sur-nuit);height:26px}
 .grad button.td{height:34px;background:var(--lune)}
 .grad .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--sur-nuit-doux);margin-top:8px}
 .grad{--c-ram:#8E9CFF;--c-fete:#FF7D99;--c-sun:#4FD1AE;--c-nuit:#F2C14E;--c-int:#C29BF0;--c-heb:#9EA3BE}
@@ -31,6 +37,7 @@ APP.module({
 .bientot .ligne b{font-size:19px;font-weight:600}
 .bientot .ligne b i{font-style:normal;color:var(--c)}
 .bientot .q svg{width:20px;height:20px}
+.conf{color:var(--doux)}
 /* Mois et colonne */
 .acc{margin-top:28px;display:grid;gap:36px}
 @media(min-width:1100px){.acc{grid-template-columns:minmax(0,1fr) 300px;align-items:start}}
@@ -44,7 +51,7 @@ APP.module({
 .notes b{color:var(--encre);font-weight:500}
 .dows,.mos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .dow{font-size:13px;color:var(--doux);text-align:center;padding-bottom:8px;white-space:nowrap;overflow:hidden}
-.c{position:relative;height:70px;border:0;border-top:1px solid var(--trait);background:none;padding:8px 2px 0;text-align:center;color:var(--encre);display:flex;flex-direction:column;align-items:center;gap:1px}
+.c{position:relative;height:80px;border:0;border-top:1px solid var(--trait);background:none;padding:8px 2px 0;text-align:center;color:var(--encre);display:flex;flex-direction:column;align-items:center;gap:1px}
 .c:hover{background:var(--voile)}
 .c .g{font-size:18px;font-weight:500;line-height:1;width:34px;height:34px;display:grid;place-items:center;border-radius:17px;position:relative}
 .c .hd{font-size:12px;color:var(--doux);line-height:1;white-space:nowrap}
@@ -52,30 +59,34 @@ APP.module({
 .c .hd .mn{display:none}
 .c.t .g{background:var(--encre);color:var(--fond);font-weight:600}
 .c.o .g,.c.o .hd{opacity:.35}
-.c .ok{position:absolute;top:-3px;inset-inline-end:-5px;width:16px;height:16px;border-radius:8px;background:var(--c-sun);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 2px var(--fond)}
+.c .ok{position:absolute;top:5px;inset-inline-start:calc(50% + 9px);width:16px;height:16px;border-radius:8px;background:var(--c-sun);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 2px var(--fond)}
 .c .ok svg{width:10px;height:10px}
 .c .ok.m{background:var(--c-int)}
-.c .lj{position:absolute;bottom:4px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:3px;background:var(--c-heb)}
-.c .b{position:absolute;left:0;right:0;bottom:6px;height:7px;background:var(--c)}
+.c .lj{position:absolute;bottom:6px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:3px;background:var(--c-heb)}
+.c .b{position:absolute;left:0;right:0;bottom:5px;height:16px;background:var(--c)}
 .c .b.s{margin-inline-start:4px;border-start-start-radius:4px;border-end-start-radius:4px}
 .c .b.e{margin-inline-end:4px;border-start-end-radius:4px;border-end-end-radius:4px}
 .c .b.x{background:repeating-linear-gradient(-45deg,var(--c-int) 0 2px,transparent 2px 5px)}
 .c .b.d{background:none;border:2px dashed var(--c)}
-.c .b2{position:absolute;left:4px;right:4px;bottom:16px;height:4px;border-radius:2px;background:var(--c2)}
-.c .lab{display:none}
+.c .b2{position:absolute;left:4px;right:4px;bottom:23px;height:3px;border-radius:2px;background:var(--c2)}
+/* Nom de l'événement sur la barre, aussi sur téléphone (en petit) */
+.c .lab{position:absolute;z-index:2;bottom:5px;inset-inline-start:4px;width:calc(var(--run) * 100% - 8px);height:16px;line-height:16px;padding:0 4px;font-size:12px;font-weight:500;color:var(--sur-ev);white-space:nowrap;overflow:hidden;text-align:start;pointer-events:none}
+.c .lab.nuit{color:#2A1A00}
+.c .lab.d{color:var(--encre)}
+.c .lab.lbj{display:none}
+@media(max-width:639px){.c .lab.w{visibility:hidden}}
 .c.o .b,.c.o .b2,.c.o .lj{opacity:.35}
 @media(min-width:640px){
  .c{height:104px;padding-top:10px;align-items:flex-start;padding-inline:8px;text-align:start}
  .c .g{width:36px;height:36px;font-size:19px}
  .c .hd{position:absolute;top:14px;inset-inline-end:10px;font-size:13px}
+ .c .ok{top:6px;inset-inline-start:36px}
  .c .lj{left:auto;inset-inline-start:12px;bottom:40px;margin:0}
  .c .b{height:26px;bottom:8px}
  .c .b2{bottom:38px;height:5px}
- .c .lab{display:block;position:absolute;z-index:2;bottom:8px;inset-inline-start:4px;width:calc(var(--run) * 100% - 8px);height:26px;line-height:26px;padding:0 8px;font-size:13px;font-weight:500;color:var(--sur-ev);white-space:nowrap;overflow:hidden;text-align:start;pointer-events:none}
+ .c .lab{bottom:8px;height:26px;line-height:26px;padding:0 8px;font-size:13px}
  .c .lab.w{white-space:normal;line-height:1.1;display:flex;align-items:center}
- .c .lab.nuit{color:#2A1A00}
- .c .lab.d{color:var(--encre)}
- .c .lab.lbj{color:var(--doux);bottom:34px;height:20px;line-height:20px;inset-inline-start:22px;padding:0;font-size:12px;width:calc(100% - 26px)}
+ .c .lab.lbj{display:block;color:var(--doux);bottom:34px;height:20px;line-height:20px;inset-inline-start:22px;padding:0;font-size:12px;width:calc(100% - 26px)}
 }
 .leg{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:16px;font-size:14px;color:var(--doux)}
 .leg span{display:inline-flex;align-items:center;gap:8px}
@@ -115,6 +126,17 @@ APP.module({
 .faire li{margin:6px 0;padding-inline-start:4px}
 .faire li::marker{color:var(--c)}
 .ev.n>p{margin:0}
+.ev .conf{margin:8px 0 0;font-size:15px}
+/* Premier lancement */
+.bv .fb{padding:8px 20px calc(24px + var(--sb))}
+.bv .fh h2{font-size:26px;margin-top:14px}
+.bv .fh p{margin:8px 0 0;color:var(--sur-nuit-doux);font-size:16px;line-height:1.5}
+.bv .fh .marque-bv svg{width:40px;height:40px;display:block}
+.bv .pas{display:flex;align-items:center;gap:12px;margin-top:22px}
+.bv .pas .n{color:var(--doux);font-size:14px;margin-inline-end:auto}
+.bv .choix{margin-top:18px}
+.bv .lignes button[aria-pressed=true] b{color:var(--accent)}
+.bv .lignes .q svg{width:20px;height:20px}
 `,
   html: () => `
 <section class="ciel" id="ciel" aria-labelledby="cN">
@@ -123,7 +145,9 @@ APP.module({
   <p class="hj"><span class="n num" id="cN"></span><span class="mo" id="cMo"></span></p>
   <p class="ar" id="cAr"></p>
   <p class="auj" id="cAuj"></p>
-  <button class="btn ouvrir" id="ajd" data-t="voirJour"></button>
+  <p class="dem" id="cDem" hidden></p>
+  <p class="ramp" id="cRam" hidden></p>
+  <div class="gestes"><div id="cNoter" role="group"></div><button class="btn ouvrir" id="ajd" data-t="voirJour"></button></div>
  </div>
  <div class="lune" id="lune"></div>
  <div class="grad" id="bande"><div class="rang" id="strip"></div><div class="ax"><span id="sa"></span><span id="sb"></span></div></div>
@@ -131,7 +155,7 @@ APP.module({
 <ul class="lignes bientot" id="bientot"></ul>
 <div class="acc">
  <div>
-  <div class="mh"><div><h2 id="mt"></h2><p id="hs"></p></div>
+  <div class="mh"><div><h2 id="mt" aria-live="polite"></h2><p id="hs"></p></div>
    <div class="nav"><button id="prev" data-ta="moisPrec">${APP.ICONES.gauche}</button><button id="tod" data-t="aujourdhui"></button><button id="nextM" data-ta="moisSuiv">${APP.ICONES.droite}</button></div>
   </div>
   <p class="notes" id="notes"></p>
@@ -159,6 +183,11 @@ APP.module({
   <div id="evs"></div>
   <div class="acts"><button class="btn g" id="share">${APP.ICONES.partager}<span data-t="partager"></span></button></div>
  </div>
+</dialog>
+<dialog class="fiche bv" id="bienvenue" aria-labelledby="bvT">
+ <div class="fh"><div class="marque-bv">${APP.ICONES.hilal}</div><h2 id="bvT"></h2><p id="bvA"></p></div>
+ <div class="fb"><div id="bvIn"></div>
+  <div class="pas"><span class="n" id="bvN"></span><button class="btn g" id="bvPasser" data-t="passer"></button><button class="btn" id="bvSuiv"></button></div></div>
 </dialog>`,
 
   init() {
@@ -196,12 +225,11 @@ APP.module({
       $(fiche.open ? (avant ? "jPrec" : "jSuiv") : (avant ? "prev" : "nextM")).click();
     });
 
-    $("suiviIn").addEventListener("click", e => {
-      const b = e.target.closest("button[data-s]"); if (!b) return;
-      const k = key(E.sel);
-      if (E.S[k] === b.dataset.s) delete E.S[k]; else E.S[k] = b.dataset.s;
-      APP.enregistrerJeunes(); APP.tout(); this.fiche();
-    });
+    $("suiviIn").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) APP.noter(E.sel, b.dataset.s); });
+    $("cNoter").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) APP.noter(E.T0, b.dataset.s); });
+    APP.glisser($("grid"), n => moisDe(n));
+    APP.glisser(fiche, n => APP.ouvrirJour(add(E.sel, n)));
+    this.bienvenue();
     $("share").onclick = async () => {
       const U = APP.U, Ev = APP.C.evs(E.sel, E.on).filter(x => !x.minor || x.cat === "heb"), h = APP.C.hij(E.sel);
       const url = APP.base + "#d-" + key(E.sel);
@@ -212,6 +240,36 @@ APP.module({
 
     new ResizeObserver(() => APP.ajuster($("grid"))).observe($("grid"));
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => APP.ajuster($("grid")));
+  },
+
+  // Premier lancement : langue, annonce suivie, agenda. Montré une fois, aux nouveaux venus.
+  bienvenue() {
+    const { $, LS, etat: E } = APP, dlg = $("bienvenue");
+    let pas = 1;
+    const fin = () => { LS.set("accueil", 1); if (dlg.open) dlg.close(); };
+    const montrer = () => {
+      const U = APP.U, T = APP.T;
+      $("bvT").textContent = U["bvT" + pas]; $("bvA").textContent = U["bvA" + pas];
+      $("bvN").textContent = APP.fill(U.etape, { n: pas });
+      $("bvSuiv").textContent = pas < 3 ? U.suivant : U.commencer;
+      $("bvPasser").hidden = pas === 3;
+      const ok = APP.ICONES.check.replace('viewBox', 'width="18" height="18" viewBox');
+      if (pas === 1) $("bvIn").innerHTML = `<div class="choix">${Object.entries(CM.LANGUES).map(([k, L]) => `<button data-lang="${k}" lang="${k}" aria-pressed="${E.lang === k}">${E.lang === k ? ok : ""}${L.nom}</button>`).join("")}</div>`;
+      if (pas === 2) $("bvIn").innerHTML = `<ul class="lignes">${Object.keys(CM_AJUSTEMENTS).map(k => `<li><button class="ligne" data-src="${k}" aria-pressed="${E.src === k}"><span><b>${APP.esc(T.sources[k])}</b></span><span class="q">${E.src === k ? ok : ""}</span></button></li>`).join("")}</ul>`;
+      if (pas === 3) $("bvIn").innerHTML = `<div class="choix"><button id="bvAgenda">${U.bvAgenda}</button></div>`;
+    };
+    APP.bienvenue = () => { pas = 1; APP.textes(); montrer(); try { dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); } };
+    dlg.addEventListener("close", () => LS.set("accueil", 1));
+    $("bvPasser").onclick = fin;
+    $("bvSuiv").onclick = () => { if (pas < 3) { pas++; montrer(); } else fin(); };
+    $("bvIn").addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.lang) { E.lang = b.dataset.lang; LS.set("lang", E.lang); APP.preparer(); APP.textes(); APP.tout(); montrer(); }
+      else if (b.dataset.src) { E.src = b.dataset.src; LS.set("src", E.src); APP.preparer(); APP.textes(); APP.tout(); montrer(); }
+      else if (b.id === "bvAgenda") { fin(); APP.va("plus"); setTimeout(() => $("agendaBloc").scrollIntoView({ block: "start" }), 50); }
+    });
+    // Nouveau venu : rien d'enregistré sur cet appareil.
+    APP.nouveau = !LS.get("accueil", 0) && LS.get("lang", null) === null && LS.get("src", null) === null && !Object.keys(E.S).length;
   },
 
   textes() {
@@ -236,33 +294,52 @@ APP.module({
     $("cMo").innerHTML = `<span style="white-space:nowrap">${T.mois[h.m - 1]}</span> <span class="y num">${h.y}</span>`;
     $("cAr").textContent = E.lang === "ar" ? "" : h.d + " " + CM.LANGUES.ar.mois[h.m - 1] + " " + h.y;
     $("cAr").hidden = E.lang === "ar";
-    const Ev = C.evs(T0, E.on);
+    // En Ramadan, la grande date dit déjà « Ramadan » : on n'affiche que le reste.
+    const Ev = C.evs(T0, E.on).filter(x => !(h.m === 9 && x.cat === "ram"));
     $("cAuj").innerHTML = Ev.length ? `${U.aujourdhui} : <b>${Ev.map(x => x.t).join(", ")}</b>` : "";
     $("cAuj").hidden = !Ev.length;
     $("lune").innerHTML = APP.lune(h);
+    // Rappel du lendemain (jeûne, fête, nuit du doute), sauf la suite du Ramadan
+    const Dm = C.evs(add(T0, 1), E.on).filter(x => x.id !== "jum" && !(h.m === 9 && x.cat === "ram") && (x.jeune || !x.minor || x.rappel));
+    $("cDem").innerHTML = Dm.length ? fill(U.demainJ, { e: `<b>${Dm.map(x => x.t).join(", ")}</b>` }) : "";
+    $("cDem").hidden = !Dm.length;
+    // Noter le jeûne du jour en un geste
+    const peut = APP.peutNoter(T0);
+    $("cNoter").innerHTML = peut ? APP.boutonsJeune(T0, true) : "";
+    $("cNoter").hidden = !peut;
+    $("cNoter").setAttribute("aria-label", U.noterAria);
 
     const d1 = add(T0, -(h.d - 1)); let n = 0; while (n < 30) { const x = C.hij(add(d1, n)); if (x.m !== h.m) break; n++; }
+    // Mode Ramadan : où en sont les dix dernières nuits, et les jeûnes notés
+    let r = "";
+    if (h.m === 9) {
+      const dix = h.d < 20 ? fill(U.ramDix, { n: 20 - h.d }) : h.d === 20 ? U.ramDix1 : n - h.d > 0 ? fill(U.ramDixR, { n: n - h.d }) : "";
+      let j = 0; for (let i = 0; i < h.d; i++) if (E.S[key(add(d1, i))] === "j") j++;
+      r = (dix ? dix + "<br>" : "") + fill(U.ramNotes, { j: `<b>${j}</b>`, d: h.d });
+    }
+    $("cRam").innerHTML = r; $("cRam").hidden = !r;
     let s = "";
     for (let i = 0; i < n; i++) {
       const dt = add(d1, i), E2 = C.evs(dt, E.on), cat = APP.categorie(E2);
       const lab = (i + 1) + " " + T.mois[h.m - 1] + ", " + F.L.format(dt) + (E2.length ? ". " + E2.map(e => e.t).join(", ") : "");
-      s += `<button data-d="${key(dt)}" class="${APP.isT(dt) ? "td" : cat ? (cat === "int" ? "x" : "k") : ""}" ${cat && cat !== "int" ? `style="--c:var(--c-${cat})"` : ""} aria-label="${esc(lab)}"></button>`;
+      const fait = h.m === 9 && E.S[key(dt)] === "j";
+      s += `<button data-d="${key(dt)}" class="${APP.isT(dt) ? "td" : fait ? "f" : cat ? (cat === "int" ? "x" : "k") : ""}" ${cat && cat !== "int" ? `style="--c:var(--c-${cat})"` : ""} aria-label="${esc(lab + (E.S[key(dt)] ? ". " + U[APP.ETATS[E.S[key(dt)]]] : ""))}"></button>`;
     }
     $("strip").innerHTML = s;
     $("sa").textContent = U.premier + ", " + APP.sansPt(F.D.format(d1));
     $("sb").textContent = fill(U.nieme, { n }) + ", " + APP.sansPt(F.D.format(add(d1, n - 1)));
 
     // Prochain grand rendez-vous, et jours à rattraper s'il y en a
-    const g = C.groups(T0, 420, E.on).find(g => g.x.major && days(T0, g.start) > 0);
+    const g = C.groups(T0, 420, E.on).find(g => g.x.major && days(T0, g.start) > 0 && !(h.m === 9 && g.x.id === "dixn"));
     let b = "";
-    if (g) { const j = days(T0, g.start); b += `<li><button class="ligne" data-d="${key(g.start)}"><span><b style="--c:var(--c-${g.x.cat})">${fill(j === 1 ? U.bientot1 : U.bientot, { e: `<i>${g.x.gt}</i>`, n: j })}</b><small>${APP.cap(F.J.format(g.start))}</small></span></button></li>`; }
+    if (g) { const j = days(T0, g.start); b += `<li><button class="ligne" data-d="${key(g.start)}"><span><b style="--c:var(--c-${g.x.cat})">${fill(j === 1 ? U.bientot1 : U.bientot, { e: `<i>${g.x.gt}</i>`, n: j })}</b><small>${APP.cap(F.J.format(g.start))}${g.x.aConfirmer ? `<span class="conf">, ${U.aConfirmer}</span>` : ""}</small></span></button></li>`; }
     const dt = APP.dette();
     if (dt > 0) b += `<li><button class="ligne" data-go2="jeunes"><span><b>${fill(U.detteN, { n: dt })}</b></span><span class="q">${APP.ICONES.droite}</span></button></li>`;
     $("bientot").innerHTML = b;
     $("bientot").hidden = !b;
 
-    const P = C.groups(T0, 400, E.on).filter(g => !g.x.minor && days(T0, g.end) >= 0).slice(0, 5);
-    $("prochains").innerHTML = P.map(g => { const j = Math.max(0, days(T0, g.start)); return `<li><button class="ligne" data-d="${key(g.start)}"><span class="t"><i class="trait${g.x.disc ? " d" : ""}" style="--c:var(--c-${g.x.cat})"></i><span><b>${g.x.gt}</b><small>${APP.cap(F.J.format(g.start))}</small></span></span><span class="q">${j === 0 ? U.aujourdhui : j === 1 ? U.demain : fill(U.dansJ, { n: j })}</span></button></li>`; }).join("") || `<li class="foot">${U.aucunAvenir}</li>`;
+    const P = C.groups(T0, 400, E.on).filter(g => (!g.x.minor || g.x.rappel) && days(T0, g.end) >= 0).slice(0, 5);
+    $("prochains").innerHTML = P.map(g => { const j = Math.max(0, days(T0, g.start)); return `<li><button class="ligne" data-d="${key(g.start)}"><span class="t"><i class="trait${g.x.disc ? " d" : ""}" style="--c:var(--c-${g.x.cat})"></i><span><b>${g.x.gt}</b><small>${APP.cap(F.J.format(g.start))}${g.x.aConfirmer && j > 0 ? `, ${U.aConfirmer}` : ""}</small></span></span><span class="q">${j === 0 ? U.aujourdhui : j === 1 ? U.demain : fill(U.dansJ, { n: j })}</span></button></li>`; }).join("") || `<li class="foot">${U.aucunAvenir}</li>`;
   },
 
   // Le mois : sous chaque jour, un trait de la couleur de son événement principal. Les jours d'un même
@@ -292,8 +369,8 @@ APP.module({
       const cls = ["c", dt.getMonth() !== mo ? "o" : "", APP.isT(dt) ? "t" : ""].filter(Boolean).join(" ");
       const lab = F.L.format(dt) + ", " + APP.hs(hd) + (j.Ev.length ? ". " + j.Ev.map(x => x.t).join(", ") : "") + (v ? ". " + U[APP.ETATS[v]] : "");
       const bcls = j.cat === "int" ? "x" : j.prin && j.prin.disc ? "d" : "";
-      h += `<button class="${cls}" data-d="${k}" aria-label="${esc(lab)}" aria-haspopup="dialog" style="--run:${run}${j.cat ? `;--c:var(--c-${j.cat})` : ""}">` +
-        `<span class="g num">${dt.getDate()}${v ? `<span class="ok${v === "m" ? " m" : ""}">${v === "m" ? "" : APP.ICONES.check}</span>` : ""}</span>` +
+      h += `<button class="${cls}" data-d="${k}" aria-label="${esc(lab)}" aria-haspopup="dialog"${APP.isT(dt) ? ' aria-current="date"' : ""} style="--run:${run}${j.cat ? `;--c:var(--c-${j.cat})` : ""}">` +
+        `<span class="g num">${dt.getDate()}</span>${v ? `<span class="ok${v === "m" ? " m" : ""}">${v === "m" ? "" : APP.ICONES.check}</span>` : ""}` +
         `<span class="hd num${hd.d === 1 ? " m1" : ""}">${hd.d === 1 ? `<span class="mn">${T.mois[hd.m - 1].split(" ")[0]} </span>` : ""}${hd.d}</span>` +
         (j.cat ? `<span class="b ${bcls}${debut ? " s" : ""}${fin ? " e" : ""}"></span>` : "") +
         (j.cat2 ? `<span class="b2" style="--c2:var(--c-${j.cat2})"></span>` : "") +
@@ -320,13 +397,11 @@ APP.module({
     const Ev = C.evs(E.sel, E.on), k = key(E.sel), v = E.S[k], box = $("suiviIn");
     if (days(E.T0, E.sel) > 0) box.innerHTML = `<p>${U.futur}</p>`;
     else if (C.evs(E.sel).some(x => x.cat === "int")) { box.innerHTML = `<p>${U.interditJ}</p>`; if (v) { delete E.S[k]; APP.enregistrerJeunes(); } }
-    else {
-      const choix = h.m === 9 ? ["j", "m"] : ["j", "r"];
-      box.innerHTML = `<div class="choix">${choix.map(c => `<button data-s="${c}" class="${c}" aria-pressed="${v === c}">${v === c ? APP.ICONES.check : ""}${U[APP.ETATS[c]]}</button>`).join("")}</div>`;
-    }
+    else box.innerHTML = APP.boutonsJeune(E.sel);
+    const debutMois = APP.add(E.sel, -(h.d - 1)), aVenir = days(E.T0, debutMois) > 0;
     const liste = L => { let r = "", ouvert = false; for (const f of L) { if (f.startsWith("§ ")) { if (ouvert) r += "</ul>"; r += `<h5>${f.slice(2)}</h5><ul class="faire">`; ouvert = true; } else { if (!ouvert) { r += '<ul class="faire">'; ouvert = true; } r += `<li>${f}</li>`; } } return r + (ouvert ? "</ul>" : ""); };
     $("evs").innerHTML = Ev.length
-      ? Ev.map(x => `<article class="ev" style="--c:var(--c-${x.cat})"><h3>${x.t}${x.disc ? `<em>${U.divergence}</em>` : ""}</h3><p>${x.desc}</p>${x.faire.length ? `<h4>${U.aFaire}</h4>${liste(x.faire)}` : ""}</article>`).join("")
+      ? Ev.map(x => `<article class="ev" style="--c:var(--c-${x.cat})"><h3>${x.t}${x.disc ? `<em>${U.divergence}</em>` : ""}${x.aConfirmer && aVenir ? `<em>${U.aConfirmer}</em>` : ""}</h3><p>${x.desc}</p>${x.aConfirmer && aVenir ? `<p class="conf">${U.aConfirmerLong}</p>` : ""}${x.faire.length ? `<h4>${U.aFaire}</h4>${liste(x.faire)}` : ""}</article>`).join("")
       : `<div class="ev n"><p>${U.aucunJour}${T.notes[h.m] ? " " + T.mois[h.m - 1] + " : " + T.notes[h.m] + "." : ""}</p></div>`;
   }
 });

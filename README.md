@@ -17,7 +17,7 @@ Ce calendrier tient en une seule page web, en français, en anglais et en arabe 
 | Jeûnes recommandés | 6 jours de Chawwal, dix premiers jours de Dhou al-hijja, jour de Arafat, Tassou'a et Achoura, jours blancs (13, 14, 15 de chaque mois) |
 | Jeûne interdit | Les deux Aïds, les jours de Tachriq (11, 12, 13 Dhou al-hijja) |
 | Chaque semaine | Jeûne du lundi et du jeudi, Joumou'a |
-| Occasions | Nouvel an hégirien, mois sacrés, bataille de Badr |
+| Occasions | Nouvel an hégirien, mois sacrés, bataille de Badr, nuit du doute (29 Cha'bane, Ramadan, Dhou al-qi'da) |
 | Commémorations discutées | Mawlid, Isra wal-Mi'raj, mi-Cha'bane, signalées comme sujettes à divergence et masquables |
 
 Pour chaque jour, le calendrier montre :
@@ -26,6 +26,8 @@ Pour chaque jour, le calendrier montre :
 - une frise du mois lunaire, où les jours importants ressortent en couleur ;
 - une courte explication de chaque événement, avec sa source (Boukhari, Muslim…) ;
 - un bouton pour noter son jeûne, et un bouton Partager qui envoie la date avec un lien direct vers ce jour.
+
+En haut de l'accueil, un geste suffit pour noter le jeûne du jour, et le calendrier annonce ce qui arrive le lendemain. Pendant le Ramadan, il suit les dix dernières nuits et les jeûnes notés. La veille du début du Ramadan, de l'Aïd al-Fitr et du mois du Hajj, la **nuit du doute** rappelle de guetter le croissant, et les grandes dates restent marquées « à confirmer » tant qu'aucune annonce n'est enregistrée. À la première ouverture, trois questions règlent la langue, l'annonce suivie et l'agenda.
 
 ## Suivre ses jeûnes
 

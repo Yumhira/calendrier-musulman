@@ -88,26 +88,28 @@
           id, cat, t, gt, desc: T.desc[op.desc || id],
           faire: id === "interdit" ? [] : (T.faire && T.faire[op.desc || id]) || [],
           g: id + (op.n ? "-" + op.n : "") + "|" + h.y + "|" + m,
-          major: !!op.major, minor: !!op.minor, disc: !!op.disc, grille: op.grille !== false,
+          major: !!op.major, minor: !!op.minor, disc: !!op.disc, grille: op.grille !== false, rappel: !!op.rappel,
+          // Grandes dates qui dépendent de la vue du croissant : à confirmer tant qu'aucune annonce n'est enregistrée.
+          aConfirmer: !!op.conf && !AJ.some(a => a.Y === h.y && a.M === m),
           jeune: cat === "ram" || cat === "sun" || cat === "heb" && id !== "jum"
         });
       };
       if (m === 9) {
-        e("ram", "ram", { major: true });
+        e("ram", "ram", { major: true, conf: true });
         if (d >= 21) e("dixn", "nuit", { major: d === 21 });
         if (d === 27) e("qadr27", "nuit", { desc: "qadr" });
         else if ([21, 23, 25, 29].includes(d)) e("nuit", "nuit", { desc: "qadr", n: d, minor: true, grille: false });
         if (d === 17) e("badr", "nuit", { minor: true, grille: false });
       }
       if (m === 10) {
-        if (d === 1) { e("fitr", "fete", { major: true }); e("interdit", "int", { desc: "fitr", n: "fitr", minor: true }); }
+        if (d === 1) { e("fitr", "fete", { major: true, conf: true }); e("interdit", "int", { desc: "fitr", n: "fitr", minor: true }); }
         if (d >= 2 && d <= 7) e("chaw", "sun");
       }
       if (m === 12) {
         if (d <= 8) e("dix", "sun");
         if (d === 8) e("tarw", "sun", { minor: true, grille: false });
-        if (d === 9) e("arafa", "sun", { major: true });
-        if (d === 10) { e("adha", "fete", { major: true }); e("interdit", "int", { desc: "adha", n: "adha", minor: true }); }
+        if (d === 9) e("arafa", "sun", { major: true, conf: true });
+        if (d === 10) { e("adha", "fete", { major: true, conf: true }); e("interdit", "int", { desc: "adha", n: "adha", minor: true }); }
         if (d >= 11 && d <= 13) e("tach", "int");
       }
       if (m === 1) {
@@ -115,6 +117,8 @@
         if (d === 9) e("tasua", "sun", { minor: true });
         if (d === 10) e("achoura", "sun", { major: true });
       }
+      // Le soir du 29 de Cha'bane, de Ramadan et de Dhou al-qi'da, on guette le croissant.
+      if (d === 29 && (m === 8 || m === 9 || m === 11)) e("doute", "nuit", { minor: true, rappel: true, n: m });
       if (m === 3 && d === 12) e("mawlid", "nuit", { disc: true });
       if (m === 7 && d === 27) e("isra", "nuit", { disc: true });
       if (m === 8 && d === 15) e("bara", "nuit", { disc: true });
@@ -154,9 +158,10 @@
         const uid = (g.x.g + (g.x.cat === "heb" ? "-" + ymd(g.start) : "")).replace(/[^\w-]+/g, "-").toLowerCase();
         L.push("BEGIN:VEVENT", "UID:" + uid + "@calendrier-musulman", "DTSTAMP:" + stamp,
           "DTSTART;VALUE=DATE:" + ymd(g.start), "DTEND;VALUE=DATE:" + ymd(add(g.end, 1)),
-          "SUMMARY:" + esc(emoji(g.x) + " " + g.x.gt), "DESCRIPTION:" + esc(g.x.desc + (g.x.faire.length ? "\n\n" + T.ui.aFaire + "\n" + g.x.faire.map(f => f.startsWith("§ ") ? "\n" + f.slice(2) : "• " + f).join("\n") : "") + "\n\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
-        if (op.rappel && (!g.x.minor || g.x.jeune) && g.x.cat !== "int")
-          L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:-PT4H", "END:VALARM");
+          "SUMMARY:" + esc(emoji(g.x) + " " + g.x.gt), "DESCRIPTION:" + esc(g.x.desc + (g.x.faire.length ? "\n\n" + T.ui.aFaire + "\n" + g.x.faire.map(f => f.startsWith("§ ") ? "\n" + f.slice(2) : "• " + f).join("\n") : "") + (g.x.aConfirmer && g.start > st ? "\n\n" + T.ui.aConfirmerLong : "") + "\n\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
+        // Rappel la veille à 20 h ; pour la nuit du doute, le jour même à 17 h, avant le coucher du soleil.
+        if (op.rappel && (!g.x.minor || g.x.jeune || g.x.rappel) && g.x.cat !== "int")
+          L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:" + (g.x.id === "doute" ? "PT17H" : "-PT4H"), "END:VALARM");
         L.push("END:VEVENT");
       }
       L.push("END:VCALENDAR");
@@ -167,7 +172,7 @@
   }
 
   // Les agendas ignorent la couleur par événement : un emoji en tête du titre la remplace.
-  const EMOJI_ID = { ram: "🌙", nouv: "📅", jum: "🕌", badr: "📖", mawlid: "📖", isra: "📖", bara: "📖" };
+  const EMOJI_ID = { doute: "🔭", ram: "🌙", nouv: "📅", jum: "🕌", badr: "📖", mawlid: "📖", isra: "📖", bara: "📖" };
   const EMOJI_CAT = { ram: "🌙", fete: "🎉", sun: "✅", heb: "✅", int: "⛔", nuit: "✨" };
   function emoji(x) { return EMOJI_ID[x.id] || EMOJI_CAT[x.cat] || "•"; }
 

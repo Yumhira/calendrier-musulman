@@ -59,7 +59,8 @@
     {"evenements": ["jum"], "affirmation": "L'heure exaucée, la dernière avant le maghrib", "livre": "sunan-abi-dawud", "numero": 1048, "cle": "آخر ساعة"},
     {"evenements": ["bara"], "affirmation": "Il jeûnait Cha'bane plus que tout autre mois hors Ramadan", "livre": "sahih-al-bukhari", "numero": 1969, "cle": "شعبان"},
     {"evenements": ["bara"], "affirmation": "Le dernier tiers de la nuit, propice à l'invocation", "livre": "sahih-al-bukhari", "numero": 1145, "cle": "ينزل"},
-    {"evenements": ["bara"], "affirmation": "Le dernier tiers de la nuit, propice à l'invocation", "livre": "sahih-muslim", "numero": 758, "cle": "ينزل"}
+    {"evenements": ["bara"], "affirmation": "Le dernier tiers de la nuit, propice à l'invocation", "livre": "sahih-muslim", "numero": 758, "cle": "ينزل"},
+    {"evenements": ["doute"], "affirmation": "Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours", "livre": "sahih-al-bukhari", "numero": 1909, "cle": "لرؤيته"}
   ],
   "hors_bayan": [
     {"evenements": ["dix"], "affirmation": "Ibn 'Omar et Abou Hourayra disaient le takbir au marché", "source": "Boukhari, mentionné sans chaîne (mu'allaq) au début du chapitre des dix jours"},

@@ -31,7 +31,8 @@ const ENTREES = [
   ["jum", "Chaque vendredi", "Obligation pour les hommes ; sourate al-Kahf ; vendredi seul déconseillé pour le jeûne."],
   ["mawlid", "12 Rabi' al-awwal (signalé « divergence »)", "Présenté comme célébré par certains, avec divergence sur la date et la célébration."],
   ["isra", "27 Rajab (signalé « divergence »)", "Date non établie ; commémoré par certains."],
-  ["bara", "15 Cha'bane (signalé « divergence »)", "Honorée par certains ; avis divergents sur ses mérites."]
+  ["bara", "15 Cha'bane (signalé « divergence »)", "Honorée par certains ; avis divergents sur ses mérites."],
+  ["doute", "29 Cha'bane, 29 Ramadan et 29 Dhou al-qi'da", "On guette le croissant ce soir-là ; hadith « Jeûnez à sa vue… » (Boukhari 1909)."]
 ];
 const NOTES = [[1, "Mouharram"], [7, "Rajab"], [8, "Cha'bane"], [9, "Ramadan"], [11, "Dhou al-qi'da"], [12, "Dhou al-hijja"]];
 
