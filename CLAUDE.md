@@ -44,7 +44,7 @@ Le projet ne restera pas seulement un calendrier : d'autres fonctions sont prév
 | `js/langues.js` | Tous les textes en fr, en et ar : `mois`, `notes`, `cats`, `ev` (titres), `court`, `desc` (explications), `faire` (listes « À faire »), `sources`, `ui`. |
 | `js/noms.js` | Les 99 noms d'Allah (`CM_NOMS`), liste de Tirmidhi 3507 dans son ordre : `[arabe, translittération, sens fr, sens en]`. Noms arabes repris de l'API Aladhan (`api.aladhan.com/v1/asmaAlHusna`) puis corrigés ; translittération et sens rédigés pour le projet. |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie`, `tunisie`). Toutes les listes sont vides pour l'instant. |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v19`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v20`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA. `short_name` vaut « Calendrier musulman ». |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
 | `scripts/generer-ics.js` | Régénère les 17 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
@@ -136,6 +136,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
   - *Jeûne en un geste* : le ciel affiche « J'ai jeûné » pour aujourd'hui (et « Pas jeûné, à rattraper » en Ramadan, « Rattrapage du Ramadan » s'il reste des jours dus). Fonctions communes dans `app.js` : `APP.peutNoter`, `APP.choixJeune`, `APP.boutonsJeune`, `APP.noter`. Un jour noté « rattrapage » fait déjà baisser le compteur (`APP.dette`).
   - *Demain* : le ciel annonce le jeûne, la fête ou la nuit du doute du lendemain (sauf la suite du Ramadan).
   - *Mode Ramadan* : pendant le mois, le ciel dit quand commencent les dix dernières nuits (le soir du 20) ou combien il en reste, et combien de jeûnes sont notés ; dans la graduation, les jours jeûnés sont en blanc.
+  - *Mode Chawwal* (décembre 2026) : du 2 à la fin de Chawwal, le ciel dit combien des six jours sont notés (jours notés « jeûné » seulement, pas « rattrapage ») et combien de jours restent dans le mois, puis « les six sont notés ». Caché si la catégorie « Jeûnes recommandés » est masquée. Même emplacement que le mode Ramadan (`#cRam`), textes `chawNotes` et `chawFait`.
   - *Premier lancement* : fenêtre `#bienvenue` en 3 étapes (langue, annonce suivie, agenda). Elle ne s'ouvre que pour un nouveau venu (`APP.nouveau` : rien dans le `localStorage`), puis `cm-accueil` est enregistré. `APP.bienvenue()` la rouvre ; l'audit la parcourt.
   - *Téléphone* : glisser à gauche ou à droite change de mois (grille) ou de jour (fiche), via `APP.glisser`, inversé en arabe. Le nom des événements s'écrit en petit sur les barres (12 px), caché s'il ne tient pas.
   - *Lecteurs d'écran* : chaque case et chaque trait de la graduation a une étiquette complète (date, date hégirienne, événements, jeûne noté) ; aujourd'hui porte `aria-current="date"` ; le titre du mois est `aria-live`.
