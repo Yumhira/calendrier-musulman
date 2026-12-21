@@ -41,7 +41,8 @@ APP.module({
     $("dMoins").onclick = () => { if (APP.dette() > 0) { E.dette0--; APP.enregistrerJeunes(); APP.tout(); } };
     $("dPlus").onclick = () => { E.dette0++; APP.enregistrerJeunes(); APP.tout(); };
     $("exp").onclick = async () => {
-      const U = APP.U, r = await APP.enregistrer("mes-jeunes.json", JSON.stringify({ version: 1, jeunes: E.S, dette0: E.dette0 }, null, 1), "application/json");
+      const U = APP.U, reglages = { lang: E.lang, src: E.src, adj: E.adj, on: E.on, alm: LS.get("alm", true) };
+      const r = await APP.enregistrer("calendrier-musulman-sauvegarde.json", JSON.stringify({ version: 2, jeunes: E.S, dette0: E.dette0, reglages }, null, 1), "application/json");
       $("impMsg").textContent = r === "fichier" ? U.exportOk : r === "copie" ? U.exportCopie : U.exportKo;
     };
     $("imp").onchange = async e => {
@@ -51,10 +52,26 @@ APP.module({
         let n = 0;
         for (const [k, v] of Object.entries(o.jeunes)) if (/^\d{4}-\d{1,2}-\d{1,2}$/.test(k) && APP.ETATS[v]) { E.S[k] = v; n++; }
         if (typeof o.dette0 === "number") E.dette0 = o.dette0;
-        APP.enregistrerJeunes(); $("impMsg").textContent = fill(U.importOk, { n }); APP.tout();
+        APP.enregistrerJeunes();
+        const ok = this.reglages(o.reglages);
+        $("impMsg").textContent = fill(ok ? APP.U.importOkR : APP.U.importOk, { n }); APP.tout();
       } catch (x) { $("impMsg").textContent = U.importKo; }
       e.target.value = "";
     };
+  },
+
+  // Réglages d'une sauvegarde (version 2) : on ne garde que les valeurs connues.
+  reglages(R) {
+    const { LS, etat: E } = APP;
+    if (!R || typeof R !== "object") return false;
+    if (CM.LANGUES[R.lang]) { E.lang = R.lang; LS.set("lang", E.lang); }
+    if (R.src in CM_AJUSTEMENTS) { E.src = R.src; LS.set("src", E.src); }
+    if (Number.isInteger(R.adj) && Math.abs(R.adj) <= 2) { E.adj = R.adj; LS.set("adj", E.adj); }
+    if (R.on && typeof R.on === "object") { for (const k of Object.keys(E.on)) if (k in R.on) E.on[k] = R.on[k] ? 1 : 0; LS.set("on", E.on); }
+    if (typeof R.alm === "boolean") { LS.set("alm", R.alm); const a = APP.$("alm"); if (a) a.checked = R.alm; }
+    LS.set("accueil", 1);
+    APP.preparer(); APP.textes();
+    return true;
   },
 
   rendre() {
