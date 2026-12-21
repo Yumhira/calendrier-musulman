@@ -70,7 +70,11 @@ const DHIKR = require("../js/dhikr.js");
 const ids = new Set();
 for (const d of DHIKR) {
   assert.ok(!ids.has(d.id), "dhikr " + d.id + " en double"); ids.add(d.id);
-  assert.ok(["m", "s", "ms"].includes(d.quand) && Number.isInteger(d.n) && d.n > 0, "dhikr " + d.id + " : moment et répétitions");
+  assert.ok(["m", "s", "ms", "p"].includes(d.quand) && Number.isInteger(d.n) && d.n > 0, "dhikr " + d.id + " : moment et répétitions");
+  if (d.etapes) {
+    assert.strictEqual(d.etapes.reduce((t, e) => t + e.n, 0), d.n, "dhikr " + d.id + " : la somme des étapes vaut n");
+    for (const e of d.etapes) for (const k of ["ar", "tr", "fr", "en"]) assert.ok(typeof e[k] === "string" && e[k].length > 3, "dhikr " + d.id + " : étape " + k);
+  }
   for (const p of d.quand) for (const k of ["ar", "tr", "fr", "en"]) {
     const v = typeof d[k] === "object" ? d[k][p] : d[k];
     assert.ok(typeof v === "string" && v.length > 3, "dhikr " + d.id + " : " + k + " (" + p + ")");

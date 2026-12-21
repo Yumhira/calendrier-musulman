@@ -64,6 +64,7 @@
     {"evenements": ["noms"], "affirmation": "Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis", "livre": "sahih-al-bukhari", "numero": 2736, "cle": "أحصاها"},
     {"evenements": ["noms"], "affirmation": "Même hadith", "livre": "sahih-muslim", "numero": 2677, "cle": "أحصاها"},
     {"evenements": ["noms"], "affirmation": "La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…)", "livre": "jami-al-tirmidhi", "numero": 3507, "cle": "الرحمن"},
+    {"evenements": ["dhikr"], "affirmation": "Après la prière : 33 tasbih, 33 tahmid, 33 takbir, puis La ilaha illa llah wahdahou pour compléter la centaine", "livre": "sahih-muslim", "numero": 597, "cle": "زبد البحر"},
     {"evenements": ["dhikr"], "affirmation": "Adhkar : les trois sourates, matin et soir, trois fois", "livre": "sunan-abi-dawud", "numero": 5082, "cle": "تكفيك من كل شيء"},
     {"evenements": ["dhikr"], "affirmation": "Adhkar : les trois sourates, matin et soir, trois fois", "livre": "jami-al-tirmidhi", "numero": 3575, "cle": "تكفيك من كل شيء"},
     {"evenements": ["dhikr"], "affirmation": "Adhkar : Amsayna wa amsa l-moulkou lillah (et le matin Asbahna)", "livre": "sahih-muslim", "numero": 2723, "cle": "امسينا وامسى الملك لله"},

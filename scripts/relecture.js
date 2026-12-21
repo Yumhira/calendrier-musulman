@@ -76,10 +76,10 @@ l.push(`- **Introduction :** ${L.fr.ui.nomsIntro}`, `- **Note sur la liste :** $
 l.push("| N° | Nom | Translittération | Sens (français) | Sens (anglais) |", "|---|---|---|---|---|");
 require("../js/noms.js").forEach(([a, t, fr, en], i) => l.push(`| ${i + 1} | ${a} | ${t} | ${fr} | ${en} |`));
 l.push("", "- [ ] Validé", "- Remarque :", "");
-l.push("## Adhkar du matin et du soir", "");
+l.push("## Adhkar du matin, du soir et après la prière", "");
 l.push("Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : texte « quran-simple » d'api.alquran.cloud. Textes des hadiths comparés à Bayan (`npm run sources`). La translittération, les traductions du sens et les phrases sur le mérite ont été rédigées pour ce projet. À vérifier : le texte arabe et ses voyelles, la translittération, le nombre de répétitions, le moment (matin, soir ou les deux), la traduction et la source.", "");
-l.push(`- **Introduction :** ${L.fr.ui.dhIntro}`, `- **Note :** ${L.fr.ui.dhNote}`, "");
-const QUAND = { m: "matin", s: "soir", ms: "matin et soir" };
+l.push(`- **Introduction :** ${L.fr.ui.dhIntro}`, `- **Introduction (après la prière) :** ${L.fr.ui.dhIntroP}`, `- **Note :** ${L.fr.ui.dhNote}`, "");
+const QUAND = { m: "matin", s: "soir", ms: "matin et soir", p: "après chaque prière obligatoire" };
 for (const d of require("../js/dhikr.js")) {
   const v = (x, p) => (x && typeof x === "object" ? x[p] : x);
   const P = typeof d.ar === "object" ? ["m", "s"] : [d.quand.includes("m") ? "m" : "s"];
@@ -88,6 +88,7 @@ for (const d of require("../js/dhikr.js")) {
     if (P.length > 1) l.push(`*${p === "m" ? "Matin" : "Soir"}*`, "");
     l.push(`- **Arabe :** ${v(d.ar, p).replace(/\n/g, " / ")}`, `- **Translittération :** ${v(d.tr, p).replace(/\n/g, " / ")}`, `- **Français :** ${v(d.fr, p)}`, `- **English:** ${v(d.en, p)}`, "");
   }
+  if (d.etapes) l.push("- **Étapes, dites à la suite :** " + d.etapes.map(e => `${e.n} × ${e.tr}`).join(" ; "), "");
   l.push(`- **Mérite :** ${d.fadl.fr}`, `- **Merit:** ${d.fadl.en}`, `- **الفضل:** ${d.fadl.ar}`, "");
   l.push("- [ ] Validé", "- Remarque :", "");
 }

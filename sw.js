@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v24";
+const VERSION = "v25";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",

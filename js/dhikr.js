@@ -1,7 +1,8 @@
 /*
  * Calendrier musulman — adhkar du matin et du soir.
  * Une sélection courte, chaque dhikr avec sa source (vérifiée avec Bayan : sources/hadiths.json).
- * Champs : id ; quand ("m" matin, "s" soir, "ms" les deux) ; n (répétitions) ;
+ * Champs : id ; quand ("m" matin, "s" soir, "ms" les deux, "p" après la prière) ; n (répétitions) ;
+ * etapes (facultatif) : phrases dites à la suite, [{n, ar, tr, fr, en}], dont la somme des n vaut n ;
  * ar, tr (translittération), fr, en (texte ou {m, s} quand le matin et le soir diffèrent) ; fadl (mérite, d'après le hadith) ; src.
  * Sourates 112 à 114 : texte « quran-simple » de api.alquran.cloud. Les traductions sont des traductions
  * du sens, rédigées pour le projet, à faire relire (docs/relecture-textes.md).
@@ -187,6 +188,55 @@
    "fr": "Boukhari 6403, Muslim 2691",
    "en": "Bukhari 6403, Muslim 2691",
    "ar": "البخاري 6403، مسلم 2691"
+  }
+ },
+ {
+  "id": "tasbih",
+  "quand": "p",
+  "n": 100,
+  "ar": "سُبْحَانَ اللَّهِ\nالْحَمْدُ لِلَّهِ\nاللَّهُ أَكْبَرُ\nلَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Subhâna llâh.\nAl-hamdu lillâh.\nAllâhu akbar.\nLâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamd, wa huwa 'alâ kulli shay'in qadîr.",
+  "fr": "33 fois « Gloire à Allah », 33 fois « Louange à Allah », 33 fois « Allah est le plus grand », puis une fois pour compléter la centaine : « Il n'y a de divinité qu'Allah, Seul, sans associé… »",
+  "en": "33 times “Glory be to Allah”, 33 times “Praise be to Allah”, 33 times “Allah is the greatest”, then once to complete the hundred: “There is no god but Allah, alone, without partner…”",
+  "etapes": [
+   {
+    "n": 33,
+    "ar": "سُبْحَانَ اللَّهِ",
+    "tr": "Subhâna llâh.",
+    "fr": "Gloire à Allah.",
+    "en": "Glory be to Allah."
+   },
+   {
+    "n": 33,
+    "ar": "الْحَمْدُ لِلَّهِ",
+    "tr": "Al-hamdu lillâh.",
+    "fr": "Louange à Allah.",
+    "en": "Praise be to Allah."
+   },
+   {
+    "n": 33,
+    "ar": "اللَّهُ أَكْبَرُ",
+    "tr": "Allâhu akbar.",
+    "fr": "Allah est le plus grand.",
+    "en": "Allah is the greatest."
+   },
+   {
+    "n": 1,
+    "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "tr": "Lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamd, wa huwa 'alâ kulli shay'in qadîr.",
+    "fr": "Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose.",
+    "en": "There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things."
+   }
+  ],
+  "fadl": {
+   "fr": "Après chaque prière obligatoire : ses péchés sont pardonnés, même s'ils sont aussi nombreux que l'écume de la mer.",
+   "en": "After every obligatory prayer: his sins are forgiven, even if they are as many as the foam of the sea.",
+   "ar": "دبر كل صلاة: «غفرت خطاياه وإن كانت مثل زبد البحر»"
+  },
+  "src": {
+   "fr": "Muslim 597",
+   "en": "Muslim 597",
+   "ar": "مسلم 597"
   }
  }
 ];
