@@ -344,6 +344,12 @@ APP.module({
       let j = 0; for (let i = 0; i < h.d; i++) if (E.S[key(add(d1, i))] === "j") j++;
       r = (dix ? dix + "<br>" : "") + fill(U.ramNotes, { j: `<b>${j}</b>`, d: h.d });
     }
+    // Chawwal : où en sont les six jours (à partir du 2, le 1er étant l'Aïd)
+    if (h.m === 10 && h.d >= 2 && E.on.sun) {
+      let j = 0; for (let i = 1; i < h.d; i++) if (E.S[key(add(d1, i))] === "j") j++;
+      const reste = n - h.d + (E.S[key(T0)] === "j" ? 0 : 1);
+      r = j >= 6 ? U.chawFait : reste > 0 ? fill(U.chawNotes, { j: `<b>${j}</b>`, r: reste }) : "";
+    }
     $("cRam").innerHTML = r; $("cRam").hidden = !r;
     let s = "";
     for (let i = 0; i < n; i++) {
