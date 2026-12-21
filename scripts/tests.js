@@ -71,7 +71,7 @@ const ids = new Set();
 for (const d of DHIKR) {
   assert.ok(!ids.has(d.id), "dhikr " + d.id + " en double"); ids.add(d.id);
   assert.ok(["m", "s", "ms"].includes(d.quand) && Number.isInteger(d.n) && d.n > 0, "dhikr " + d.id + " : moment et répétitions");
-  for (const p of d.quand) for (const k of ["ar", "fr", "en"]) {
+  for (const p of d.quand) for (const k of ["ar", "tr", "fr", "en"]) {
     const v = typeof d[k] === "object" ? d[k][p] : d[k];
     assert.ok(typeof v === "string" && v.length > 3, "dhikr " + d.id + " : " + k + " (" + p + ")");
   }

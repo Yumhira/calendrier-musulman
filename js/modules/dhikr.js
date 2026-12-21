@@ -14,12 +14,13 @@ ol.dh{list-style:none;margin:10px 0 0;padding:0}
 ol.dh>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 18px;align-items:start;padding:22px 0;border-bottom:1px solid var(--trait)}
 ol.dh .txt{min-width:0}
 ol.dh .ara{margin:0;font-size:24px;line-height:2;white-space:pre-line;text-align:start}
-ol.dh .sens{margin:8px 0 0;font-size:16px;line-height:1.55}
+ol.dh .tr{margin:6px 0 0;font-size:16px;line-height:1.55;font-style:italic;color:var(--encre);white-space:pre-line}
+ol.dh .sens{margin:8px 0 0;font-size:16px;line-height:1.55;color:var(--doux)}
 ol.dh .fadl{margin:8px 0 0;font-size:15px;color:var(--doux);line-height:1.5}
 ol.dh .src{display:block;margin-top:4px;font-size:14px;color:var(--doux)}
 ol.dh .fois{display:block;margin-top:6px;font-size:14px;font-weight:500;color:var(--accent)}
-ol.dh li.fait .ara,ol.dh li.fait .sens{opacity:.55}
-:root[lang=ar] ol.dh .sens{display:none}
+ol.dh li.fait .ara,ol.dh li.fait .tr,ol.dh li.fait .sens{opacity:.55}
+:root[lang=ar] ol.dh .sens,:root[lang=ar] ol.dh .tr{display:none}
 .cpt{--p:0;position:relative;width:72px;height:72px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;font-size:17px;font-weight:600;color:var(--encre);
  background:conic-gradient(var(--c-sun) calc(var(--p) * 1%),var(--trait) 0);flex:none;touch-action:manipulation}
 .cpt::before{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--fond)}
@@ -81,7 +82,7 @@ ol.dh li.fait .ara,ol.dh li.fait .sens{opacity:.55}
     $("dhL").innerHTML = L.map(d => {
       const v = Math.min(c[d.id] || 0, d.n), ok = v >= d.n; if (ok) faits++;
       const fois = d.n === 1 ? U.dhFois1 : fill(d.n > 10 ? U.dhFoisN : U.dhFois, { n: d.n });
-      const sens = lang === "ar" ? "" : `<p class="sens">${esc(txt(d[lang] || d.fr))}</p>`;
+      const sens = lang === "ar" ? "" : `<p class="tr" lang="ar-Latn">${esc(txt(d.tr)).replace(/-/g, "\u2011")}</p><p class="sens">${esc(txt(d[lang] || d.fr))}</p>`;
       const aria = fill(U.dhCompteur, { c: v, n: d.n });
       return `<li class="${ok ? "fait" : ""}"><div class="txt"><p class="ara ar" lang="ar" dir="rtl">${esc(txt(d.ar))}</p>${sens}` +
         `<p class="fadl">${esc(d.fadl[lang] || d.fadl.fr)}<span class="src">${esc(d.src[lang] || d.src.fr)}</span><span class="fois">${esc(fois)}</span></p></div>` +

@@ -2,7 +2,7 @@
  * Calendrier musulman — adhkar du matin et du soir.
  * Une sélection courte, chaque dhikr avec sa source (vérifiée avec Bayan : sources/hadiths.json).
  * Champs : id ; quand ("m" matin, "s" soir, "ms" les deux) ; n (répétitions) ;
- * ar, fr, en (texte ou {m, s} quand le matin et le soir diffèrent) ; fadl (mérite, d'après le hadith) ; src.
+ * ar, tr (translittération), fr, en (texte ou {m, s} quand le matin et le soir diffèrent) ; fadl (mérite, d'après le hadith) ; src.
  * Sourates 112 à 114 : texte « quran-simple » de api.alquran.cloud. Les traductions sont des traductions
  * du sens, rédigées pour le projet, à faire relire (docs/relecture-textes.md).
  * Licence MIT.
@@ -18,6 +18,7 @@
   "quand": "ms",
   "n": 3,
   "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ مِنْ شَرِّ مَا خَلَقَ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ النَّاسِ مَلِكِ النَّاسِ إِلَٰهِ النَّاسِ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ مِنَ الْجِنَّةِ وَالنَّاسِ",
+  "tr": "Bismi llâhi r-rahmâni r-rahîm. Qul huwa llâhu ahad. Allâhu s-samad. Lam yalid wa lam yûlad. Wa lam yakun lahû kufuwan ahad.\nBismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi l-falaq. Min sharri mâ khalaq. Wa min sharri ghâsiqin idhâ waqab. Wa min sharri n-naffâthâti fi l-'uqad. Wa min sharri hâsidin idhâ hasad.\nBismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi n-nâs. Maliki n-nâs. Ilâhi n-nâs. Min sharri l-waswâsi l-khannâs. Alladhî yuwaswisu fî sudûri n-nâs. Mina l-jinnati wa n-nâs.",
   "fr": "Sourates al-Ikhlas (Dis : Il est Allah, Unique…), al-Falaq (Dis : Je cherche protection auprès du Seigneur de l'aube…) et an-Nas (Dis : Je cherche protection auprès du Seigneur des hommes…).",
   "en": "Surahs al-Ikhlas (Say: He is Allah, the One…), al-Falaq (Say: I seek refuge in the Lord of daybreak…) and an-Nas (Say: I seek refuge in the Lord of mankind…).",
   "fadl": {
@@ -38,6 +39,10 @@
   "ar": {
    "m": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
    "s": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ"
+  },
+  "tr": {
+   "m": "Asbahnâ wa asbaha l-mulku lillâh, wa l-hamdu lillâh, lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamdu wa huwa 'alâ kulli shay'in qadîr. Rabbi as'aluka khayra mâ fî hâdha l-yawmi wa khayra mâ ba'dah, wa a'ûdhu bika min sharri mâ fî hâdha l-yawmi wa sharri mâ ba'dah. Rabbi a'ûdhu bika mina l-kasali wa sû'i l-kibar. Rabbi a'ûdhu bika min 'adhâbin fi n-nâri wa 'adhâbin fi l-qabr.",
+   "s": "Amsaynâ wa amsa l-mulku lillâh, wa l-hamdu lillâh, lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamdu wa huwa 'alâ kulli shay'in qadîr. Rabbi as'aluka khayra mâ fî hâdhihi l-laylati wa khayra mâ ba'dahâ, wa a'ûdhu bika min sharri mâ fî hâdhihi l-laylati wa sharri mâ ba'dahâ. Rabbi a'ûdhu bika mina l-kasali wa sû'i l-kibar. Rabbi a'ûdhu bika min 'adhâbin fi n-nâri wa 'adhâbin fi l-qabr."
   },
   "fr": {
    "m": "Nous voici au matin, et au matin la royauté appartient à Allah. Louange à Allah. Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose. Seigneur, je Te demande le bien de ce jour et le bien de ce qui le suit, et je cherche Ta protection contre le mal de ce jour et le mal de ce qui le suit. Seigneur, je cherche Ta protection contre la paresse et les maux de la vieillesse. Seigneur, je cherche Ta protection contre un châtiment dans le Feu et un châtiment dans la tombe.",
@@ -66,6 +71,10 @@
    "m": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
    "s": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ"
   },
+  "tr": {
+   "m": "Allâhumma bika asbahnâ, wa bika amsaynâ, wa bika nahyâ, wa bika namûtu, wa ilayka l-masîr.",
+   "s": "Allâhumma bika amsaynâ, wa bika asbahnâ, wa bika nahyâ, wa bika namûtu, wa ilayka n-nushûr."
+  },
   "fr": {
    "m": "Ô Allah, c'est par Toi que nous atteignons le matin et par Toi que nous atteignons le soir, par Toi nous vivons et par Toi nous mourons, et vers Toi est le retour.",
    "s": "Ô Allah, c'est par Toi que nous atteignons le soir et par Toi que nous atteignons le matin, par Toi nous vivons et par Toi nous mourons, et vers Toi est la résurrection."
@@ -90,6 +99,7 @@
   "quand": "ms",
   "n": 1,
   "ar": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+  "tr": "Allâhumma anta rabbî lâ ilâha illâ ant, khalaqtanî wa ana 'abduk, wa ana 'alâ 'ahdika wa wa'dika mâ stata't, a'ûdhu bika min sharri mâ sana't, abû'u laka bi ni'matika 'alayya, wa abû'u laka bi dhanbî, faghfir lî, fa innahû lâ yaghfiru dh-dhunûba illâ ant.",
   "fr": "Ô Allah, Tu es mon Seigneur, il n'y a de divinité que Toi. Tu m'as créé et je suis Ton serviteur. Je reste fidèle à Ton pacte et à Ta promesse autant que je le peux. Je cherche Ta protection contre le mal de ce que j'ai fait. Je reconnais Tes bienfaits envers moi et je reconnais mon péché : pardonne-moi, car nul ne pardonne les péchés en dehors de Toi.",
   "en": "O Allah, You are my Lord, there is no god but You. You created me and I am Your servant. I hold to Your covenant and Your promise as far as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You.",
   "fadl": {
@@ -108,6 +118,7 @@
   "quand": "ms",
   "n": 3,
   "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "tr": "Bismi llâhi lladhî lâ yadurru ma'a smihî shay'un fi l-ardi wa lâ fi s-samâ', wa huwa s-samî'u l-'alîm.",
   "fr": "Au nom d'Allah, avec le nom duquel rien ne peut nuire sur la terre ni dans le ciel, et Il est Celui qui entend tout, Celui qui sait tout.",
   "en": "In the name of Allah, with whose name nothing on earth or in the heavens can cause harm, and He is the All-Hearing, the All-Knowing.",
   "fadl": {
@@ -126,6 +137,7 @@
   "quand": "s",
   "n": 1,
   "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+  "tr": "A'ûdhu bi kalimâti llâhi t-tâmmâti min sharri mâ khalaq.",
   "fr": "Je cherche protection par les paroles parfaites d'Allah contre le mal de ce qu'Il a créé.",
   "en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
   "fadl": {
@@ -144,6 +156,7 @@
   "quand": "ms",
   "n": 100,
   "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "tr": "Subhâna llâhi wa bihamdih.",
   "fr": "Gloire et louange à Allah.",
   "en": "Glory and praise be to Allah.",
   "fadl": {
@@ -162,6 +175,7 @@
   "quand": "m",
   "n": 100,
   "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamd, wa huwa 'alâ kulli shay'in qadîr.",
   "fr": "Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose.",
   "en": "There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things.",
   "fadl": {
