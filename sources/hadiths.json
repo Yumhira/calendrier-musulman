@@ -63,7 +63,19 @@
     {"evenements": ["doute"], "affirmation": "Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours", "livre": "sahih-al-bukhari", "numero": 1909, "cle": "لرؤيته"},
     {"evenements": ["noms"], "affirmation": "Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis", "livre": "sahih-al-bukhari", "numero": 2736, "cle": "أحصاها"},
     {"evenements": ["noms"], "affirmation": "Même hadith", "livre": "sahih-muslim", "numero": 2677, "cle": "أحصاها"},
-    {"evenements": ["noms"], "affirmation": "La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…)", "livre": "jami-al-tirmidhi", "numero": 3507, "cle": "الرحمن"}
+    {"evenements": ["noms"], "affirmation": "La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…)", "livre": "jami-al-tirmidhi", "numero": 3507, "cle": "الرحمن"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : les trois sourates, matin et soir, trois fois", "livre": "sunan-abi-dawud", "numero": 5082, "cle": "تكفيك من كل شيء"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : les trois sourates, matin et soir, trois fois", "livre": "jami-al-tirmidhi", "numero": 3575, "cle": "تكفيك من كل شيء"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : Amsayna wa amsa l-moulkou lillah (et le matin Asbahna)", "livre": "sahih-muslim", "numero": 2723, "cle": "امسينا وامسى الملك لله"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : Allahoumma bika asbahna", "livre": "jami-al-tirmidhi", "numero": 3391, "cle": "اللهم بك اصبحنا"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : Allahoumma bika asbahna (formulation proche)", "livre": "sunan-abi-dawud", "numero": 5068, "cle": "اللهم بك اصبحنا"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : sayyid al-istighfar", "livre": "sahih-al-bukhari", "numero": 6306, "cle": "سيد الاستغفار"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : Bismillahi lladhi la yadourrou, trois fois", "livre": "sunan-abi-dawud", "numero": 5088, "cle": "لا يضر مع اسمه شيء"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : Bismillahi lladhi la yadourrou, trois fois", "livre": "jami-al-tirmidhi", "numero": 3388, "cle": "لا يضر مع اسمه شيء"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : A'oudhou bi kalimati llahi t-tammat, le soir", "livre": "sahih-muslim", "numero": 2709, "cle": "حين امسيت"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : Soubhana llahi wa bihamdihi, cent fois matin et soir", "livre": "sahih-muslim", "numero": 2692, "cle": "حين يصبح وحين يمسي"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : La ilaha illa llah wahdahou…, cent fois dans la journée", "livre": "sahih-al-bukhari", "numero": 6403, "cle": "في يوم مائة مرة"},
+    {"evenements": ["dhikr"], "affirmation": "Adhkar : La ilaha illa llah wahdahou…, cent fois dans la journée", "livre": "sahih-muslim", "numero": 2691, "cle": "في يوم مائة مرة"}
   ],
   "hors_bayan": [
     {"evenements": ["dix"], "affirmation": "Ibn 'Omar et Abou Hourayra disaient le takbir au marché", "source": "Boukhari, mentionné sans chaîne (mu'allaq) au début du chapitre des dix jours"},

@@ -2,7 +2,7 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-08. **63 référence(s) sur 63** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
@@ -71,6 +71,18 @@ Dernière vérification : 2026-12-08. **63 référence(s) sur 63** ont un texte 
 | noms | Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis | [Boukhari 2736](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2736) | ✅ texte conforme | صحيح |
 | noms | Même hadith | [Muslim 2677](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2677) | ✅ texte conforme | صحيح |
 | noms | La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…) | [Tirmidhi 3507](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3507) | ✅ texte conforme | Tirmidhi : « غريب » |
+| dhikr | Adhkar : les trois sourates, matin et soir, trois fois | [Abou Dawoud 5082](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/5082) | ✅ texte conforme | non indiqué par Bayan |
+| dhikr | Adhkar : les trois sourates, matin et soir, trois fois | [Tirmidhi 3575](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3575) | ✅ texte conforme | Tirmidhi : « حسن صحيح غريب » |
+| dhikr | Adhkar : Amsayna wa amsa l-moulkou lillah (et le matin Asbahna) | [Muslim 2723](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2723) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Allahoumma bika asbahna | [Tirmidhi 3391](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3391) | ✅ texte conforme | Tirmidhi : « حسن » |
+| dhikr | Adhkar : Allahoumma bika asbahna (formulation proche) | [Abou Dawoud 5068](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/5068) | ✅ texte conforme | non indiqué par Bayan |
+| dhikr | Adhkar : sayyid al-istighfar | [Boukhari 6306](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/6306) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Bismillahi lladhi la yadourrou, trois fois | [Abou Dawoud 5088](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/5088) | ✅ texte conforme | non indiqué par Bayan |
+| dhikr | Adhkar : Bismillahi lladhi la yadourrou, trois fois | [Tirmidhi 3388](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3388) | ✅ texte conforme | Tirmidhi : « حسن صحيح غريب » |
+| dhikr | Adhkar : A'oudhou bi kalimati llahi t-tammat, le soir | [Muslim 2709](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2709) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Soubhana llahi wa bihamdihi, cent fois matin et soir | [Muslim 2692](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2692) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : La ilaha illa llah wahdahou…, cent fois dans la journée | [Boukhari 6403](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/6403) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : La ilaha illa llah wahdahou…, cent fois dans la journée | [Muslim 2691](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2691) | ✅ texte conforme | صحيح |
 
 ## Sources hors Bayan, à vérifier à la main
 

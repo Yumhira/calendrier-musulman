@@ -65,6 +65,19 @@ for (const code of Object.keys(CM.LANGUES)) {
   }
 }
 
+// Adhkar : chaque dhikr est complet dans les trois langues, pour chaque moment où il s'affiche
+const DHIKR = require("../js/dhikr.js");
+const ids = new Set();
+for (const d of DHIKR) {
+  assert.ok(!ids.has(d.id), "dhikr " + d.id + " en double"); ids.add(d.id);
+  assert.ok(["m", "s", "ms"].includes(d.quand) && Number.isInteger(d.n) && d.n > 0, "dhikr " + d.id + " : moment et répétitions");
+  for (const p of d.quand) for (const k of ["ar", "tr", "fr", "en"]) {
+    const v = typeof d[k] === "object" ? d[k][p] : d[k];
+    assert.ok(typeof v === "string" && v.length > 3, "dhikr " + d.id + " : " + k + " (" + p + ")");
+  }
+  for (const k of ["fr", "en", "ar"]) assert.ok(d.fadl[k] && d.src[k], "dhikr " + d.id + " : mérite et source en " + k);
+}
+
 // Chaque pays d'annonce a un nom dans chaque langue et des annonces bien formées
 for (const [pays, liste] of Object.entries(ANNONCES)) {
   for (const L of Object.values(CM.LANGUES)) assert.ok(L.sources[pays], "nom du pays " + pays);

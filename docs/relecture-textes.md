@@ -903,6 +903,143 @@ Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Alad
 - [ ] Validé
 - Remarque :
 
+## Adhkar du matin et du soir
+
+Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : texte « quran-simple » d'api.alquran.cloud. Textes des hadiths comparés à Bayan (`npm run sources`). La translittération, les traductions du sens et les phrases sur le mérite ont été rédigées pour ce projet. À vérifier : le texte arabe et ses voyelles, la translittération, le nombre de répétitions, le moment (matin, soir ou les deux), la traduction et la source.
+
+- **Introduction :** On dit le plus souvent les adhkar du matin après la prière de l'aube, et ceux du soir après la prière de l'après-midi (al-'asr). Touche le compteur à chaque répétition.
+- **Note :** Une sélection courte d'adhkar authentiques, chacun avec sa source. Les traductions rendent le sens et n'ont pas encore été relues par une personne de savoir. Les compteurs repartent de zéro chaque jour.
+
+### qul : matin et soir, 3 fois (Abou Dawoud 5082, Tirmidhi 3575)
+
+- **Arabe :** بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ / بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ مِنْ شَرِّ مَا خَلَقَ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ / بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ النَّاسِ مَلِكِ النَّاسِ إِلَٰهِ النَّاسِ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ مِنَ الْجِنَّةِ وَالنَّاسِ
+- **Translittération :** Bismi llâhi r-rahmâni r-rahîm. Qul huwa llâhu ahad. Allâhu s-samad. Lam yalid wa lam yûlad. Wa lam yakun lahû kufuwan ahad. / Bismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi l-falaq. Min sharri mâ khalaq. Wa min sharri ghâsiqin idhâ waqab. Wa min sharri n-naffâthâti fi l-'uqad. Wa min sharri hâsidin idhâ hasad. / Bismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi n-nâs. Maliki n-nâs. Ilâhi n-nâs. Min sharri l-waswâsi l-khannâs. Alladhî yuwaswisu fî sudûri n-nâs. Mina l-jinnati wa n-nâs.
+- **Français :** Sourates al-Ikhlas (Dis : Il est Allah, Unique…), al-Falaq (Dis : Je cherche protection auprès du Seigneur de l'aube…) et an-Nas (Dis : Je cherche protection auprès du Seigneur des hommes…).
+- **English:** Surahs al-Ikhlas (Say: He is Allah, the One…), al-Falaq (Say: I seek refuge in the Lord of daybreak…) and an-Nas (Say: I seek refuge in the Lord of mankind…).
+
+- **Mérite :** « Elles te suffiront contre toute chose. »
+- **Merit:** “They will suffice you against everything.”
+- **الفضل:** «تكفيك من كل شيء»
+
+- [ ] Validé
+- Remarque :
+
+### mulk : matin et soir, 1 fois (Muslim 2723)
+
+*Matin*
+
+- **Arabe :** أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ
+- **Translittération :** Asbahnâ wa asbaha l-mulku lillâh, wa l-hamdu lillâh, lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamdu wa huwa 'alâ kulli shay'in qadîr. Rabbi as'aluka khayra mâ fî hâdha l-yawmi wa khayra mâ ba'dah, wa a'ûdhu bika min sharri mâ fî hâdha l-yawmi wa sharri mâ ba'dah. Rabbi a'ûdhu bika mina l-kasali wa sû'i l-kibar. Rabbi a'ûdhu bika min 'adhâbin fi n-nâri wa 'adhâbin fi l-qabr.
+- **Français :** Nous voici au matin, et au matin la royauté appartient à Allah. Louange à Allah. Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose. Seigneur, je Te demande le bien de ce jour et le bien de ce qui le suit, et je cherche Ta protection contre le mal de ce jour et le mal de ce qui le suit. Seigneur, je cherche Ta protection contre la paresse et les maux de la vieillesse. Seigneur, je cherche Ta protection contre un châtiment dans le Feu et un châtiment dans la tombe.
+- **English:** We have reached the morning, and in the morning the dominion belongs to Allah. Praise be to Allah. There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this day and the good of what follows it, and I seek refuge in You from the evil of this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and the hardships of old age. My Lord, I seek refuge in You from a punishment in the Fire and a punishment in the grave.
+
+*Soir*
+
+- **Arabe :** أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ
+- **Translittération :** Amsaynâ wa amsa l-mulku lillâh, wa l-hamdu lillâh, lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamdu wa huwa 'alâ kulli shay'in qadîr. Rabbi as'aluka khayra mâ fî hâdhihi l-laylati wa khayra mâ ba'dahâ, wa a'ûdhu bika min sharri mâ fî hâdhihi l-laylati wa sharri mâ ba'dahâ. Rabbi a'ûdhu bika mina l-kasali wa sû'i l-kibar. Rabbi a'ûdhu bika min 'adhâbin fi n-nâri wa 'adhâbin fi l-qabr.
+- **Français :** Nous voici au soir, et au soir la royauté appartient à Allah. Louange à Allah. Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose. Seigneur, je Te demande le bien de cette nuit et le bien de ce qui la suit, et je cherche Ta protection contre le mal de cette nuit et le mal de ce qui la suit. Seigneur, je cherche Ta protection contre la paresse et les maux de la vieillesse. Seigneur, je cherche Ta protection contre un châtiment dans le Feu et un châtiment dans la tombe.
+- **English:** We have reached the evening, and in the evening the dominion belongs to Allah. Praise be to Allah. There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge in You from the evil of this night and the evil of what follows it. My Lord, I seek refuge in You from laziness and the hardships of old age. My Lord, I seek refuge in You from a punishment in the Fire and a punishment in the grave.
+
+- **Mérite :** Le Prophète ﷺ le disait le soir, et le matin en disant « Nous voici au matin ».
+- **Merit:** The Prophet ﷺ said it in the evening, and in the morning saying “We have reached the morning”.
+- **الفضل:** كان النبي ﷺ يقوله إذا أمسى، وإذا أصبح قال: «أصبحنا وأصبح الملك لله»
+
+- [ ] Validé
+- Remarque :
+
+### bika : matin et soir, 1 fois (Tirmidhi 3391)
+
+*Matin*
+
+- **Arabe :** اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ
+- **Translittération :** Allâhumma bika asbahnâ, wa bika amsaynâ, wa bika nahyâ, wa bika namûtu, wa ilayka l-masîr.
+- **Français :** Ô Allah, c'est par Toi que nous atteignons le matin et par Toi que nous atteignons le soir, par Toi nous vivons et par Toi nous mourons, et vers Toi est le retour.
+- **English:** O Allah, by You we reach the morning and by You we reach the evening, by You we live and by You we die, and to You is the return.
+
+*Soir*
+
+- **Arabe :** اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ
+- **Translittération :** Allâhumma bika amsaynâ, wa bika asbahnâ, wa bika nahyâ, wa bika namûtu, wa ilayka n-nushûr.
+- **Français :** Ô Allah, c'est par Toi que nous atteignons le soir et par Toi que nous atteignons le matin, par Toi nous vivons et par Toi nous mourons, et vers Toi est la résurrection.
+- **English:** O Allah, by You we reach the evening and by You we reach the morning, by You we live and by You we die, and to You is the resurrection.
+
+- **Mérite :** Le Prophète ﷺ l'enseignait à ses Compagnons. Abou Dawoud (5068) rapporte une formulation proche.
+- **Merit:** The Prophet ﷺ taught it to his Companions. Abu Dawud (5068) reports a close wording.
+- **الفضل:** كان النبي ﷺ يعلّمه أصحابه، وعند أبي داود (5068) لفظ قريب منه.
+
+- [ ] Validé
+- Remarque :
+
+### sayyid : matin et soir, 1 fois (Boukhari 6306)
+
+- **Arabe :** اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ
+- **Translittération :** Allâhumma anta rabbî lâ ilâha illâ ant, khalaqtanî wa ana 'abduk, wa ana 'alâ 'ahdika wa wa'dika mâ stata't, a'ûdhu bika min sharri mâ sana't, abû'u laka bi ni'matika 'alayya, wa abû'u laka bi dhanbî, faghfir lî, fa innahû lâ yaghfiru dh-dhunûba illâ ant.
+- **Français :** Ô Allah, Tu es mon Seigneur, il n'y a de divinité que Toi. Tu m'as créé et je suis Ton serviteur. Je reste fidèle à Ton pacte et à Ta promesse autant que je le peux. Je cherche Ta protection contre le mal de ce que j'ai fait. Je reconnais Tes bienfaits envers moi et je reconnais mon péché : pardonne-moi, car nul ne pardonne les péchés en dehors de Toi.
+- **English:** O Allah, You are my Lord, there is no god but You. You created me and I am Your servant. I hold to Your covenant and Your promise as far as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You.
+
+- **Mérite :** Le « maître de la demande de pardon » : qui le dit le jour avec certitude et meurt avant le soir est des gens du Paradis, et de même la nuit.
+- **Merit:** The “master of seeking forgiveness”: whoever says it by day with certainty and dies before evening is among the people of Paradise, and likewise at night.
+- **الفضل:** «سيد الاستغفار»: من قاله موقنًا به من النهار فمات قبل أن يمسي فهو من أهل الجنة، وكذلك من الليل.
+
+- [ ] Validé
+- Remarque :
+
+### bismi : matin et soir, 3 fois (Abou Dawoud 5088, Tirmidhi 3388)
+
+- **Arabe :** بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ
+- **Translittération :** Bismi llâhi lladhî lâ yadurru ma'a smihî shay'un fi l-ardi wa lâ fi s-samâ', wa huwa s-samî'u l-'alîm.
+- **Français :** Au nom d'Allah, avec le nom duquel rien ne peut nuire sur la terre ni dans le ciel, et Il est Celui qui entend tout, Celui qui sait tout.
+- **English:** In the name of Allah, with whose name nothing on earth or in the heavens can cause harm, and He is the All-Hearing, the All-Knowing.
+
+- **Mérite :** Trois fois : aucun malheur soudain ne l'atteint jusqu'au matin, ou jusqu'au soir.
+- **Merit:** Three times: no sudden affliction will strike him until the morning, or until the evening.
+- **الفضل:** ثلاث مرات: «لم تصبه فجأة بلاء» حتى يصبح، أو حتى يمسي.
+
+- [ ] Validé
+- Remarque :
+
+### kalimat : soir, 1 fois (Muslim 2709)
+
+- **Arabe :** أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ
+- **Translittération :** A'ûdhu bi kalimâti llâhi t-tâmmâti min sharri mâ khalaq.
+- **Français :** Je cherche protection par les paroles parfaites d'Allah contre le mal de ce qu'Il a créé.
+- **English:** I seek refuge in the perfect words of Allah from the evil of what He has created.
+
+- **Mérite :** À un homme piqué par un scorpion, le Prophète ﷺ a dit : « Si tu l'avais dit le soir, il ne t'aurait pas nui. »
+- **Merit:** To a man stung by a scorpion, the Prophet ﷺ said: “Had you said it in the evening, it would not have harmed you.”
+- **الفضل:** قال ﷺ لمن لدغته عقرب: «أما لو قلت حين أمسيت … لم تضرك»
+
+- [ ] Validé
+- Remarque :
+
+### subhan : matin et soir, 100 fois (Muslim 2692)
+
+- **Arabe :** سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
+- **Translittération :** Subhâna llâhi wa bihamdih.
+- **Français :** Gloire et louange à Allah.
+- **English:** Glory and praise be to Allah.
+
+- **Mérite :** Cent fois matin et soir : personne n'apportera mieux le Jour de la Résurrection, sauf qui en a dit autant ou plus.
+- **Merit:** A hundred times morning and evening: no one will bring anything better on the Day of Resurrection, except one who said as much or more.
+- **الفضل:** مائة مرة حين يصبح وحين يمسي: «لم يأت أحد يوم القيامة بأفضل مما جاء به إلا أحد قال مثل ما قال أو زاد عليه»
+
+- [ ] Validé
+- Remarque :
+
+### tahlil : matin, 100 fois (Boukhari 6403, Muslim 2691)
+
+- **Arabe :** لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+- **Translittération :** Lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamd, wa huwa 'alâ kulli shay'in qadîr.
+- **Français :** Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose.
+- **English:** There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things.
+
+- **Mérite :** Cent fois dans la journée : comme affranchir dix esclaves, cent bonnes actions inscrites, cent péchés effacés, et une protection contre le diable jusqu'au soir.
+- **Merit:** A hundred times in a day: like freeing ten slaves, a hundred good deeds written, a hundred sins erased, and protection from Satan until the evening.
+- **الفضل:** مائة مرة في يوم: «كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت له حرزًا من الشيطان يومه ذلك حتى يمسي»
+
+- [ ] Validé
+- Remarque :
+
 ## Choix de classement
 
 Ces choix ne sont pas des textes mais engagent aussi le contenu :
