@@ -60,6 +60,7 @@ button{cursor:pointer}
 .menu svg{width:26px;height:26px;flex:none}
 .menu .bas button[aria-current=page]{color:var(--encre);font-weight:600}
 .menu .bas button[aria-current=page] svg{background:var(--voile);border-radius:15px;width:58px;height:32px;padding:3px 16px}
+@media(max-width:379px){.menu .bas{padding-inline:0}.menu .bas button{font-size:12px;letter-spacing:-.01em;padding:0 1px}.menu .bas button[aria-current=page] svg{width:50px;padding:3px 12px}}
 
 @media(min-width:960px){
  .cadre{display:grid;grid-template-columns:var(--lat) minmax(0,1fr);gap:40px;padding:0 max(24px,env(safe-area-inset-right,0px)) 0 max(24px,env(safe-area-inset-left,0px))}

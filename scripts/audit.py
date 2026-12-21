@@ -87,10 +87,14 @@ async def main():
                 await pg.wait_for_timeout(250)
                 await releve("fiche")
                 await pg.evaluate("document.getElementById('fiche').close()")
-                for v in ["jour", "jeunes", "noms", "avenir", "plus"]:
+                for v in ["jour", "jeunes", "dhikr", "noms", "avenir", "plus"]:
                     await pg.evaluate(f"APP.va('{v}')")
                     await pg.wait_for_timeout(150)
                     await releve(v)
+                    if v == "dhikr":
+                        await pg.click("#dhSeg button[data-p=s]")
+                        await pg.wait_for_timeout(80)
+                        await releve(v + " soir")
                     if v == "jour":
                         for i in range(nmois):
                             await pg.click("#nextM")

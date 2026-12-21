@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v19";
+const VERSION = "v22";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
@@ -12,12 +12,14 @@ const FICHIERS = [
   "manifest.webmanifest",
   "js/langues.js",
   "js/noms.js",
+  "js/dhikr.js",
   "js/calendrier.js",
   "js/ajustements.js",
   "css/app.css",
   "js/app.js",
   "js/modules/accueil.js",
   "js/modules/jeunes.js",
+  "js/modules/dhikr.js",
   "js/modules/noms.js",
   "js/modules/avenir.js",
   "js/modules/plus.js",
