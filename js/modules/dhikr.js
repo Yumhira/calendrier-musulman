@@ -1,11 +1,13 @@
-// Module « Dhikr » : adhkar du matin et du soir (js/dhikr.js), avec un compteur par dhikr.
+// Module « Dhikr » : adhkar du matin, du soir et après la prière (js/dhikr.js), avec un compteur par dhikr.
+// Un dhikr à étapes (tasbih après la prière) a un seul compteur qui passe tout seul à la phrase suivante.
 // Les comptes sont gardés pour la journée (localStorage « cm-dhikr ») et repartent de zéro le lendemain.
 APP.module({
   id: "dhikr", titre: "tDhikr", icone: "dhikr", place: "principal", ordre: 35,
   css: `
 .dhh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:4px}
-.dhseg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:4px;border-radius:26px;background:var(--voile);gap:4px;width:min(100%,320px)}
-.dhseg button{min-height:46px;border:0;border-radius:23px;background:none;font-size:16px;font-weight:500;color:var(--doux)}
+.dhseg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:4px;border-radius:26px;background:var(--voile);gap:4px;width:min(100%,440px)}
+.dhseg button{min-height:46px;border:0;border-radius:23px;background:none;font-size:16px;font-weight:500;color:var(--doux);padding:4px 8px;line-height:1.15}
+@media(max-width:379px){.dhseg button{font-size:14px;padding:4px 4px}}
 .dhseg button[aria-pressed=true]{background:var(--fond);color:var(--encre);box-shadow:0 1px 2px rgba(0,0,0,.12)}
 .dhp{margin:0;font-size:16px;color:var(--doux)}
 .dhp b{color:var(--encre);font-weight:600}
@@ -35,23 +37,35 @@ ol.dh li.fait .ara,ol.dh li.fait .tr,ol.dh li.fait .sens{opacity:.55}
 @keyframes dhpop{40%{transform:scale(1.12)}}
 @media(min-width:760px){ol.dh .ara{font-size:26px}.cpt{width:80px;height:80px}}
 .dhfin{margin:18px 0 0}
+ol.dh .ets{list-style:none;margin:0;padding:0}
+ol.dh .et{padding-block:8px;padding-inline-start:14px;border-inline-start:3px solid var(--trait);transition:opacity .2s}
+ol.dh .et+.et{margin-top:6px}
+ol.dh .et.cur{border-inline-start-color:var(--c-sun)}
+ol.dh .et.fini{opacity:.5}
+ol.dh .et .ara{font-size:22px}
+ol.dh .et.cur .ara{font-size:28px}
+ol.dh .et .tr,ol.dh .et .sens{margin-top:2px}
+ol.dh .nb{display:block;margin-top:2px;font-size:14px;font-weight:500;color:var(--doux)}
+ol.dh .et.cur .nb{color:var(--accent)}
+ol.dh li.etp>.cpt{position:sticky;top:calc(72px + env(safe-area-inset-top,0px))}
 `,
   html: () => `
 <h2 class="titre-page" data-t="dhikrTitre"></h2>
 <div class="dhh">
- <div class="dhseg" id="dhSeg" role="group"><button data-p="m" data-t="dhMatin"></button><button data-p="s" data-t="dhSoir"></button></div>
+ <div class="dhseg" id="dhSeg" role="group"><button data-p="m" data-t="dhMatin"></button><button data-p="s" data-t="dhSoir"></button><button data-p="p" data-t="dhApres"></button></div>
  <p class="dhp" id="dhP" aria-live="polite"></p>
 </div>
-<p class="aide dhIntro" data-t="dhIntro"></p>
+<p class="aide dhIntro" id="dhI" data-t="dhIntro"></p>
 <ol class="dh" id="dhL"></ol>
 <div class="dhfin"><button class="btn g" id="dhR" data-t="dhRecommencer"></button></div>
 <p class="foot" data-t="dhNote"></p>`,
 
-  // Comptes du jour : { j: "AAAA-M-J", m: {id: n}, s: {id: n} }
+  // Comptes du jour : { j: "AAAA-M-J", m: {id: n}, s: {id: n}, p: {id: n} }
   comptes() {
     const { LS, key, etat: E } = APP, j = key(E.T0);
     let c = LS.get("dhikr", null);
-    if (!c || c.j !== j || typeof c.m !== "object" || typeof c.s !== "object") c = { j, m: {}, s: {} };
+    if (!c || c.j !== j || typeof c.m !== "object" || typeof c.s !== "object") c = { j, m: {}, s: {}, p: {} };
+    if (!c.p || typeof c.p !== "object") c.p = {};
     return c;
   },
 
@@ -64,8 +78,10 @@ ol.dh li.fait .ara,ol.dh li.fait .tr,ol.dh li.fait .sens{opacity:.55}
       const d = CM_DHIKR.find(x => x.id === b.dataset.id), c = this.comptes(), P = c[this.p];
       const v = P[d.id] || 0; if (v >= d.n) return;
       P[d.id] = v + 1; LS.set("dhikr", c);
-      try { navigator.vibrate && navigator.vibrate(P[d.id] === d.n ? 30 : 8); } catch (x) {}
-      this.vientDe = P[d.id] === d.n ? d.id : null;
+      // Fin d'une phrase (ou du dhikr) : vibration plus longue, et le compteur passe à la phrase suivante.
+      const fin = P[d.id] === d.n || (d.etapes && this.etape(d, P[d.id]).c === 0);
+      try { navigator.vibrate && navigator.vibrate(fin ? 30 : 8); } catch (x) {}
+      this.vientDe = fin ? d.id : null;
       this.rendre(); this.vientDe = null;
       // Le focus reste sur le compteur après le nouveau rendu (clavier, lecteur d'écran).
       const nb = $("dhL").querySelector(`button.cpt[data-id="${d.id}"]`); if (nb) nb.focus();
@@ -73,14 +89,24 @@ ol.dh li.fait .ara,ol.dh li.fait .tr,ol.dh li.fait .sens{opacity:.55}
     $("dhR").onclick = () => { const c = this.comptes(); c[this.p] = {}; LS.set("dhikr", c); this.rendre(); };
   },
 
+  // Phrase en cours d'un dhikr à étapes : { k (indice), e (étape), c (compte dans la phrase) }, ou null s'il est fini.
+  etape(d, v) {
+    let cum = 0;
+    for (let k = 0; k < d.etapes.length; k++) { const e = d.etapes[k]; if (v < cum + e.n) return { k, e, c: v - cum }; cum += e.n; }
+    return null;
+  },
+
   rendre() {
     const { $, U, esc, fill, ICONES, etat: E } = APP, p = this.p, c = this.comptes()[p];
     const lang = E.lang, txt = v => (v && typeof v === "object" ? v[p] : v);
     for (const b of $("dhSeg").children) b.setAttribute("aria-pressed", String(b.dataset.p === p));
+    const I = $("dhI"); I.dataset.t = p === "p" ? "dhIntroP" : "dhIntro"; I.textContent = U[I.dataset.t];
+    let cours = null;
     const L = CM_DHIKR.filter(d => d.quand.includes(p));
     let faits = 0;
     $("dhL").innerHTML = L.map(d => {
       const v = Math.min(c[d.id] || 0, d.n), ok = v >= d.n; if (ok) faits++;
+      if (d.etapes) return this.ligneEtapes(d, v, ok, (x) => { cours = cours || x; });
       const fois = d.n === 1 ? U.dhFois1 : fill(d.n > 10 ? U.dhFoisN : U.dhFois, { n: d.n });
       const sens = lang === "ar" ? "" : `<p class="tr" lang="ar-Latn">${esc(txt(d.tr)).replace(/-/g, "\u2011")}</p><p class="sens">${esc(txt(d[lang] || d.fr))}</p>`;
       const aria = fill(U.dhCompteur, { c: v, n: d.n });
@@ -89,7 +115,26 @@ ol.dh li.fait .ara,ol.dh li.fait .tr,ol.dh li.fait .sens{opacity:.55}
         `<button class="cpt${ok ? " ok" : ""}${this.vientDe === d.id ? " pop" : ""}" data-id="${d.id}" style="--p:${Math.round(v / d.n * 100)}" aria-label="${esc(aria)}">` +
         (ok ? ICONES.check : `<span class="num">${v}<small>/ ${d.n}</small></span>`) + `</button></li>`;
     }).join("");
-    $("dhP").innerHTML = faits === L.length ? U.dhFini : fill(U.dhFaits, { f: `<b class="num">${faits}</b>`, t: L.length });
+    $("dhP").innerHTML = p === "p"
+      ? (cours ? fill(U.dhEtape, { k: `<b class="num">${cours.k + 1}</b>`, t: cours.t }) : U.dhFiniP)
+      : faits === L.length ? U.dhFini : fill(U.dhFaits, { f: `<b class="num">${faits}</b>`, t: L.length });
+  },
+
+  // Dhikr à étapes : toutes les phrases, celle en cours mise en avant, et un compteur pour la phrase en cours.
+  ligneEtapes(d, v, ok, enCours) {
+    const { U, esc, fill, ICONES, etat: E } = APP, lang = E.lang, et = ok ? null : this.etape(d, v), n = d.etapes.length;
+    if (et) enCours({ k: et.k, t: n });
+    const fois = x => (x === 1 ? U.dhFois1 : fill(x > 10 ? U.dhFoisN : U.dhFois, { n: x }));
+    const lignes = d.etapes.map((e, k) => {
+      const cls = ok || (et && k < et.k) ? "fini" : et && k === et.k ? "cur" : "";
+      const sens = lang === "ar" ? "" : `<p class="tr" lang="ar-Latn">${esc(e.tr).replace(/-/g, "\u2011")}</p><p class="sens">${esc(e[lang] || e.fr)}</p>`;
+      return `<li class="et ${cls}"${cls === "cur" ? ' aria-current="step"' : ""}><p class="ara ar" lang="ar" dir="rtl">${esc(e.ar)}</p>${sens}<span class="nb">${esc(fois(e.n))}</span></li>`;
+    }).join("");
+    const aria = et ? fill(U.dhCompteurEt, { k: et.k + 1, t: n, c: et.c, n: et.e.n }) : U.dhFiniP;
+    return `<li class="etp${ok ? " fait" : ""}"><div class="txt"><ol class="ets">${lignes}</ol>` +
+      `<p class="fadl">${esc(d.fadl[lang] || d.fadl.fr)}<span class="src">${esc(d.src[lang] || d.src.fr)}</span></p></div>` +
+      `<button class="cpt${ok ? " ok" : ""}${this.vientDe === d.id ? " pop" : ""}" data-id="${d.id}" style="--p:${et ? Math.round(et.c / et.e.n * 100) : 100}" aria-label="${esc(aria)}">` +
+      (ok ? ICONES.check : `<span class="num">${et.c}<small>/ ${et.e.n}</small></span>`) + `</button></li>`;
   },
 
   ouvrir() { this.rendre(); }

@@ -2,7 +2,7 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-21. **76 référence(s) sur 76** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
@@ -71,6 +71,7 @@ Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte 
 | noms | Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis | [Boukhari 2736](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2736) | ✅ texte conforme | صحيح |
 | noms | Même hadith | [Muslim 2677](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2677) | ✅ texte conforme | صحيح |
 | noms | La liste des 99 noms (Ar-Rahmân, Ar-Rahîm…) | [Tirmidhi 3507](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3507) | ✅ texte conforme | Tirmidhi : « غريب » |
+| dhikr | Après la prière : 33 tasbih, 33 tahmid, 33 takbir, puis La ilaha illa llah wahdahou pour compléter la centaine | [Muslim 597](https://bayan.alwa7i.com/hadith/sahih-muslim/n/597) | ✅ texte conforme | صحيح |
 | dhikr | Adhkar : les trois sourates, matin et soir, trois fois | [Abou Dawoud 5082](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/5082) | ✅ texte conforme | non indiqué par Bayan |
 | dhikr | Adhkar : les trois sourates, matin et soir, trois fois | [Tirmidhi 3575](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3575) | ✅ texte conforme | Tirmidhi : « حسن صحيح غريب » |
 | dhikr | Adhkar : Amsayna wa amsa l-moulkou lillah (et le matin Asbahna) | [Muslim 2723](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2723) | ✅ texte conforme | صحيح |

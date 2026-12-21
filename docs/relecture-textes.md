@@ -757,11 +757,12 @@ Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Alad
 - [ ] Validé
 - Remarque :
 
-## Adhkar du matin et du soir
+## Adhkar du matin, du soir et après la prière
 
 Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : texte « quran-simple » d'api.alquran.cloud. Textes des hadiths comparés à Bayan (`npm run sources`). La translittération, les traductions du sens et les phrases sur le mérite ont été rédigées pour ce projet. À vérifier : le texte arabe et ses voyelles, la translittération, le nombre de répétitions, le moment (matin, soir ou les deux), la traduction et la source.
 
 - **Introduction :** On dit le plus souvent les adhkar du matin après la prière de l'aube, et ceux du soir après la prière de l'après-midi (al-'asr). Touche le compteur à chaque répétition.
+- **Introduction (après la prière) :** Après chaque prière obligatoire. Touche le compteur à chaque répétition : quand le nombre est atteint, il passe tout seul à la phrase suivante.
 - **Note :** Une sélection courte d'adhkar authentiques, chacun avec sa source. Les compteurs repartent de zéro chaque jour.
 
 ### qul : matin et soir, 3 fois (Abou Dawoud 5082, Tirmidhi 3575)
@@ -890,6 +891,22 @@ Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : tex
 - **Mérite :** Cent fois dans la journée : comme affranchir dix esclaves, cent bonnes actions inscrites, cent péchés effacés, et une protection contre le diable jusqu'au soir.
 - **Merit:** A hundred times in a day: like freeing ten slaves, a hundred good deeds written, a hundred sins erased, and protection from Satan until the evening.
 - **الفضل:** مائة مرة في يوم: «كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت له حرزًا من الشيطان يومه ذلك حتى يمسي»
+
+- [ ] Validé
+- Remarque :
+
+### tasbih : après chaque prière obligatoire, 100 fois (Muslim 597)
+
+- **Arabe :** سُبْحَانَ اللَّهِ / الْحَمْدُ لِلَّهِ / اللَّهُ أَكْبَرُ / لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+- **Translittération :** Subhâna llâh. / Al-hamdu lillâh. / Allâhu akbar. / Lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamd, wa huwa 'alâ kulli shay'in qadîr.
+- **Français :** 33 fois « Gloire à Allah », 33 fois « Louange à Allah », 33 fois « Allah est le plus grand », puis une fois pour compléter la centaine : « Il n'y a de divinité qu'Allah, Seul, sans associé… »
+- **English:** 33 times “Glory be to Allah”, 33 times “Praise be to Allah”, 33 times “Allah is the greatest”, then once to complete the hundred: “There is no god but Allah, alone, without partner…”
+
+- **Étapes, dites à la suite :** 33 × Subhâna llâh. ; 33 × Al-hamdu lillâh. ; 33 × Allâhu akbar. ; 1 × Lâ ilâha illa llâhu wahdahû lâ sharîka lah, lahu l-mulku wa lahu l-hamd, wa huwa 'alâ kulli shay'in qadîr.
+
+- **Mérite :** Après chaque prière obligatoire : ses péchés sont pardonnés, même s'ils sont aussi nombreux que l'écume de la mer.
+- **Merit:** After every obligatory prayer: his sins are forgiven, even if they are as many as the foam of the sea.
+- **الفضل:** دبر كل صلاة: «غفرت خطاياه وإن كانت مثل زبد البحر»
 
 - [ ] Validé
 - Remarque :
