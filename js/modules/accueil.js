@@ -67,12 +67,10 @@ APP.module({
 .c .b.s{margin-inline-start:4px;border-start-start-radius:4px;border-end-start-radius:4px}
 .c .b.e{margin-inline-end:4px;border-start-end-radius:4px;border-end-end-radius:4px}
 .c .b.x{background:repeating-linear-gradient(-45deg,var(--c-int) 0 2px,transparent 2px 5px)}
-.c .b.d{background:none;border:2px dashed var(--c)}
 .c .b2{position:absolute;left:4px;right:4px;bottom:23px;height:3px;border-radius:2px;background:var(--c2)}
 /* Nom de l'événement sur la barre, aussi sur téléphone (en petit) */
 .c .lab{position:absolute;z-index:2;bottom:5px;inset-inline-start:4px;width:calc(var(--run) * 100% - 8px);height:16px;line-height:16px;padding:0 4px;font-size:12px;font-weight:500;color:var(--sur-ev);white-space:nowrap;overflow:hidden;text-align:start;pointer-events:none}
 .c .lab.nuit{color:#2A1A00}
-.c .lab.d{color:var(--encre)}
 .c .lab.lbj{display:none}
 @media(max-width:639px){.c .lab.w{visibility:hidden}}
 .c.o .b,.c.o .b2,.c.o .lj{opacity:.35}
@@ -372,7 +370,7 @@ APP.module({
     $("bientot").hidden = !b;
 
     const P = C.groups(T0, 400, E.on).filter(g => (!g.x.minor || g.x.rappel) && days(T0, g.end) >= 0).slice(0, 5);
-    $("prochains").innerHTML = P.map(g => { const j = Math.max(0, days(T0, g.start)); return `<li><button class="ligne" data-d="${key(g.start)}"><span class="t"><i class="trait${g.x.disc ? " d" : ""}" style="--c:var(--c-${g.x.cat})"></i><span><b>${g.x.gt}</b><small>${APP.cap(F.J.format(g.start))}${g.x.aConfirmer && j > 0 ? `, ${U.aConfirmer}` : ""}</small></span></span><span class="q">${j === 0 ? U.aujourdhui : j === 1 ? U.demain : fill(U.dansJ, { n: j })}</span></button></li>`; }).join("") || `<li class="foot">${U.aucunAvenir}</li>`;
+    $("prochains").innerHTML = P.map(g => { const j = Math.max(0, days(T0, g.start)); return `<li><button class="ligne" data-d="${key(g.start)}"><span class="t"><i class="trait" style="--c:var(--c-${g.x.cat})"></i><span><b>${g.x.gt}</b><small>${APP.cap(F.J.format(g.start))}${g.x.aConfirmer && j > 0 ? `, ${U.aConfirmer}` : ""}</small></span></span><span class="q">${j === 0 ? U.aujourdhui : j === 1 ? U.demain : fill(U.dansJ, { n: j })}</span></button></li>`; }).join("") || `<li class="foot">${U.aucunAvenir}</li>`;
   },
 
   // Le mois : sous chaque jour, un trait de la couleur de son événement principal. Les jours d'un même
@@ -401,14 +399,14 @@ APP.module({
       let run = 1; if (debut) while (col + run < 7 && gk(J[i + run]) === g) run++;
       const cls = ["c", dt.getMonth() !== mo ? "o" : "", APP.isT(dt) ? "t" : ""].filter(Boolean).join(" ");
       const lab = F.L.format(dt) + ", " + APP.hs(hd) + (j.Ev.length ? ". " + j.Ev.map(x => x.t).join(", ") : "") + (v ? ". " + U[APP.ETATS[v]] : "");
-      const bcls = j.cat === "int" ? "x" : j.prin && j.prin.disc ? "d" : "";
+      const bcls = j.cat === "int" ? "x" : "";
       h += `<button class="${cls}" data-d="${k}" aria-label="${esc(lab)}" aria-haspopup="dialog"${APP.isT(dt) ? ' aria-current="date"' : ""} style="--run:${run}${j.cat ? `;--c:var(--c-${j.cat})` : ""}">` +
         `<span class="g num">${dt.getDate()}</span>${v ? `<span class="ok${v === "m" ? " m" : ""}${APP.vientDe === k + v ? " pop" : ""}">${v === "m" ? "" : APP.ICONES.check}</span>` : ""}` +
         `<span class="hd num${hd.d === 1 ? " m1" : ""}">${hd.d === 1 ? `<span class="mn">${T.mois[hd.m - 1].split(" ")[0]} </span>` : ""}${hd.d}</span>` +
         (j.cat ? `<span class="b ${bcls}${debut ? " s" : ""}${fin ? " e" : ""}"></span>` : "") +
         (j.cat2 ? `<span class="b2" style="--c2:var(--c-${j.cat2})"></span>` : "") +
         (j.lj && !j.cat ? '<span class="lj"></span>' : "") +
-        (debut && j.cat !== "int" ? `<span class="lab ${j.cat}${bcls === "d" ? " d" : ""}" data-l='${esc(JSON.stringify(T.court[j.prin.id] || [j.prin.gt]))}'>${j.prin.t}</span>` : "") +
+        (debut && j.cat !== "int" ? `<span class="lab ${j.cat}" data-l='${esc(JSON.stringify(T.court[j.prin.id] || [j.prin.gt]))}'>${j.prin.t}</span>` : "") +
         (j.lj && !j.cat ? `<span class="lab lbj" data-l='${esc(JSON.stringify(T.court[j.lj.id] || [j.lj.gt]))}'>${j.lj.t}</span>` : "") +
         `</button>`;
     }
@@ -416,7 +414,7 @@ APP.module({
     APP.ajuster($("grid"));
     const G = C.groups(start, nJ, E.on).filter(g => !(g.x.cat === "int" && g.x.minor) && g.end >= first && g.start <= last);
     $("mlist").innerHTML = G.length
-      ? G.map(g => `<li><button class="ligne" data-d="${key(g.start < first ? first : g.start)}" aria-haspopup="dialog"><span class="t"><i class="trait${g.x.disc ? " d" : ""}" style="--c:var(--c-${g.x.cat})"></i><span><b>${g.x.gt}</b><small class="num">${APP.plage(g.start, g.end)}</small></span></span></button></li>`).join("")
+      ? G.map(g => `<li><button class="ligne" data-d="${key(g.start < first ? first : g.start)}" aria-haspopup="dialog"><span class="t"><i class="trait" style="--c:var(--c-${g.x.cat})"></i><span><b>${g.x.gt}</b><small class="num">${APP.plage(g.start, g.end)}</small></span></span></button></li>`).join("")
       : `<li class="foot" style="margin:0">${U.aucunMois}</li>`;
   },
 
@@ -434,7 +432,7 @@ APP.module({
     const debutMois = APP.add(E.sel, -(h.d - 1)), aVenir = days(E.T0, debutMois) > 0;
     const liste = L => { let r = "", ouvert = false; for (const f of L) { if (f.startsWith("§ ")) { if (ouvert) r += "</ul>"; r += `<h5>${f.slice(2)}</h5><ul class="faire">`; ouvert = true; } else { if (!ouvert) { r += '<ul class="faire">'; ouvert = true; } r += `<li>${f}</li>`; } } return r + (ouvert ? "</ul>" : ""); };
     $("evs").innerHTML = Ev.length
-      ? Ev.map(x => `<article class="ev" style="--c:var(--c-${x.cat})"><h3>${x.t}${x.disc ? `<em>${U.divergence}</em>` : ""}${x.aConfirmer && aVenir ? `<em>${U.aConfirmer}</em>` : ""}</h3><p>${x.desc}</p>${x.aConfirmer && aVenir ? `<p class="conf">${U.aConfirmerLong}</p>` : ""}${x.faire.length ? `<h4>${U.aFaire}</h4>${liste(x.faire)}` : ""}</article>`).join("")
+      ? Ev.map(x => `<article class="ev" style="--c:var(--c-${x.cat})"><h3>${x.t}${x.aConfirmer && aVenir ? `<em>${U.aConfirmer}</em>` : ""}</h3><p>${x.desc}</p>${x.aConfirmer && aVenir ? `<p class="conf">${U.aConfirmerLong}</p>` : ""}${x.faire.length ? `<h4>${U.aFaire}</h4>${liste(x.faire)}` : ""}</article>`).join("")
       : `<div class="ev n"><p>${U.aucunJour}${T.notes[h.m] ? " " + T.mois[h.m - 1] + " : " + T.notes[h.m] + "." : ""}</p></div>`;
   }
 });

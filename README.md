@@ -17,8 +17,9 @@ Ce calendrier tient en une seule page web, en français, en anglais et en arabe 
 | Jeûnes recommandés | 6 jours de Chawwal, dix premiers jours de Dhou al-hijja, jour de Arafat, Tassou'a et Achoura, jours blancs (13, 14, 15 de chaque mois) |
 | Jeûne interdit | Les deux Aïds, les jours de Tachriq (11, 12, 13 Dhou al-hijja) |
 | Chaque semaine | Jeûne du lundi et du jeudi, Joumou'a |
-| Occasions | Nouvel an hégirien, mois sacrés, bataille de Badr, nuit du doute (29 Cha'bane, Ramadan, Dhou al-qi'da) |
-| Commémorations discutées | Mawlid, Isra wal-Mi'raj, mi-Cha'bane, signalées comme sujettes à divergence et masquables |
+| Occasions | Mois sacrés, nuit du doute (29 Cha'bane, Ramadan, Dhou al-qi'da) |
+
+Le calendrier ne propose que des dates établies par le Coran et la Sunna. Les commémorations sans fondement établi (Mawlid, Isra wal-Mi'raj, mi-Cha'bane, anniversaire de Badr, nouvel an hégirien) n'y figurent pas.
 
 Pour chaque jour, le calendrier montre :
 

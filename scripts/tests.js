@@ -97,4 +97,16 @@ for (const hebdo of [false, true]) {
   assert.strictEqual(/Joumou'a/.test(ics), hebdo, "vendredis seulement si demandés");
 }
 
+// Pas de date sans fondement établi (retirées en décembre 2026) ; les nuits impaires restent à égalité
+{
+  const retires = ["mawlid", "isra", "bara", "badr", "nouv", "qadr27"];
+  const ids = new Set();
+  for (let i = 0; i < 400; i++) for (const x of C.evs(CM.add(CM.parse("2027-01-01"), i))) ids.add(x.id);
+  for (const r of retires) assert.ok(!ids.has(r), "événement retiré : " + r);
+  for (const l of ["fr", "en", "ar"]) for (const r of retires) assert.ok(!(r in CM.LANGUES[l].ev), "texte retiré (" + l + ") : " + r);
+  assert.ok(!CM.CATS.includes("disc"), "plus de catégorie « commémorations discutées »");
+  const n27 = C.evs(CM.parse("2027-03-06")).find(x => x.desc === C.T.desc.qadr);
+  assert.ok(n27 && n27.id === "nuit" && n27.minor, "27e nuit traitée comme les autres nuits impaires");
+}
+
 console.log("Tous les tests passent.");

@@ -77,7 +77,7 @@ APP.module({
     const { $, U, T, esc, etat: E } = APP;
     $("lang").innerHTML = Object.entries(CM.LANGUES).map(([k, L]) => `<option value="${k}">${L.nom}</option>`).join(""); $("lang").value = E.lang;
     $("src").innerHTML = Object.keys(CM_AJUSTEMENTS).map(k => `<option value="${k}">${esc(T.sources[k])}</option>`).join(""); $("src").value = E.src;
-    $("cats").innerHTML = CM.CATS.map(k => `<label class="sw"><i class="trait ${k === "int" ? "h" : ""}" style="--c:var(--c-${k === "disc" ? "nuit" : k})"></i><span>${T.cats[k]}</span><input type="checkbox" data-k="${k}"${E.on[k] ? " checked" : ""}></label>`).join("");
+    $("cats").innerHTML = CM.CATS.map(k => `<label class="sw"><i class="trait ${k === "int" ? "h" : ""}" style="--c:var(--c-${k})"></i><span>${T.cats[k]}</span><input type="checkbox" data-k="${k}"${E.on[k] ? " checked" : ""}></label>`).join("");
     const O = APP.modules.filter(m => m.place === "outil");
     $("outils").innerHTML = O.map(m => `<li><button class="ligne" data-go2="${m.id}"><span class="t">${APP.ICONES[m.icone] || ""}<b>${U[m.titre]}</b></span><span class="q">${APP.ICONES.droite}</span></button></li>`).join("");
     this.etat();

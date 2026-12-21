@@ -104,7 +104,6 @@ button.ligne:hover b{text-decoration:underline;text-underline-offset:4px}
 
 /* Trait de catégorie (légendes, listes) : la couleur vient de --c */
 .trait{display:inline-block;width:20px;height:6px;border-radius:3px;background:var(--c);flex:none;vertical-align:middle}
-.trait.d{background:none;border:2px dashed var(--c);height:8px}
 .trait.h{background:repeating-linear-gradient(-45deg,var(--c-int) 0 2px,transparent 2px 4px)}
 
 /* Lune */

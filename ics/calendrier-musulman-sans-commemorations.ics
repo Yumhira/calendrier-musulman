@@ -577,19 +577,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:badr-1446-9@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250317
-DTEND;VALUE=DATE:20250318
-SUMMARY:📖 Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n\nÀ faire\n• Aucun acte n'est
-  prescrit pour cette date\n• Lire le récit de la bataille dans la soura
- te al-Anfal\n• Méditer la confiance en Allah des premiers musulmans\, p
- eu nombreux face à une armée trois fois plus grande\n\n17 Ramadan 1446
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dixn-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250321
@@ -683,11 +670,11 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:qadr27-1446-9@calendrier-musulman
+UID:nuit-27-1446-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250327
 DTEND;VALUE=DATE:20250328
-SUMMARY:✨ 27e nuit\, Laylat al-Qadr ?
+SUMMARY:✨ Nuit du 27
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n\nÀ faire\n• Commencer d
@@ -761,23 +748,28 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  la prière de l'Aïd. Jeûner ce jour est interdit.\n\nÀ faire\n\nAvant l
  'Aïd\n• Verser la zakat al-fitr pour chaque personne du foyer\, enfants
   compris : un sa' (environ 2\,5 à 3 kg) de nourriture de base comme le b
- lé\, le riz ou les dattes (Boukhari\, Muslim)\n• Beaucoup de mosquées 
- en fixent un équivalent en argent\, selon l'avis hanafite\n• La verser 
- au plus tard avant la prière de l'Aïd \; il est permis de la donner un 
- ou deux jours avant (Boukhari)\n• Commencer le takbir dès l'annonce de 
- l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'à la prière (sour
- ate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\, mettre ses plus be
- aux habits \; les hommes se parfument\n• Manger quelques dattes\, en no
- mbre impair\, avant de sortir (Boukhari)\n• Répéter le takbir à voix 
- haute en allant à la prière : « Allahou akbar\, Allahou akbar\, la il
- aha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa lillahi l-hamd »\
- n\nLa prière\n• Assister à la prière de l'Aïd\, deux unités après 
- le lever du soleil\, puis écouter le sermon \; femmes et enfants y sont 
- invités (Boukhari\, Muslim)\n• Rentrer par un autre chemin qu'à l'alle
- r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
-  Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
- proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\n1 Chawwal 1446
+ lé\, le riz ou les dattes (Boukhari\, Muslim)\n• La majorité des savan
+ ts demandent de la donner en nourriture\, comme dans le hadith \; l'écol
+ e hanafite permet un équivalent en argent\, que beaucoup de mosquées fix
+ ent\n• La verser au plus tard avant la prière de l'Aïd \; il est perm
+ is de la donner un ou deux jours avant (Boukhari)\n• Commencer le takbir
+  dès l'annonce de l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'
+ à la prière (sourate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\,
+  mettre ses plus beaux habits \; les hommes se parfument\n• Manger quel
+ ques dattes\, en nombre impair\, avant de sortir (Boukhari)\n• Répéter
+  le takbir à voix haute en allant à la prière : « Allahou akbar\, Al
+ lahou akbar\, la ilaha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa 
+ lillahi l-hamd »\n\nLa prière\n• Assister à la prière de l'Aïd\, d
+ eux unités après le lever du soleil\, puis écouter le sermon \; femmes
+  et enfants y sont invités (Boukhari\, Muslim)\n• Rentrer par un autre 
+ chemin qu'à l'aller (Boukhari)\n\nLe reste de la journée\n• Se souhait
+ er : « Taqabbala Allahou minna wa minkoum »\, comme le faisaient les 
+ compagnons (rapporté par Joubayr ibn Noufayr)\n• Rendre visite à ses p
+ arents et à ses proches\, et renouer les liens rompus : c'est demandé e
+ n tout temps\n• Se réjouir en famille : le jour de l'Aïd\, le Prophè
+ te ﷺ a laissé chanter deux jeunes filles chez lui et a dit : « Chaqu
+ e peuple a sa fête\, et voici notre fête » (Boukhari\, Muslim) \; ce 
+ jour-là\, le jeûne est interdit\n\n1 Chawwal 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1368,8 +1360,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
  tres\, jour de jeûne recommandé parmi les dix premiers jours.\n\nÀ fair
  e\n• Ce jour-là\, les pèlerins partent pour Mina et commencent les rit
  es du Hajj\n• Jeûner si possible\n• Continuer le takbir et le dhikr\n
- • Se préparer pour le jour de Arafat : fixer ses invocations à l'avan
- ce\n\n8 Dhou al-hijja 1446
+ \n8 Dhou al-hijja 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1382,15 +1373,15 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
   l'invocation.\n\nÀ faire\n• Jeûner\, si l'on n'est pas pèlerin : ce
   jeûne expie les péchés de l'année passée et de l'année à venir (Mu
- slim)\n• Consacrer la journée à l'invocation\, surtout de l'après-mid
- i au maghrib : « La meilleure invocation est celle du jour de Arafat 
- » (Tirmidhi)\n• Répéter : « La ilaha illa Allah wahdahou la charik
- a lah\, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qad
- ir » (Tirmidhi)\n• Demander pardon : aucun jour Allah n'affranchit au
- tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
- e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
- e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\n9 Dhou al-hijja 1446
+ slim)\n• Consacrer toute la journée à l'invocation : « La meilleure
+  invocation est celle du jour de Arafat » (Tirmidhi)\n• Répéter : 
+ « La ilaha illa Allah wahdahou la charika lah\, lahou l-moulkou wa lahou
+  l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)\n• Demander 
+ pardon : aucun jour Allah n'affranchit autant de gens du Feu (Muslim)\n
+ • Commencer le takbir après chaque prière obligatoire\, dès le fajr\,
+  jusqu'à l'asr du 13 : c'était la pratique de 'Ali et d'Ibn Mas'oud\n
+ • Préparer l'Aïd du lendemain : habits\, sacrifice\, visites\n\n9 Dho
+ u al-hijja 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1435,8 +1426,9 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  en manger\, en offrir aux proches\, en donner aux pauvres\, souvent par ti
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
- la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\n10 Dhou al-hijja 1446
+ la Allahou minna wa minkoum »\, comme le faisaient les compagnons\, et r
+ endre visite à ses proches \; ce jour-là\, le jeûne est interdit\n\n10
+  Dhou al-hijja 1446
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1604,23 +1596,6 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
  r de sa naissance et du début de la révélation (Muslim)\n• Pour ce je
  ûne surérogatoire\, l'intention peut être prise dans la matinée si l'o
  n n'a rien mangé depuis l'aube (Muslim)\n\n27 Dhou al-hijja 1446
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nouv-1447-1@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250626
-DTEND;VALUE=DATE:20250627
-SUMMARY:📅 Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n\nÀ faire\n• Aucune prière ni célébrati
- on particulière n'est prescrite pour ce jour\n• Faire le bilan de l'ann
- ée écoulée et prendre de bonnes résolutions\n• Mouharram est l'un de
- s quatre mois sacrés : y éviter encore plus les péchés et l'injustice
-  (sourate at-Tawba\, 36)\n• Jeûner pendant Mouharram : c'est le meille
- ur mois pour jeûner après le Ramadan (Muslim)\n• Prévoir le jeûne de
-  Tassou'a et d'Achoura\, les 9 et 10\n\n1 Mouharram 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3640,19 +3615,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:badr-1447-9@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260306
-DTEND;VALUE=DATE:20260307
-SUMMARY:📖 Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n\nÀ faire\n• Aucun acte n'est
-  prescrit pour cette date\n• Lire le récit de la bataille dans la soura
- te al-Anfal\n• Méditer la confiance en Allah des premiers musulmans\, p
- eu nombreux face à une armée trois fois plus grande\n\n17 Ramadan 1447
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jum-1447-9-20260306@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260306
@@ -3766,11 +3728,11 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:qadr27-1447-9@calendrier-musulman
+UID:nuit-27-1447-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:✨ 27e nuit\, Laylat al-Qadr ?
+SUMMARY:✨ Nuit du 27
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n\nÀ faire\n• Commencer d
@@ -3824,25 +3786,29 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  la prière de l'Aïd. Jeûner ce jour est interdit.\n\nÀ faire\n\nAvant l
  'Aïd\n• Verser la zakat al-fitr pour chaque personne du foyer\, enfants
   compris : un sa' (environ 2\,5 à 3 kg) de nourriture de base comme le b
- lé\, le riz ou les dattes (Boukhari\, Muslim)\n• Beaucoup de mosquées 
- en fixent un équivalent en argent\, selon l'avis hanafite\n• La verser 
- au plus tard avant la prière de l'Aïd \; il est permis de la donner un 
- ou deux jours avant (Boukhari)\n• Commencer le takbir dès l'annonce de 
- l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'à la prière (sour
- ate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\, mettre ses plus be
- aux habits \; les hommes se parfument\n• Manger quelques dattes\, en no
- mbre impair\, avant de sortir (Boukhari)\n• Répéter le takbir à voix 
- haute en allant à la prière : « Allahou akbar\, Allahou akbar\, la il
- aha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa lillahi l-hamd »\
- n\nLa prière\n• Assister à la prière de l'Aïd\, deux unités après 
- le lever du soleil\, puis écouter le sermon \; femmes et enfants y sont 
- invités (Boukhari\, Muslim)\n• Rentrer par un autre chemin qu'à l'alle
- r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
-  Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
- proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
- à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
- hawwal 1447
+ lé\, le riz ou les dattes (Boukhari\, Muslim)\n• La majorité des savan
+ ts demandent de la donner en nourriture\, comme dans le hadith \; l'écol
+ e hanafite permet un équivalent en argent\, que beaucoup de mosquées fix
+ ent\n• La verser au plus tard avant la prière de l'Aïd \; il est perm
+ is de la donner un ou deux jours avant (Boukhari)\n• Commencer le takbir
+  dès l'annonce de l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'
+ à la prière (sourate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\,
+  mettre ses plus beaux habits \; les hommes se parfument\n• Manger quel
+ ques dattes\, en nombre impair\, avant de sortir (Boukhari)\n• Répéter
+  le takbir à voix haute en allant à la prière : « Allahou akbar\, Al
+ lahou akbar\, la ilaha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa 
+ lillahi l-hamd »\n\nLa prière\n• Assister à la prière de l'Aïd\, d
+ eux unités après le lever du soleil\, puis écouter le sermon \; femmes
+  et enfants y sont invités (Boukhari\, Muslim)\n• Rentrer par un autre 
+ chemin qu'à l'aller (Boukhari)\n\nLe reste de la journée\n• Se souhait
+ er : « Taqabbala Allahou minna wa minkoum »\, comme le faisaient les 
+ compagnons (rapporté par Joubayr ibn Noufayr)\n• Rendre visite à ses p
+ arents et à ses proches\, et renouer les liens rompus : c'est demandé e
+ n tout temps\n• Se réjouir en famille : le jour de l'Aïd\, le Prophè
+ te ﷺ a laissé chanter deux jeunes filles chez lui et a dit : « Chaqu
+ e peuple a sa fête\, et voici notre fête » (Boukhari\, Muslim) \; ce 
+ jour-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la v
+ ue du croissant : elle peut changer d'un jour.\n\n1 Chawwal 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4437,8 +4403,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
  tres\, jour de jeûne recommandé parmi les dix premiers jours.\n\nÀ fair
  e\n• Ce jour-là\, les pèlerins partent pour Mina et commencent les rit
  es du Hajj\n• Jeûner si possible\n• Continuer le takbir et le dhikr\n
- • Se préparer pour le jour de Arafat : fixer ses invocations à l'avan
- ce\n\n8 Dhou al-hijja 1447
+ \n8 Dhou al-hijja 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4467,16 +4432,16 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
   l'invocation.\n\nÀ faire\n• Jeûner\, si l'on n'est pas pèlerin : ce
   jeûne expie les péchés de l'année passée et de l'année à venir (Mu
- slim)\n• Consacrer la journée à l'invocation\, surtout de l'après-mid
- i au maghrib : « La meilleure invocation est celle du jour de Arafat 
- » (Tirmidhi)\n• Répéter : « La ilaha illa Allah wahdahou la charik
- a lah\, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qad
- ir » (Tirmidhi)\n• Demander pardon : aucun jour Allah n'affranchit au
- tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
- e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
- e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
- t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1447
+ slim)\n• Consacrer toute la journée à l'invocation : « La meilleure
+  invocation est celle du jour de Arafat » (Tirmidhi)\n• Répéter : 
+ « La ilaha illa Allah wahdahou la charika lah\, lahou l-moulkou wa lahou
+  l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)\n• Demander 
+ pardon : aucun jour Allah n'affranchit autant de gens du Feu (Muslim)\n
+ • Commencer le takbir après chaque prière obligatoire\, dès le fajr\,
+  jusqu'à l'asr du 13 : c'était la pratique de 'Ali et d'Ibn Mas'oud\n
+ • Préparer l'Aïd du lendemain : habits\, sacrifice\, visites\n\nDate 
+ calculée\, à confirmer à la vue du croissant : elle peut changer d'un 
+ jour.\n\n9 Dhou al-hijja 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4505,9 +4470,10 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  en manger\, en offrir aux proches\, en donner aux pauvres\, souvent par ti
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
- la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
- du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1447
+ la Allahou minna wa minkoum »\, comme le faisaient les compagnons\, et r
+ endre visite à ses proches \; ce jour-là\, le jeûne est interdit\n\nDa
+ te calculée\, à confirmer à la vue du croissant : elle peut changer d'
+ un jour.\n\n10 Dhou al-hijja 1447
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4691,23 +4657,6 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
  r de sa naissance et du début de la révélation (Muslim)\n• Pour ce je
  ûne surérogatoire\, l'intention peut être prise dans la matinée si l'o
  n n'a rien mangé depuis l'aube (Muslim)\n\n29 Dhou al-hijja 1447
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nouv-1448-1@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:📅 Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n\nÀ faire\n• Aucune prière ni célébrati
- on particulière n'est prescrite pour ce jour\n• Faire le bilan de l'ann
- ée écoulée et prendre de bonnes résolutions\n• Mouharram est l'un de
- s quatre mois sacrés : y éviter encore plus les péchés et l'injustice
-  (sourate at-Tawba\, 36)\n• Jeûner pendant Mouharram : c'est le meille
- ur mois pour jeûner après le Ramadan (Muslim)\n• Prévoir le jeûne de
-  Tassou'a et d'Achoura\, les 9 et 10\n\n1 Mouharram 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6711,19 +6660,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:badr-1448-9@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:📖 Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n\nÀ faire\n• Aucun acte n'est
-  prescrit pour cette date\n• Lire le récit de la bataille dans la soura
- te al-Anfal\n• Méditer la confiance en Allah des premiers musulmans\, p
- eu nombreux face à une armée trois fois plus grande\n\n17 Ramadan 1448
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jum-1448-9-20270226@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270226
@@ -6837,11 +6773,11 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:qadr27-1448-9@calendrier-musulman
+UID:nuit-27-1448-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:✨ 27e nuit\, Laylat al-Qadr ?
+SUMMARY:✨ Nuit du 27
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n\nÀ faire\n• Commencer d
@@ -6895,25 +6831,29 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  la prière de l'Aïd. Jeûner ce jour est interdit.\n\nÀ faire\n\nAvant l
  'Aïd\n• Verser la zakat al-fitr pour chaque personne du foyer\, enfants
   compris : un sa' (environ 2\,5 à 3 kg) de nourriture de base comme le b
- lé\, le riz ou les dattes (Boukhari\, Muslim)\n• Beaucoup de mosquées 
- en fixent un équivalent en argent\, selon l'avis hanafite\n• La verser 
- au plus tard avant la prière de l'Aïd \; il est permis de la donner un 
- ou deux jours avant (Boukhari)\n• Commencer le takbir dès l'annonce de 
- l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'à la prière (sour
- ate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\, mettre ses plus be
- aux habits \; les hommes se parfument\n• Manger quelques dattes\, en no
- mbre impair\, avant de sortir (Boukhari)\n• Répéter le takbir à voix 
- haute en allant à la prière : « Allahou akbar\, Allahou akbar\, la il
- aha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa lillahi l-hamd »\
- n\nLa prière\n• Assister à la prière de l'Aïd\, deux unités après 
- le lever du soleil\, puis écouter le sermon \; femmes et enfants y sont 
- invités (Boukhari\, Muslim)\n• Rentrer par un autre chemin qu'à l'alle
- r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
-  Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
- proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
- à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
- hawwal 1448
+ lé\, le riz ou les dattes (Boukhari\, Muslim)\n• La majorité des savan
+ ts demandent de la donner en nourriture\, comme dans le hadith \; l'écol
+ e hanafite permet un équivalent en argent\, que beaucoup de mosquées fix
+ ent\n• La verser au plus tard avant la prière de l'Aïd \; il est perm
+ is de la donner un ou deux jours avant (Boukhari)\n• Commencer le takbir
+  dès l'annonce de l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'
+ à la prière (sourate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\,
+  mettre ses plus beaux habits \; les hommes se parfument\n• Manger quel
+ ques dattes\, en nombre impair\, avant de sortir (Boukhari)\n• Répéter
+  le takbir à voix haute en allant à la prière : « Allahou akbar\, Al
+ lahou akbar\, la ilaha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa 
+ lillahi l-hamd »\n\nLa prière\n• Assister à la prière de l'Aïd\, d
+ eux unités après le lever du soleil\, puis écouter le sermon \; femmes
+  et enfants y sont invités (Boukhari\, Muslim)\n• Rentrer par un autre 
+ chemin qu'à l'aller (Boukhari)\n\nLe reste de la journée\n• Se souhait
+ er : « Taqabbala Allahou minna wa minkoum »\, comme le faisaient les 
+ compagnons (rapporté par Joubayr ibn Noufayr)\n• Rendre visite à ses p
+ arents et à ses proches\, et renouer les liens rompus : c'est demandé e
+ n tout temps\n• Se réjouir en famille : le jour de l'Aïd\, le Prophè
+ te ﷺ a laissé chanter deux jeunes filles chez lui et a dit : « Chaqu
+ e peuple a sa fête\, et voici notre fête » (Boukhari\, Muslim) \; ce 
+ jour-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la v
+ ue du croissant : elle peut changer d'un jour.\n\n1 Chawwal 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7504,8 +7444,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
  tres\, jour de jeûne recommandé parmi les dix premiers jours.\n\nÀ fair
  e\n• Ce jour-là\, les pèlerins partent pour Mina et commencent les rit
  es du Hajj\n• Jeûner si possible\n• Continuer le takbir et le dhikr\n
- • Se préparer pour le jour de Arafat : fixer ses invocations à l'avan
- ce\n\n8 Dhou al-hijja 1448
+ \n8 Dhou al-hijja 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7538,16 +7477,16 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
   l'invocation.\n\nÀ faire\n• Jeûner\, si l'on n'est pas pèlerin : ce
   jeûne expie les péchés de l'année passée et de l'année à venir (Mu
- slim)\n• Consacrer la journée à l'invocation\, surtout de l'après-mid
- i au maghrib : « La meilleure invocation est celle du jour de Arafat 
- » (Tirmidhi)\n• Répéter : « La ilaha illa Allah wahdahou la charik
- a lah\, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qad
- ir » (Tirmidhi)\n• Demander pardon : aucun jour Allah n'affranchit au
- tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
- e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
- e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
- t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1448
+ slim)\n• Consacrer toute la journée à l'invocation : « La meilleure
+  invocation est celle du jour de Arafat » (Tirmidhi)\n• Répéter : 
+ « La ilaha illa Allah wahdahou la charika lah\, lahou l-moulkou wa lahou
+  l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)\n• Demander 
+ pardon : aucun jour Allah n'affranchit autant de gens du Feu (Muslim)\n
+ • Commencer le takbir après chaque prière obligatoire\, dès le fajr\,
+  jusqu'à l'asr du 13 : c'était la pratique de 'Ali et d'Ibn Mas'oud\n
+ • Préparer l'Aïd du lendemain : habits\, sacrifice\, visites\n\nDate 
+ calculée\, à confirmer à la vue du croissant : elle peut changer d'un 
+ jour.\n\n9 Dhou al-hijja 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7576,9 +7515,10 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  en manger\, en offrir aux proches\, en donner aux pauvres\, souvent par ti
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
- la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
- du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1448
+ la Allahou minna wa minkoum »\, comme le faisaient les compagnons\, et r
+ endre visite à ses proches \; ce jour-là\, le jeûne est interdit\n\nDa
+ te calculée\, à confirmer à la vue du croissant : elle peut changer d'
+ un jour.\n\n10 Dhou al-hijja 1448
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7762,23 +7702,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
  lutations sur le Prophète ﷺ (Abou Dawoud)\n• Chercher l'heure où l'i
  nvocation est exaucée\, surtout la dernière heure avant le maghrib (Abou
   Dawoud)\n\n29 Dhou al-hijja 1448
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nouv-1449-1@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
-SUMMARY:📅 Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n\nÀ faire\n• Aucune prière ni célébrati
- on particulière n'est prescrite pour ce jour\n• Faire le bilan de l'ann
- ée écoulée et prendre de bonnes résolutions\n• Mouharram est l'un de
- s quatre mois sacrés : y éviter encore plus les péchés et l'injustice
-  (sourate at-Tawba\, 36)\n• Jeûner pendant Mouharram : c'est le meille
- ur mois pour jeûner après le Ramadan (Muslim)\n• Prévoir le jeûne de
-  Tassou'a et d'Achoura\, les 9 et 10\n\n1 Mouharram 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9798,19 +9721,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:badr-1449-9@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20280213
-DTEND;VALUE=DATE:20280214
-SUMMARY:📖 Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n\nÀ faire\n• Aucun acte n'est
-  prescrit pour cette date\n• Lire le récit de la bataille dans la soura
- te al-Anfal\n• Méditer la confiance en Allah des premiers musulmans\, p
- eu nombreux face à une armée trois fois plus grande\n\n17 Ramadan 1449
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dixn-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280217
@@ -9904,11 +9814,11 @@ DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:qadr27-1449-9@calendrier-musulman
+UID:nuit-27-1449-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
-SUMMARY:✨ 27e nuit\, Laylat al-Qadr ?
+SUMMARY:✨ Nuit du 27
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n\nÀ faire\n• Commencer d
@@ -9982,25 +9892,29 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  la prière de l'Aïd. Jeûner ce jour est interdit.\n\nÀ faire\n\nAvant l
  'Aïd\n• Verser la zakat al-fitr pour chaque personne du foyer\, enfants
   compris : un sa' (environ 2\,5 à 3 kg) de nourriture de base comme le b
- lé\, le riz ou les dattes (Boukhari\, Muslim)\n• Beaucoup de mosquées 
- en fixent un équivalent en argent\, selon l'avis hanafite\n• La verser 
- au plus tard avant la prière de l'Aïd \; il est permis de la donner un 
- ou deux jours avant (Boukhari)\n• Commencer le takbir dès l'annonce de 
- l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'à la prière (sour
- ate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\, mettre ses plus be
- aux habits \; les hommes se parfument\n• Manger quelques dattes\, en no
- mbre impair\, avant de sortir (Boukhari)\n• Répéter le takbir à voix 
- haute en allant à la prière : « Allahou akbar\, Allahou akbar\, la il
- aha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa lillahi l-hamd »\
- n\nLa prière\n• Assister à la prière de l'Aïd\, deux unités après 
- le lever du soleil\, puis écouter le sermon \; femmes et enfants y sont 
- invités (Boukhari\, Muslim)\n• Rentrer par un autre chemin qu'à l'alle
- r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
-  Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
- proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
- à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
- hawwal 1449
+ lé\, le riz ou les dattes (Boukhari\, Muslim)\n• La majorité des savan
+ ts demandent de la donner en nourriture\, comme dans le hadith \; l'écol
+ e hanafite permet un équivalent en argent\, que beaucoup de mosquées fix
+ ent\n• La verser au plus tard avant la prière de l'Aïd \; il est perm
+ is de la donner un ou deux jours avant (Boukhari)\n• Commencer le takbir
+  dès l'annonce de l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'
+ à la prière (sourate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\,
+  mettre ses plus beaux habits \; les hommes se parfument\n• Manger quel
+ ques dattes\, en nombre impair\, avant de sortir (Boukhari)\n• Répéter
+  le takbir à voix haute en allant à la prière : « Allahou akbar\, Al
+ lahou akbar\, la ilaha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa 
+ lillahi l-hamd »\n\nLa prière\n• Assister à la prière de l'Aïd\, d
+ eux unités après le lever du soleil\, puis écouter le sermon \; femmes
+  et enfants y sont invités (Boukhari\, Muslim)\n• Rentrer par un autre 
+ chemin qu'à l'aller (Boukhari)\n\nLe reste de la journée\n• Se souhait
+ er : « Taqabbala Allahou minna wa minkoum »\, comme le faisaient les 
+ compagnons (rapporté par Joubayr ibn Noufayr)\n• Rendre visite à ses p
+ arents et à ses proches\, et renouer les liens rompus : c'est demandé e
+ n tout temps\n• Se réjouir en famille : le jour de l'Aïd\, le Prophè
+ te ﷺ a laissé chanter deux jeunes filles chez lui et a dit : « Chaqu
+ e peuple a sa fête\, et voici notre fête » (Boukhari\, Muslim) \; ce 
+ jour-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la v
+ ue du croissant : elle peut changer d'un jour.\n\n1 Chawwal 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10591,8 +10505,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
  tres\, jour de jeûne recommandé parmi les dix premiers jours.\n\nÀ fair
  e\n• Ce jour-là\, les pèlerins partent pour Mina et commencent les rit
  es du Hajj\n• Jeûner si possible\n• Continuer le takbir et le dhikr\n
- • Se préparer pour le jour de Arafat : fixer ses invocations à l'avan
- ce\n\n8 Dhou al-hijja 1449
+ \n8 Dhou al-hijja 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10605,16 +10518,16 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
   l'invocation.\n\nÀ faire\n• Jeûner\, si l'on n'est pas pèlerin : ce
   jeûne expie les péchés de l'année passée et de l'année à venir (Mu
- slim)\n• Consacrer la journée à l'invocation\, surtout de l'après-mid
- i au maghrib : « La meilleure invocation est celle du jour de Arafat 
- » (Tirmidhi)\n• Répéter : « La ilaha illa Allah wahdahou la charik
- a lah\, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qad
- ir » (Tirmidhi)\n• Demander pardon : aucun jour Allah n'affranchit au
- tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
- e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
- e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
- t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1449
+ slim)\n• Consacrer toute la journée à l'invocation : « La meilleure
+  invocation est celle du jour de Arafat » (Tirmidhi)\n• Répéter : 
+ « La ilaha illa Allah wahdahou la charika lah\, lahou l-moulkou wa lahou
+  l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)\n• Demander 
+ pardon : aucun jour Allah n'affranchit autant de gens du Feu (Muslim)\n
+ • Commencer le takbir après chaque prière obligatoire\, dès le fajr\,
+  jusqu'à l'asr du 13 : c'était la pratique de 'Ali et d'Ibn Mas'oud\n
+ • Préparer l'Aïd du lendemain : habits\, sacrifice\, visites\n\nDate 
+ calculée\, à confirmer à la vue du croissant : elle peut changer d'un 
+ jour.\n\n9 Dhou al-hijja 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10659,9 +10572,10 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  en manger\, en offrir aux proches\, en donner aux pauvres\, souvent par ti
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
- la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
- du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1449
+ la Allahou minna wa minkoum »\, comme le faisaient les compagnons\, et r
+ endre visite à ses proches \; ce jour-là\, le jeûne est interdit\n\nDa
+ te calculée\, à confirmer à la vue du croissant : elle peut changer d'
+ un jour.\n\n10 Dhou al-hijja 1449
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10829,23 +10743,6 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
  r de sa naissance et du début de la révélation (Muslim)\n• Pour ce je
  ûne surérogatoire\, l'intention peut être prise dans la matinée si l'o
  n n'a rien mangé depuis l'aube (Muslim)\n\n27 Dhou al-hijja 1449
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nouv-1450-1@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20280525
-DTEND;VALUE=DATE:20280526
-SUMMARY:📅 Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n\nÀ faire\n• Aucune prière ni célébrati
- on particulière n'est prescrite pour ce jour\n• Faire le bilan de l'ann
- ée écoulée et prendre de bonnes résolutions\n• Mouharram est l'un de
- s quatre mois sacrés : y éviter encore plus les péchés et l'injustice
-  (sourate at-Tawba\, 36)\n• Jeûner pendant Mouharram : c'est le meille
- ur mois pour jeûner après le Ramadan (Muslim)\n• Prévoir le jeûne de
-  Tassou'a et d'Achoura\, les 9 et 10\n\n1 Mouharram 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12865,19 +12762,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:badr-1450-9@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20290201
-DTEND;VALUE=DATE:20290202
-SUMMARY:📖 Bataille de Badr
-DESCRIPTION:Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple
-  commémoration\, sans rite particulier.\n\nÀ faire\n• Aucun acte n'est
-  prescrit pour cette date\n• Lire le récit de la bataille dans la soura
- te al-Anfal\n• Méditer la confiance en Allah des premiers musulmans\, p
- eu nombreux face à une armée trois fois plus grande\n\n17 Ramadan 1450
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jum-1450-9-20290202@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20290202
@@ -12991,11 +12875,11 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:qadr27-1450-9@calendrier-musulman
+UID:nuit-27-1450-9@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20290211
 DTEND;VALUE=DATE:20290212
-SUMMARY:✨ 27e nuit\, Laylat al-Qadr ?
+SUMMARY:✨ Nuit du 27
 DESCRIPTION:Laylat al-Qadr est « meilleure que mille mois » (sourate 97).
   On la recherche dans les nuits impaires des dix derniers jours \; chaque 
  nuit commence au coucher du soleil la veille.\n\nÀ faire\n• Commencer d
@@ -13049,25 +12933,29 @@ DESCRIPTION:Fête de la rupture du jeûne. La zakat al-fitr se verse avant
  la prière de l'Aïd. Jeûner ce jour est interdit.\n\nÀ faire\n\nAvant l
  'Aïd\n• Verser la zakat al-fitr pour chaque personne du foyer\, enfants
   compris : un sa' (environ 2\,5 à 3 kg) de nourriture de base comme le b
- lé\, le riz ou les dattes (Boukhari\, Muslim)\n• Beaucoup de mosquées 
- en fixent un équivalent en argent\, selon l'avis hanafite\n• La verser 
- au plus tard avant la prière de l'Aïd \; il est permis de la donner un 
- ou deux jours avant (Boukhari)\n• Commencer le takbir dès l'annonce de 
- l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'à la prière (sour
- ate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\, mettre ses plus be
- aux habits \; les hommes se parfument\n• Manger quelques dattes\, en no
- mbre impair\, avant de sortir (Boukhari)\n• Répéter le takbir à voix 
- haute en allant à la prière : « Allahou akbar\, Allahou akbar\, la il
- aha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa lillahi l-hamd »\
- n\nLa prière\n• Assister à la prière de l'Aïd\, deux unités après 
- le lever du soleil\, puis écouter le sermon \; femmes et enfants y sont 
- invités (Boukhari\, Muslim)\n• Rentrer par un autre chemin qu'à l'alle
- r (Boukhari)\n\nLe reste de la journée\n• Se souhaiter : « Taqabbala
-  Allahou minna wa minkoum »\n• Rendre visite à ses parents et à ses 
- proches\, et renouer les liens rompus\n• Faire plaisir à sa famille et 
- aux enfants \; ce jour-là\, le jeûne est interdit\n\nDate calculée\, 
- à confirmer à la vue du croissant : elle peut changer d'un jour.\n\n1 C
- hawwal 1450
+ lé\, le riz ou les dattes (Boukhari\, Muslim)\n• La majorité des savan
+ ts demandent de la donner en nourriture\, comme dans le hadith \; l'écol
+ e hanafite permet un équivalent en argent\, que beaucoup de mosquées fix
+ ent\n• La verser au plus tard avant la prière de l'Aïd \; il est perm
+ is de la donner un ou deux jours avant (Boukhari)\n• Commencer le takbir
+  dès l'annonce de l'Aïd\, au coucher du soleil\, et le poursuivre jusqu'
+ à la prière (sourate al-Baqara\, 185)\n\nLe matin\n• Faire le ghousl\,
+  mettre ses plus beaux habits \; les hommes se parfument\n• Manger quel
+ ques dattes\, en nombre impair\, avant de sortir (Boukhari)\n• Répéter
+  le takbir à voix haute en allant à la prière : « Allahou akbar\, Al
+ lahou akbar\, la ilaha illa Allah\, wa Allahou akbar\, Allahou akbar\, wa 
+ lillahi l-hamd »\n\nLa prière\n• Assister à la prière de l'Aïd\, d
+ eux unités après le lever du soleil\, puis écouter le sermon \; femmes
+  et enfants y sont invités (Boukhari\, Muslim)\n• Rentrer par un autre 
+ chemin qu'à l'aller (Boukhari)\n\nLe reste de la journée\n• Se souhait
+ er : « Taqabbala Allahou minna wa minkoum »\, comme le faisaient les 
+ compagnons (rapporté par Joubayr ibn Noufayr)\n• Rendre visite à ses p
+ arents et à ses proches\, et renouer les liens rompus : c'est demandé e
+ n tout temps\n• Se réjouir en famille : le jour de l'Aïd\, le Prophè
+ te ﷺ a laissé chanter deux jeunes filles chez lui et a dit : « Chaqu
+ e peuple a sa fête\, et voici notre fête » (Boukhari\, Muslim) \; ce 
+ jour-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la v
+ ue du croissant : elle peut changer d'un jour.\n\n1 Chawwal 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13678,8 +13566,7 @@ DESCRIPTION:Yawm at-Tarwiya : les pèlerins se rendent à Mina. Pour les au
  tres\, jour de jeûne recommandé parmi les dix premiers jours.\n\nÀ fair
  e\n• Ce jour-là\, les pèlerins partent pour Mina et commencent les rit
  es du Hajj\n• Jeûner si possible\n• Continuer le takbir et le dhikr\n
- • Se préparer pour le jour de Arafat : fixer ses invocations à l'avan
- ce\n\n8 Dhou al-hijja 1450
+ \n8 Dhou al-hijja 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13692,16 +13579,16 @@ DESCRIPTION:Pour qui n'est pas en pèlerinage\, ce jeûne expie les péché
  s de l'année passée et de l'année à venir (Muslim). Meilleur jour pour
   l'invocation.\n\nÀ faire\n• Jeûner\, si l'on n'est pas pèlerin : ce
   jeûne expie les péchés de l'année passée et de l'année à venir (Mu
- slim)\n• Consacrer la journée à l'invocation\, surtout de l'après-mid
- i au maghrib : « La meilleure invocation est celle du jour de Arafat 
- » (Tirmidhi)\n• Répéter : « La ilaha illa Allah wahdahou la charik
- a lah\, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qad
- ir » (Tirmidhi)\n• Demander pardon : aucun jour Allah n'affranchit au
- tant de gens du Feu (Muslim)\n• Commencer le takbir après chaque prièr
- e obligatoire\, dès le fajr\, jusqu'à l'asr du 13 : c'était la pratiqu
- e de 'Ali et d'Ibn Mas'oud\n• Préparer l'Aïd du lendemain : habits\, 
- sacrifice\, visites\n\nDate calculée\, à confirmer à la vue du croissan
- t : elle peut changer d'un jour.\n\n9 Dhou al-hijja 1450
+ slim)\n• Consacrer toute la journée à l'invocation : « La meilleure
+  invocation est celle du jour de Arafat » (Tirmidhi)\n• Répéter : 
+ « La ilaha illa Allah wahdahou la charika lah\, lahou l-moulkou wa lahou
+  l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)\n• Demander 
+ pardon : aucun jour Allah n'affranchit autant de gens du Feu (Muslim)\n
+ • Commencer le takbir après chaque prière obligatoire\, dès le fajr\,
+  jusqu'à l'asr du 13 : c'était la pratique de 'Ali et d'Ibn Mas'oud\n
+ • Préparer l'Aïd du lendemain : habits\, sacrifice\, visites\n\nDate 
+ calculée\, à confirmer à la vue du croissant : elle peut changer d'un 
+ jour.\n\n9 Dhou al-hijja 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13746,9 +13633,10 @@ DESCRIPTION:Fête du sacrifice. Prière de l'Aïd\, puis sacrifice (oudhiya
  en manger\, en offrir aux proches\, en donner aux pauvres\, souvent par ti
  ers\n• Ne pas payer le boucher avec la viande ou la peau du sacrifice (B
  oukhari\, Muslim)\n\nLe reste de la journée\n• Se souhaiter « Taqabba
- la Allahou minna wa minkoum » et rendre visite à ses proches \; ce jou
- r-là\, le jeûne est interdit\n\nDate calculée\, à confirmer à la vue 
- du croissant : elle peut changer d'un jour.\n\n10 Dhou al-hijja 1450
+ la Allahou minna wa minkoum »\, comme le faisaient les compagnons\, et r
+ endre visite à ses proches \; ce jour-là\, le jeûne est interdit\n\nDa
+ te calculée\, à confirmer à la vue du croissant : elle peut changer d'
+ un jour.\n\n10 Dhou al-hijja 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13916,23 +13804,6 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
  lutations sur le Prophète ﷺ (Abou Dawoud)\n• Chercher l'heure où l'i
  nvocation est exaucée\, surtout la dernière heure avant le maghrib (Abou
   Dawoud)\n\n27 Dhou al-hijja 1450
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nouv-1451-1@calendrier-musulman
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20290514
-DTEND;VALUE=DATE:20290515
-SUMMARY:📅 Nouvel an hégirien
-DESCRIPTION:Début de l'année hégirienne\, en souvenir de l'Hégire de 62
- 2. Pas de rite particulier \; Mouharram est le meilleur mois pour jeûner 
- après le Ramadan (Muslim).\n\nÀ faire\n• Aucune prière ni célébrati
- on particulière n'est prescrite pour ce jour\n• Faire le bilan de l'ann
- ée écoulée et prendre de bonnes résolutions\n• Mouharram est l'un de
- s quatre mois sacrés : y éviter encore plus les péchés et l'injustice
-  (sourate at-Tawba\, 36)\n• Jeûner pendant Mouharram : c'est le meille
- ur mois pour jeûner après le Ramadan (Muslim)\n• Prévoir le jeûne de
-  Tassou'a et d'Achoura\, les 9 et 10\n\n1 Mouharram 1451
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -21,8 +21,7 @@ const debut = new Date(an - 1, 0, 1, 12);
 const fin = new Date(an + 4, 0, 1, 12);
 const n = CM.days(debut, fin);
 const stamp = new Date(an, 0, 1, 0, 0);
-const tout = { ram: 1, fete: 1, sun: 1, int: 1, nuit: 1, heb: 1, disc: 1 };
-const essentiel = Object.assign({}, tout, { disc: 0 });
+const tout = { ram: 1, fete: 1, sun: 1, int: 1, nuit: 1, heb: 1 };
 
 const dossier = path.join(__dirname, "..", "ics");
 fs.mkdirSync(dossier, { recursive: true });
@@ -44,7 +43,8 @@ for (const pays of Object.keys(ANNONCES)) {
     // Anciennes adresses, gardées pour les abonnements déjà en place.
     ecrire("calendrier-musulman.ics", C.ics(debut, n, { stamp, on: tout, nom, hebdo: true }));
     ecrire("calendrier-musulman-rappels.ics", C.ics(debut, n, { stamp, on: tout, nom, hebdo: true, rappel: true }));
-    ecrire("calendrier-musulman-sans-commemorations.ics", C.ics(debut, n, { stamp, on: essentiel, nom, hebdo: true }));
+    // Les commémorations ont été retirées : ce fichier est désormais identique au précédent.
+    ecrire("calendrier-musulman-sans-commemorations.ics", C.ics(debut, n, { stamp, on: tout, nom, hebdo: true }));
   }
 }
 console.log(total + " fichier(s) mis à jour, période " + debut.getFullYear() + "–" + (fin.getFullYear() - 1) + ", calendrier " + CM.calendrier);

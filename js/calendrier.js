@@ -9,7 +9,7 @@
 })(typeof self !== "undefined" ? self : this, function (LANGUES) {
   "use strict";
 
-  const CATS = ["ram", "fete", "sun", "int", "nuit", "heb", "disc"];
+  const CATS = ["ram", "fete", "sun", "int", "nuit", "heb"];
 
   // ---- Dates (toujours à midi, heure locale, pour éviter les pièges de fuseau) ----
   const add = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n, 12);
@@ -88,7 +88,7 @@
           id, cat, t, gt, desc: T.desc[op.desc || id],
           faire: id === "interdit" ? [] : (T.faire && T.faire[op.desc || id]) || [],
           g: id + (op.n ? "-" + op.n : "") + "|" + h.y + "|" + m,
-          major: !!op.major, minor: !!op.minor, disc: !!op.disc, grille: op.grille !== false, rappel: !!op.rappel,
+          major: !!op.major, minor: !!op.minor, grille: op.grille !== false, rappel: !!op.rappel,
           // Grandes dates qui dépendent de la vue du croissant : à confirmer tant qu'aucune annonce n'est enregistrée.
           aConfirmer: !!op.conf && !AJ.some(a => a.Y === h.y && a.M === m),
           jeune: cat === "ram" || cat === "sun" || cat === "heb" && id !== "jum"
@@ -97,9 +97,8 @@
       if (m === 9) {
         e("ram", "ram", { major: true, conf: true });
         if (d >= 21) e("dixn", "nuit", { major: d === 21 });
-        if (d === 27) e("qadr27", "nuit", { desc: "qadr" });
-        else if ([21, 23, 25, 29].includes(d)) e("nuit", "nuit", { desc: "qadr", n: d, minor: true, grille: false });
-        if (d === 17) e("badr", "nuit", { minor: true, grille: false });
+        // Nuits impaires, toutes à égalité : la date exacte de Laylat al-Qadr n'est pas connue.
+        if ([21, 23, 25, 27, 29].includes(d)) e("nuit", "nuit", { desc: "qadr", n: d, minor: true, grille: false });
       }
       if (m === 10) {
         if (d === 1) { e("fitr", "fete", { major: true, conf: true }); e("interdit", "int", { desc: "fitr", n: "fitr", minor: true }); }
@@ -113,21 +112,17 @@
         if (d >= 11 && d <= 13) e("tach", "int");
       }
       if (m === 1) {
-        if (d === 1) e("nouv", "nuit", { major: true });
         if (d === 9) e("tasua", "sun", { minor: true });
         if (d === 10) e("achoura", "sun", { major: true });
       }
       // Le soir du 29 de Cha'bane, de Ramadan et de Dhou al-qi'da, on guette le croissant.
       if (d === 29 && (m === 8 || m === 9 || m === 11)) e("doute", "nuit", { minor: true, rappel: true, n: m });
-      if (m === 3 && d === 12) e("mawlid", "nuit", { disc: true });
-      if (m === 7 && d === 27) e("isra", "nuit", { disc: true });
-      if (m === 8 && d === 15) e("bara", "nuit", { disc: true });
       const forb = L.some(x => x.cat === "int");
       if (forb) for (const x of L) x.jeune = false;
       if (d >= 13 && d <= 15 && m !== 9 && !forb) e("bid", "sun");
       if (m !== 9 && !forb && (wd === 1 || wd === 4)) e(wd === 1 ? "lundi" : "jeudi", "heb", { desc: "lj", minor: true });
       if (wd === 5) e("jum", "heb", { minor: true });
-      return on ? L.filter(x => on[x.cat] && (!x.disc || on.disc)) : L;
+      return on ? L.filter(x => on[x.cat]) : L;
     }
 
     // Regroupe les jours consécutifs d'un même événement (ex. tout le Ramadan).
@@ -172,7 +167,7 @@
   }
 
   // Les agendas ignorent la couleur par événement : un emoji en tête du titre la remplace.
-  const EMOJI_ID = { doute: "🔭", ram: "🌙", nouv: "📅", jum: "🕌", badr: "📖", mawlid: "📖", isra: "📖", bara: "📖" };
+  const EMOJI_ID = { doute: "🔭", ram: "🌙", jum: "🕌" };
   const EMOJI_CAT = { ram: "🌙", fete: "🎉", sun: "✅", heb: "✅", int: "⛔", nuit: "✨" };
   function emoji(x) { return EMOJI_ID[x.id] || EMOJI_CAT[x.cat] || "•"; }
 

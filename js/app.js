@@ -39,7 +39,7 @@ const midi = n => new Date(n.getFullYear(), n.getMonth(), n.getDate(), 12);
 const E = {
   lang: LS.get("lang", null) || (LANGUES[nav] ? nav : "fr"),
   src: LS.get("src", "calcul"),
-  on: LS.get("on", { ram: 1, fete: 1, sun: 1, int: 1, nuit: 1, heb: 1, disc: 1 }),
+  on: LS.get("on", { ram: 1, fete: 1, sun: 1, int: 1, nuit: 1, heb: 1 }),
   adj: LS.get("adj", 0),
   S: LS.get("jeunes", {}),
   dette0: LS.get("dette0", 0),

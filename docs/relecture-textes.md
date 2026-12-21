@@ -147,31 +147,6 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 - [ ] Validé
 - Remarque :
 
-### Bataille de Badr
-
-**Affiché :** 17 Ramadan
-
-**À vérifier :** Date de la bataille (17 Ramadan an 2) ; simple commémoration.
-
-- **Français :** Anniversaire de la bataille de Badr (an 2 de l'Hégire). Simple commémoration, sans rite particulier.
-- **English:** Anniversary of the Battle of Badr (year 2 AH). A remembrance only, with no particular rite.
-- **العربية:** ذكرى غزوة بدر (السنة الثانية للهجرة). ذكرى فقط، دون عبادة مخصوصة.
-
-**À faire :**
-
-1. Aucun acte n'est prescrit pour cette date  
-   No act is prescribed for this date  
-   لا عبادة مخصوصة بهذا التاريخ
-2. Lire le récit de la bataille dans la sourate al-Anfal  
-   Read the account of the battle in Surah al-Anfal  
-   قراءة خبر الغزوة في سورة الأنفال
-3. Méditer la confiance en Allah des premiers musulmans, peu nombreux face à une armée trois fois plus grande  
-   Reflect on the trust in Allah of the early Muslims, few in number against an army three times larger  
-   التأمل في توكل المسلمين الأوائل على الله مع قلة عددهم أمام جيش يفوقهم ثلاث مرات
-
-- [ ] Validé
-- Remarque :
-
 ### Aïd al-Fitr
 
 **Affiché :** 1 Chawwal
@@ -190,9 +165,9 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 1. Verser la zakat al-fitr pour chaque personne du foyer, enfants compris : un sa' (environ 2,5 à 3 kg) de nourriture de base comme le blé, le riz ou les dattes (Boukhari, Muslim)  
    Pay Zakat al-Fitr for each person in the household, children included: one sa' (about 2.5 to 3 kg) of staple food such as wheat, rice or dates (Bukhari, Muslim)  
    إخراج زكاة الفطر عن كل فرد من الأسرة ولو كان صغيرًا: صاع (نحو 2.5 إلى 3 كيلوغرامات) من غالب قوت البلد كالقمح أو الأرز أو التمر (البخاري ومسلم)
-2. Beaucoup de mosquées en fixent un équivalent en argent, selon l'avis hanafite  
-   Many mosques set a cash equivalent, following the Hanafi view  
-   تحدد مساجد كثيرة قيمتها نقدًا على مذهب الحنفية
+2. La majorité des savants demandent de la donner en nourriture, comme dans le hadith ; l'école hanafite permet un équivalent en argent, que beaucoup de mosquées fixent  
+   Most scholars require it to be given as food, as in the hadith; the Hanafi school allows a cash equivalent, which many mosques set  
+   الجمهور على إخراجها طعامًا كما في الحديث، وأجاز الحنفية إخراج قيمتها نقدًا، وتحددها مساجد كثيرة
 3. La verser au plus tard avant la prière de l'Aïd ; il est permis de la donner un ou deux jours avant (Boukhari)  
    Pay it before the Eid prayer at the latest; giving it one or two days early is allowed (Bukhari)  
    إخراجها قبل صلاة العيد على الأكثر، ويجوز تقديمها بيوم أو يومين (البخاري)
@@ -223,15 +198,15 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 *Le reste de la journée* / *The rest of the day* / *بقية اليوم*
 
-10. Se souhaiter : « Taqabbala Allahou minna wa minkoum »  
-   Greet each other: "Taqabbal Allahu minna wa minkum"  
-   التهنئة بقول: «تقبل الله منا ومنكم»
-11. Rendre visite à ses parents et à ses proches, et renouer les liens rompus  
-   Visit your parents and relatives, and mend broken ties  
-   زيارة الوالدين والأقارب ووصل ما انقطع من الرحم
-12. Faire plaisir à sa famille et aux enfants ; ce jour-là, le jeûne est interdit  
-   Make your family and the children happy; fasting is forbidden on this day  
-   إدخال السرور على الأهل والأطفال، ويحرم الصيام في هذا اليوم
+10. Se souhaiter : « Taqabbala Allahou minna wa minkoum », comme le faisaient les compagnons (rapporté par Joubayr ibn Noufayr)  
+   Greet each other: "Taqabbal Allahu minna wa minkum", as the Companions did (reported by Jubayr ibn Nufayr)  
+   التهنئة بقول: «تقبل الله منا ومنكم»، كما كان يفعل الصحابة (رواه جبير بن نفير)
+11. Rendre visite à ses parents et à ses proches, et renouer les liens rompus : c'est demandé en tout temps  
+   Visit your parents and relatives, and mend broken ties: this is asked of us at all times  
+   زيارة الوالدين والأقارب ووصل ما انقطع من الرحم، وهو مطلوب في كل وقت
+12. Se réjouir en famille : le jour de l'Aïd, le Prophète ﷺ a laissé chanter deux jeunes filles chez lui et a dit : « Chaque peuple a sa fête, et voici notre fête » (Boukhari, Muslim) ; ce jour-là, le jeûne est interdit  
+   Rejoice with your family: on the day of Eid, the Prophet ﷺ let two young girls sing in his house and said: "Every people has its festival, and this is our festival" (Bukhari, Muslim); fasting is forbidden on this day  
+   إظهار الفرح مع الأهل، فقد أقر النبي ﷺ جاريتين تغنيان يوم العيد وقال: «إن لكل قوم عيدًا، وهذا عيدنا» (البخاري ومسلم)، ويحرم الصيام في هذا اليوم
 
 - [ ] Validé
 - Remarque :
@@ -322,9 +297,6 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 3. Continuer le takbir et le dhikr  
    Keep up the takbir and dhikr  
    المداومة على التكبير والذكر
-4. Se préparer pour le jour de Arafat : fixer ses invocations à l'avance  
-   Get ready for the day of Arafah: plan your supplications in advance  
-   الاستعداد ليوم عرفة بتحضير الأدعية مسبقًا
 
 - [ ] Validé
 - Remarque :
@@ -344,9 +316,9 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 1. Jeûner, si l'on n'est pas pèlerin : ce jeûne expie les péchés de l'année passée et de l'année à venir (Muslim)  
    Fast, if you are not on pilgrimage: it expiates the sins of the past year and the coming year (Muslim)  
    الصيام لغير الحاج، فهو يكفر السنة الماضية والباقية (مسلم)
-2. Consacrer la journée à l'invocation, surtout de l'après-midi au maghrib : « La meilleure invocation est celle du jour de Arafat » (Tirmidhi)  
-   Devote the day to supplication, especially from the afternoon to maghrib: "The best supplication is that of the day of Arafah" (Tirmidhi)  
-   تخصيص اليوم للدعاء، وخاصة من بعد الظهر إلى المغرب: «خير الدعاء دعاء يوم عرفة» (الترمذي)
+2. Consacrer toute la journée à l'invocation : « La meilleure invocation est celle du jour de Arafat » (Tirmidhi)  
+   Devote the whole day to supplication: "The best supplication is that of the day of Arafah" (Tirmidhi)  
+   تخصيص اليوم كله للدعاء: «خير الدعاء دعاء يوم عرفة» (الترمذي)
 3. Répéter : « La ilaha illa Allah wahdahou la charika lah, lahou l-moulkou wa lahou l-hamdou wa houwa 'ala koulli chay'in qadir » (Tirmidhi)  
    Repeat: "La ilaha illa Allah wahdahu la sharika lah, lahu l-mulku wa lahu l-hamdu wa huwa 'ala kulli shay'in qadir" (Tirmidhi)  
    الإكثار من: «لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير» (الترمذي)
@@ -420,9 +392,9 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 *Le reste de la journée* / *The rest of the day* / *بقية اليوم*
 
-12. Se souhaiter « Taqabbala Allahou minna wa minkoum » et rendre visite à ses proches ; ce jour-là, le jeûne est interdit  
-   Greet each other with "Taqabbal Allahu minna wa minkum" and visit your relatives; fasting is forbidden on this day  
-   التهنئة بقول «تقبل الله منا ومنكم» وزيارة الأقارب، ويحرم الصيام في هذا اليوم
+12. Se souhaiter « Taqabbala Allahou minna wa minkoum », comme le faisaient les compagnons, et rendre visite à ses proches ; ce jour-là, le jeûne est interdit  
+   Greet each other with "Taqabbal Allahu minna wa minkum", as the Companions did, and visit your relatives; fasting is forbidden on this day  
+   التهنئة بقول «تقبل الله منا ومنكم» كما كان يفعل الصحابة، وزيارة الأقارب، ويحرم الصيام في هذا اليوم
 
 - [ ] Validé
 - Remarque :
@@ -451,37 +423,6 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 4. Continuer à partager la viande et à recevoir ses proches  
    Keep sharing the meat and welcoming your relatives  
    مواصلة توزيع اللحم واستقبال الأقارب
-
-- [ ] Validé
-- Remarque :
-
-### Nouvel an hégirien
-
-**Affiché :** 1 Mouharram
-
-**À vérifier :** Pas de rite particulier ; Mouharram meilleur mois de jeûne après Ramadan (Muslim).
-
-- **Français :** Début de l'année hégirienne, en souvenir de l'Hégire de 622. Pas de rite particulier ; Mouharram est le meilleur mois pour jeûner après le Ramadan (Muslim).
-- **English:** Start of the Hijri year, in memory of the Hijrah of 622. No particular rite; Muharram is the best month for fasting after Ramadan (Muslim).
-- **العربية:** بداية السنة الهجرية تذكيرًا بالهجرة سنة 622. لا عبادة مخصوصة، وشهر المحرم أفضل الصيام بعد رمضان (رواه مسلم).
-
-**À faire :**
-
-1. Aucune prière ni célébration particulière n'est prescrite pour ce jour  
-   No special prayer or celebration is prescribed for this day  
-   لا صلاة ولا احتفال مخصوص بهذا اليوم
-2. Faire le bilan de l'année écoulée et prendre de bonnes résolutions  
-   Look back on the past year and make good resolutions  
-   محاسبة النفس على العام الماضي والعزم على الخير
-3. Mouharram est l'un des quatre mois sacrés : y éviter encore plus les péchés et l'injustice (sourate at-Tawba, 36)  
-   Muharram is one of the four sacred months: avoid sin and injustice all the more (Surah at-Tawbah, 36)  
-   المحرم من الأشهر الحرم الأربعة، فيتأكد فيه اجتناب المعاصي والظلم (سورة التوبة، 36)
-4. Jeûner pendant Mouharram : c'est le meilleur mois pour jeûner après le Ramadan (Muslim)  
-   Fast during Muharram: it is the best month for fasting after Ramadan (Muslim)  
-   الصيام في المحرم، فهو أفضل الصيام بعد رمضان (مسلم)
-5. Prévoir le jeûne de Tassou'a et d'Achoura, les 9 et 10  
-   Plan to fast Tasu'a and Ashura, the 9th and 10th  
-   التخطيط لصيام تاسوعاء وعاشوراء، التاسع والعاشر
 
 - [ ] Validé
 - Remarque :
@@ -631,93 +572,6 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 7. Chercher l'heure où l'invocation est exaucée, surtout la dernière heure avant le maghrib (Abou Dawoud)  
    Seek the hour when supplication is answered, especially the last hour before maghrib (Abu Dawud)  
    تحري ساعة الإجابة، وخاصة آخر ساعة قبل المغرب (أبو داود)
-
-- [ ] Validé
-- Remarque :
-
-### Mawlid
-
-**Affiché :** 12 Rabi' al-awwal (signalé « divergence »)
-
-**À vérifier :** Présenté comme célébré par certains, avec divergence sur la date et la célébration.
-
-- **Français :** Naissance du Prophète ﷺ, célébrée par certains. La date et la célébration font l'objet de divergences entre savants.
-- **English:** Birth of the Prophet ﷺ, celebrated by some. Its date and its celebration are matters of scholarly disagreement.
-- **العربية:** ذكرى مولد النبي ﷺ، يحتفل بها بعض المسلمين. وفي تاريخه والاحتفال به خلاف بين العلماء.
-
-**À faire :**
-
-1. Aucun acte n'est prescrit pour cette date ; sa célébration fait débat entre savants  
-   No act is prescribed for this date; scholars debate whether to celebrate it  
-   لا عبادة مخصوصة بهذا التاريخ، والاحتفال به محل خلاف بين العلماء
-2. Apprendre la vie du Prophète ﷺ (la sîra) et suivre sa sounna au quotidien  
-   Learn the life of the Prophet ﷺ (the sirah) and follow his sunnah day to day  
-   تعلم سيرة النبي ﷺ واتباع سنته في الحياة اليومية
-3. Multiplier les salutations sur lui ﷺ  
-   Send many blessings on him ﷺ  
-   الإكثار من الصلاة عليه ﷺ
-4. Jeûner le lundi : interrogé sur ce jeûne, il a répondu « C'est le jour où je suis né » (Muslim)  
-   Fast on Monday: asked about that fast, he said "It is the day I was born" (Muslim)  
-   صيام الاثنين، فقد سئل عن صومه فقال: «ذاك يوم ولدت فيه» (مسلم)
-
-- [ ] Validé
-- Remarque :
-
-### Isra wal-Mi'raj
-
-**Affiché :** 27 Rajab (signalé « divergence »)
-
-**À vérifier :** Date non établie ; commémoré par certains.
-
-- **Français :** Voyage nocturne et ascension (al-Isra wal-Mi'raj). La date exacte n'est pas établie ; commémorée par certains.
-- **English:** The Night Journey and Ascension (al-Isra wal-Mi'raj). The exact date is not established; commemorated by some.
-- **العربية:** رحلة الإسراء والمعراج. تاريخها الدقيق غير ثابت، ويحييها بعض المسلمين.
-
-**À faire :**
-
-1. Aucun acte n'est prescrit pour cette date  
-   No act is prescribed for this date  
-   لا عبادة مخصوصة بهذا التاريخ
-2. Lire le début de la sourate al-Isra et la sourate an-Najm, qui évoquent ce voyage  
-   Read the start of Surah al-Isra and Surah an-Najm, which mention this journey  
-   قراءة أول سورة الإسراء وسورة النجم اللتين تذكران هذه الرحلة
-3. Se rappeler que les cinq prières y ont été prescrites : les faire à l'heure et avec soin  
-   Remember the five prayers were prescribed during it: pray them on time and with care  
-   تذكر أن الصلوات الخمس فرضت فيها، وأداؤها في وقتها بإتقان
-4. Multiplier les salutations sur le Prophète ﷺ  
-   Send many blessings on the Prophet ﷺ  
-   الإكثار من الصلاة على النبي ﷺ
-
-- [ ] Validé
-- Remarque :
-
-### Mi-Cha'bane
-
-**Affiché :** 15 Cha'bane (signalé « divergence »)
-
-**À vérifier :** Honorée par certains ; avis divergents sur ses mérites.
-
-- **Français :** Nuit du milieu de Cha'bane (Laylat al-Bara'a), honorée par certains. Les avis divergent sur ses mérites particuliers.
-- **English:** The night of mid-Sha'ban (Laylat al-Bara'ah), honoured by some. Scholars differ on its particular merits.
-- **العربية:** ليلة النصف من شعبان، يعظّمها بعض المسلمين، واختلف العلماء في فضلها الخاص.
-
-**À faire :**
-
-1. Aucun acte particulier n'est établi de façon sûre pour cette nuit  
-   No particular act is firmly established for this night  
-   لم يثبت عمل مخصوص لهذه الليلة على وجه اليقين
-2. Jeûner une partie de Cha'bane, comme le Prophète ﷺ, qui jeûnait ce mois plus que tout autre en dehors du Ramadan (Boukhari)  
-   Fast part of Sha'ban, like the Prophet ﷺ, who fasted this month more than any other apart from Ramadan (Bukhari)  
-   صيام بعض شعبان اقتداء بالنبي ﷺ، فقد كان يصوم منه أكثر من غيره بعد رمضان (البخاري)
-3. Rattraper les jours de Ramadan manqués avant le prochain Ramadan  
-   Make up missed Ramadan days before next Ramadan  
-   قضاء ما فات من رمضان قبل رمضان القادم
-4. Se réconcilier avec ceux avec qui l'on est en froid  
-   Make peace with anyone you have fallen out with  
-   الصلح مع من بينك وبينه خصومة
-5. Comme chaque nuit, profiter du dernier tiers pour l'invocation et le pardon (Boukhari, Muslim)  
-   As on every night, use the last third for supplication and asking forgiveness (Bukhari, Muslim)  
-   اغتنام الثلث الأخير من الليل للدعاء والاستغفار كسائر الليالي (البخاري ومسلم)
 
 - [ ] Validé
 - Remarque :
@@ -1044,7 +898,7 @@ Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : tex
 
 Ces choix ne sont pas des textes mais engagent aussi le contenu :
 
-- Le Mawlid, l'Isra wal-Mi'raj et la nuit de la mi-Cha'bane sont rangés dans « Commémorations discutées », affichés avec la mention « divergence », et peuvent être masqués.
+- Aucune date sans fondement établi n'est proposée : le Mawlid, l'Isra wal-Mi'raj, la mi-Cha'bane, l'anniversaire de Badr, le nouvel an hégirien et une 27e nuit mise en avant ont été retirés en décembre 2026. Les cinq nuits impaires sont présentées à égalité.
 - Le 13 Dhou al-hijja n'est pas compté parmi les jours blancs, puisqu'il fait partie des jours de Tachriq.
 - Les jours blancs et les lundis et jeudis ne sont pas proposés pendant le Ramadan ni les jours où le jeûne est interdit.
 - Les six jours de Chawwal sont affichés du 2 au 7, à titre indicatif : ils peuvent être jeûnés à d'autres dates du mois.
