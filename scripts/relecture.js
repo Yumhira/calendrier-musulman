@@ -15,7 +15,6 @@ const ENTREES = [
   ["ram", "Tout le mois de Ramadan", "Obligation du jeûne et ses conditions ; rattrapage pour malades et voyageurs."],
   ["dixn", "Du 21 Ramadan à la fin du mois", "Effort redoublé et i'tikaf du Prophète ﷺ (Boukhari, Muslim) ; la 21e nuit commence au coucher du soleil le 20."],
   ["qadr", "Nuits impaires des dix derniers jours (21, 23, 25, 27, 29)", "Sourate 97 ; recherche dans les nuits impaires ; la nuit commence la veille au soir."],
-  ["badr", "17 Ramadan", "Date de la bataille (17 Ramadan an 2) ; simple commémoration."],
   ["fitr", "1 Chawwal", "Zakat al-fitr avant la prière ; interdiction de jeûner."],
   ["chaw", "2 au 7 Chawwal (proposés)", "Hadith des six jours (Muslim) ; consécutifs ou non ; à partir du 2."],
   ["dix", "1 au 8 Dhou al-hijja", "Meilleurs jours (Boukhari) ; jeûne recommandé du 1er au 9."],
@@ -23,15 +22,11 @@ const ENTREES = [
   ["arafa", "9 Dhou al-hijja", "Expiation de deux années (Muslim) ; pour qui n'est pas pèlerin."],
   ["adha", "10 Dhou al-hijja", "Sacrifice possible jusqu'au coucher du soleil du 13 ; interdiction de jeûner."],
   ["tach", "11 au 13 Dhou al-hijja", "« Jours où l'on mange, boit et évoque Allah » (Muslim) ; jeûne interdit ; takbir."],
-  ["nouv", "1 Mouharram", "Pas de rite particulier ; Mouharram meilleur mois de jeûne après Ramadan (Muslim)."],
   ["tasua", "9 Mouharram", "Jeûner le 9 avec le 10 (Muslim)."],
   ["achoura", "10 Mouharram", "Expiation de l'année passée (Muslim) ; Moïse sauvé de Pharaon."],
   ["bid", "13, 14 et 15 de chaque mois (sauf Ramadan et le 13 Dhou al-hijja)", "Trois jours par mois comme toute l'année ; les 13, 14, 15 (Nasa'i, Tirmidhi)."],
   ["lj", "Chaque lundi et jeudi (hors Ramadan et jours interdits)", "Jeûne du Prophète ﷺ ; présentation des œuvres (Tirmidhi)."],
   ["jum", "Chaque vendredi", "Obligation pour les hommes ; sourate al-Kahf ; vendredi seul déconseillé pour le jeûne."],
-  ["mawlid", "12 Rabi' al-awwal (signalé « divergence »)", "Présenté comme célébré par certains, avec divergence sur la date et la célébration."],
-  ["isra", "27 Rajab (signalé « divergence »)", "Date non établie ; commémoré par certains."],
-  ["bara", "15 Cha'bane (signalé « divergence »)", "Honorée par certains ; avis divergents sur ses mérites."],
   ["doute", "29 Cha'bane, 29 Ramadan et 29 Dhou al-qi'da", "On guette le croissant ce soir-là ; hadith « Jeûnez à sa vue… » (Boukhari 1909)."]
 ];
 const NOTES = [[1, "Mouharram"], [7, "Rajab"], [8, "Cha'bane"], [9, "Ramadan"], [11, "Dhou al-qi'da"], [12, "Dhou al-hijja"]];
@@ -98,7 +93,7 @@ for (const d of require("../js/dhikr.js")) {
 }
 l.push("## Choix de classement", "");
 l.push("Ces choix ne sont pas des textes mais engagent aussi le contenu :", "");
-l.push("- Le Mawlid, l'Isra wal-Mi'raj et la nuit de la mi-Cha'bane sont rangés dans « Commémorations discutées », affichés avec la mention « divergence », et peuvent être masqués.");
+l.push("- Aucune date sans fondement établi n'est proposée : le Mawlid, l'Isra wal-Mi'raj, la mi-Cha'bane, l'anniversaire de Badr, le nouvel an hégirien et une 27e nuit mise en avant ont été retirés en décembre 2026. Les cinq nuits impaires sont présentées à égalité.");
 l.push("- Le 13 Dhou al-hijja n'est pas compté parmi les jours blancs, puisqu'il fait partie des jours de Tachriq.");
 l.push("- Les jours blancs et les lundis et jeudis ne sont pas proposés pendant le Ramadan ni les jours où le jeûne est interdit.");
 l.push("- Les six jours de Chawwal sont affichés du 2 au 7, à titre indicatif : ils peuvent être jeûnés à d'autres dates du mois.", "");

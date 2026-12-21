@@ -30,11 +30,13 @@ Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte 
 | fitr | On peut la donner un ou deux jours avant l'Aïd | [Boukhari 1511](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1511) | ✅ texte conforme | صحيح |
 | fitr | Manger des dattes en nombre impair avant de sortir | [Boukhari 953](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/953) | ✅ texte conforme | صحيح |
 | fitr | Femmes et enfants sont invités à la prière de l'Aïd | [Muslim 890](https://bayan.alwa7i.com/hadith/sahih-muslim/n/890) | ✅ texte conforme | صحيح |
+| fitr | Chaque peuple a sa fête, et voici notre fête | [Boukhari 952](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/952) | ✅ texte conforme | صحيح |
+| fitr | Chaque peuple a sa fête, et voici notre fête | [Muslim 892](https://bayan.alwa7i.com/hadith/sahih-muslim/n/892) | ✅ texte conforme | صحيح |
 | fitr, adha | Rentrer par un autre chemin | [Boukhari 986](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/986) | ✅ texte conforme | صحيح |
 | chaw | Six jours de Chawwal après le Ramadan : comme jeûner toute l'année | [Muslim 1164](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1164) | ✅ texte conforme | صحيح |
 | dix | Les dix jours sont les meilleurs pour les bonnes œuvres | [Boukhari 969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/969) | ✅ texte conforme | صحيح |
 | dix | Qui va sacrifier ne coupe ni cheveux ni ongles | [Muslim 1977](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1977) | ✅ texte conforme | صحيح |
-| arafa, achoura, lj, mawlid | Jeûne de Arafat (deux ans), d'Achoura (un an), le lundi jour de sa naissance | [Muslim 1162](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1162) | ✅ texte conforme | صحيح |
+| arafa, achoura, lj | Jeûne de Arafat (deux ans), d'Achoura (un an), le lundi jour de sa naissance | [Muslim 1162](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1162) | ✅ texte conforme | صحيح |
 | arafa | La meilleure invocation est celle du jour de Arafat | [Tirmidhi 3585](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/3585) | ✅ texte conforme | Tirmidhi : « غريب » |
 | arafa | Aucun jour Allah n'affranchit autant de gens du Feu | [Muslim 1348](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1348) | ✅ texte conforme | صحيح |
 | adha | Ne rien manger avant la prière de l'Aïd al-Adha | [Tirmidhi 542](https://bayan.alwa7i.com/hadith/jami-al-tirmidhi/n/542) | ✅ texte conforme | Tirmidhi : « غريب » |
@@ -46,7 +48,7 @@ Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte 
 | adha | Ne pas payer le boucher avec le sacrifice | [Boukhari 1716](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1716) | ✅ texte conforme | صحيح |
 | adha | Ne pas payer le boucher avec le sacrifice | [Muslim 1317](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1317) | ✅ texte conforme | صحيح |
 | tach | Jours où l'on mange, boit et évoque Allah | [Muslim 1141](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1141) | ✅ texte conforme | صحيح |
-| nouv | Mouharram, le meilleur mois pour jeûner après le Ramadan | [Muslim 1163](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1163) | ✅ texte conforme | صحيح |
+| mois | Mouharram, le meilleur mois pour jeûner après le Ramadan | [Muslim 1163](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1163) | ✅ texte conforme | صحيح |
 | tasua | Intention de jeûner aussi le 9 | [Muslim 1134](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1134) | ✅ texte conforme | صحيح |
 | achoura | Moïse jeûnait Achoura par gratitude | [Boukhari 2004](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2004) | ✅ texte conforme | صحيح |
 | achoura | Moïse jeûnait Achoura par gratitude | [Muslim 1130](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1130) | ✅ texte conforme | صحيح |
@@ -64,9 +66,7 @@ Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte 
 | jum | Prier ce que l'on peut puis écouter le sermon en silence | [Boukhari 883](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/883) | ✅ texte conforme | صحيح |
 | jum | Multiplier les salutations sur le Prophète ﷺ le vendredi | [Abou Dawoud 1047](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1047) | ✅ texte conforme | non indiqué par Bayan |
 | jum | L'heure exaucée, la dernière avant le maghrib | [Abou Dawoud 1048](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1048) | ✅ texte conforme | non indiqué par Bayan |
-| bara | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | صحيح |
-| bara | Le dernier tiers de la nuit, propice à l'invocation | [Boukhari 1145](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1145) | ✅ texte conforme | صحيح |
-| bara | Le dernier tiers de la nuit, propice à l'invocation | [Muslim 758](https://bayan.alwa7i.com/hadith/sahih-muslim/n/758) | ✅ texte conforme | صحيح |
+| mois | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | صحيح |
 | doute | Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours | [Boukhari 1909](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1909) | ✅ texte conforme | صحيح |
 | noms | Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis | [Boukhari 2736](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2736) | ✅ texte conforme | صحيح |
 | noms | Même hadith | [Muslim 2677](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2677) | ✅ texte conforme | صحيح |
@@ -90,5 +90,6 @@ Dernière vérification : 2026-12-21. **75 référence(s) sur 75** ont un texte 
 |---|---|---|
 | dix | Ibn 'Omar et Abou Hourayra disaient le takbir au marché | Boukhari, mentionné sans chaîne (mu'allaq) au début du chapitre des dix jours |
 | arafa, tach | Takbir après les prières du fajr de Arafat à l'asr du 13 | Pratique de 'Ali et d'Ibn Mas'oud, rapportée par Ibn Abi Chayba |
+| fitr, adha | Se souhaiter « Taqabbala Allahou minna wa minkoum » le jour de l'Aïd | Pratique des compagnons, rapportée par Joubayr ibn Noufayr (al-Mahamili) ; chaîne jugée bonne par Ibn Hajar dans Fath al-Bari |
 | jum | Lire la sourate al-Kahf le vendredi | al-Hakim et al-Bayhaqi, recueils absents de Bayan |
 | achoura | Jeûner le 11 à défaut du 9 | Ahmad ; chaîne jugée faible par plusieurs savants, d'où la formule « à défaut » |
