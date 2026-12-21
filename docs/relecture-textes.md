@@ -762,7 +762,7 @@ Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Alad
 Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : texte « quran-simple » d'api.alquran.cloud. Textes des hadiths comparés à Bayan (`npm run sources`). La translittération, les traductions du sens et les phrases sur le mérite ont été rédigées pour ce projet. À vérifier : le texte arabe et ses voyelles, la translittération, le nombre de répétitions, le moment (matin, soir ou les deux), la traduction et la source.
 
 - **Introduction :** On dit le plus souvent les adhkar du matin après la prière de l'aube, et ceux du soir après la prière de l'après-midi (al-'asr). Touche le compteur à chaque répétition.
-- **Note :** Une sélection courte d'adhkar authentiques, chacun avec sa source. Les traductions rendent le sens et n'ont pas encore été relues par une personne de savoir. Les compteurs repartent de zéro chaque jour.
+- **Note :** Une sélection courte d'adhkar authentiques, chacun avec sa source. Les compteurs repartent de zéro chaque jour.
 
 ### qul : matin et soir, 3 fois (Abou Dawoud 5082, Tirmidhi 3575)
 
