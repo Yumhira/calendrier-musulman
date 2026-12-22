@@ -37,6 +37,7 @@ En haut de l'accueil, un geste suffit pour noter le jeûne du jour, et le calend
 Sur chaque jour passé, un bouton « J'ai jeûné » et un bouton « Rattrapage du Ramadan ». Pendant le Ramadan, le second devient « Pas jeûné, à rattraper ». L'onglet **Jeûnes** affiche :
 
 - le nombre de **jours de Ramadan à rattraper**, avec + et − pour reporter ceux des années précédentes ;
+- l'objectif de rattrapage : les jours qui restent avant le Ramadan, le rythme à tenir et des dates proposées ;
 - le bilan de l'année hégirienne : lundis et jeudis, jours blancs, Chawwal sur 6, dix premiers jours, Arafat, Achoura et Tassou'a ;
 - l'export et l'import d'une sauvegarde, pour garder ses données ou changer de téléphone.
 

@@ -89,6 +89,18 @@ APP.proteger = () => { if (APP._protege) return; APP._protege = true; try { navi
 // Safari efface les données d'un site non installé après sept jours d'utilisation sans y revenir.
 APP.autonome = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 APP.safari = () => /^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
+// Rattrapage : combien de jours avant le prochain Ramadan, à quel rythme, et quelles dates proposer.
+// Rien pendant le Ramadan, ni quand il n'y a plus rien à rattraper.
+APP.objectif = () => {
+  const n = APP.dette(), C = APP.C, T0 = E.T0;
+  if (!n || C.hij(T0).m === 9) return null;
+  const libres = []; let j = 0;
+  for (let d = T0; C.hij(d).m !== 9 && j < 400; d = add(T0, ++j)) if ((j || !E.S[key(d)]) && !C.evs(d).some(x => x.cat === "int")) libres.push(d);
+  const r = Math.ceil(n / (libres.length / 7)), U = APP.U;
+  const rythme = n > libres.length ? U.objTrop : r <= 1 ? U.objUn : libres.length < 14 ? U.objVite : fill(U.objPlus, { k: Math.min(7, r) });
+  const avenir = libres.filter(d => d !== T0), lj = avenir.filter(d => d.getDay() === 1 || d.getDay() === 4), assez = lj.length >= n;
+  return { n, j, phrase: j === 1 ? U.objReste1 : fill(U.objReste, { j, r: rythme }), dates: (assez ? lj : avenir).slice(0, Math.min(n, 5)), lj: assez };
+};
 APP.toast = t => { const e = $("toast"); e.textContent = t; e.hidden = false; clearTimeout(APP.toast.h); APP.toast.h = setTimeout(() => { e.hidden = true; }, 2200); };
 // Suivi des jeûnes : jour notable ? quels choix ? noter ou effacer.
 APP.peutNoter = d => days(E.T0, d) <= 0 && !APP.C.evs(d).some(x => x.cat === "int");

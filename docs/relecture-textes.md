@@ -645,6 +645,23 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 - [ ] Validé
 - Remarque :
 
+## Rattrapage du Ramadan
+
+- **Français :** Aïcha rattrapait ses jours manqués en Cha'bane, le mois qui précède le Ramadan (Boukhari, Muslim).
+- **English:** Aisha made up her missed days in Sha'ban, the month before Ramadan (Bukhari, Muslim).
+- **العربية:** كانت عائشة رضي الله عنها تقضي ما عليها من رمضان في شعبان (البخاري ومسلم).
+
+- **Français :** C'est un repère : tous les jours conviennent, sauf ceux où le jeûne est interdit.
+- **English:** This is a guide: any day will do, except the days when fasting is forbidden.
+- **العربية:** هذه أيام مقترحة: يصح القضاء في أي يوم إلا الأيام التي يحرم صيامها.
+
+- **Français :** il reste moins de jours que de jeûnes à rattraper. Rattrape ce que tu peux, le reste se fait après le Ramadan
+- **English:** there are fewer days left than fasts to make up. Make up what you can, the rest can be done after Ramadan
+- **العربية:** الأيام الباقية أقل من أيام القضاء. اقضِ ما استطعت، والباقي بعد رمضان
+
+- [ ] Validé
+- Remarque :
+
 ## Les 99 noms d'Allah
 
 Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Aladhan, corrigés ; la translittération et les sens français et anglais ont été rédigés pour ce projet (fichier [`js/noms.js`](../js/noms.js)). En arabe, l'appli n'affiche que le nom.
