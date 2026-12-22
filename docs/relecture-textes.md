@@ -662,6 +662,39 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 - [ ] Validé
 - Remarque :
 
+## Zakat
+
+Calcul (`js/modules/zakat.js`) : liquidités, or et argent, marchandises et créances, moins les dettes à payer maintenant ; nissab de 85 g d'or ou 595 g d'argent, au choix ; 2,5 % du total. À vérifier en particulier : le retrait des dettes et l'équivalence en grammes.
+
+- **Français :** Le nissab est le seuil à partir duquel la zakat est due : 85 g d'or ou 595 g d'argent. Pour l'épargne en monnaie, les savants prennent l'un ou l'autre : suis l'avis de ta mosquée. Aujourd'hui, le seuil de l'argent est le plus bas.
+- **English:** The nisab is the amount from which zakat is due: 85 g of gold or 595 g of silver. For savings in currency, scholars use one or the other: follow your mosque. Today the silver threshold is the lower one.
+- **العربية:** النصاب هو الحد الذي تجب عنده الزكاة: 85 غرامًا من الذهب أو 595 غرامًا من الفضة. وفي النقود يأخذ العلماء بأحدهما، فاتبع رأي مسجدك. ونصاب الفضة هو الأدنى اليوم.
+
+1. La zakat est un pilier de l'islam. Elle est prise aux plus aisés et rendue aux pauvres (Boukhari, Muslim).  
+   Zakat is a pillar of Islam. It is taken from the well-off and given back to the poor (Bukhari, Muslim).  
+   الزكاة ركن من أركان الإسلام، تؤخذ من الأغنياء وترد على الفقراء (البخاري ومسلم).
+2. Elle est due quand on possède le nissab et qu'une année lunaire est passée (Abou Dawoud).  
+   It is due when you own the nisab and one lunar year has passed (Abu Dawud).  
+   تجب على من ملك النصاب وحال عليه الحول القمري (أبو داود).
+3. Le nissab est de 20 dinars d'or (Abou Dawoud), soit environ 85 g, ou de cinq onces d'argent, 200 dirhams (Boukhari, Muslim), soit environ 595 g.  
+   The nisab is 20 dinars of gold (Abu Dawud), about 85 g, or five ounces of silver, 200 dirhams (Bukhari, Muslim), about 595 g.  
+   النصاب عشرون دينارًا من الذهب (أبو داود)، أي نحو 85 غرامًا، أو خمس أواق من الفضة، وهي مئتا درهم (البخاري ومسلم)، أي نحو 595 غرامًا.
+4. On donne un quarantième, soit 2,5 % (Boukhari).  
+   One fortieth is given, that is 2.5% (Bukhari).  
+   يُخرج ربع العشر، أي 2.5% (البخاري).
+5. Elle revient aux huit catégories citées dans la sourate at-Tawba, verset 60, dont les pauvres et les nécessiteux.  
+   It goes to the eight categories named in Surah at-Tawbah, verse 60, including the poor and the needy.  
+   تُصرف للأصناف الثمانية المذكورة في سورة التوبة، الآية 60، ومنهم الفقراء والمساكين.
+6. Les savants ont des avis différents sur les bijoux portés, les dettes longues, les actions et l'épargne bloquée. Pour ces cas, demande à une personne de savoir.  
+   Scholars hold different views on jewellery that is worn, long-term debts, shares and locked savings. For these cases, ask a person of knowledge.  
+   للعلماء أقوال مختلفة في الحلي الملبوس والديون الطويلة والأسهم والمدخرات المجمدة. فاسأل أهل العلم في هذه الحالات.
+7. Ce calcul ne concerne ni la zakat al-fitr, donnée avant la prière de l'Aïd al-Fitr, ni les récoltes et le bétail.  
+   This calculation covers neither Zakat al-Fitr, given before the Eid al-Fitr prayer, nor crops and livestock.  
+   لا يشمل هذا الحساب زكاة الفطر التي تُخرج قبل صلاة عيد الفطر، ولا زكاة الزروع والأنعام.
+
+- [ ] Validé
+- Remarque :
+
 ## Les 99 noms d'Allah
 
 Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Aladhan, corrigés ; la translittération et les sens français et anglais ont été rédigés pour ce projet (fichier [`js/noms.js`](../js/noms.js)). En arabe, l'appli n'affiche que le nom.

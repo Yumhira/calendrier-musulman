@@ -50,7 +50,7 @@ APP.module({
     $("dMoins").onclick = () => { if (APP.dette() > 0) { E.dette0--; APP.enregistrerJeunes(); APP.tout(); } };
     $("dPlus").onclick = () => { E.dette0++; APP.enregistrerJeunes(); APP.tout(); };
     $("exp").onclick = async () => {
-      const U = APP.U, reglages = { lang: E.lang, src: E.src, adj: E.adj, on: E.on, alm: LS.get("alm", true) };
+      const U = APP.U, reglages = { lang: E.lang, src: E.src, adj: E.adj, on: E.on, alm: LS.get("alm", true), zakat: LS.get("zakat", null) };
       const r = await APP.enregistrer("calendrier-musulman-sauvegarde.json", JSON.stringify({ version: 2, jeunes: E.S, dette0: E.dette0, reglages }, null, 1), "application/json");
       $("impMsg").textContent = r === "fichier" ? U.exportOk : r === "copie" ? U.exportCopie : U.exportKo;
     };
@@ -78,6 +78,7 @@ APP.module({
     if (Number.isInteger(R.adj) && Math.abs(R.adj) <= 2) { E.adj = R.adj; LS.set("adj", E.adj); }
     if (R.on && typeof R.on === "object") { for (const k of Object.keys(E.on)) if (k in R.on) E.on[k] = R.on[k] ? 1 : 0; LS.set("on", E.on); }
     if (typeof R.alm === "boolean") { LS.set("alm", R.alm); const a = APP.$("alm"); if (a) a.checked = R.alm; }
+    if (R.zakat && Number.isInteger(R.zakat.d) && Number.isInteger(R.zakat.m) && R.zakat.d >= 1 && R.zakat.d <= 30 && R.zakat.m >= 1 && R.zakat.m <= 12) LS.set("zakat", { d: R.zakat.d, m: R.zakat.m });
     LS.set("accueil", 1);
     APP.preparer(); APP.textes();
     return true;

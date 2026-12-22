@@ -34,6 +34,8 @@ En haut de l'accueil, un geste suffit pour noter le jeûne du jour, et le calend
 
 L'outil **Convertir une date** passe du calendrier grégorien au calendrier hégirien et inversement (1938 à 2076), puis ouvre le jour choisi.
 
+L'outil **Zakat** calcule les 2,5 % à partir du nissab de l'or ou de l'argent, sans enregistrer les montants, et rappelle chaque année sa date hégirienne.
+
 ## Suivre ses jeûnes
 
 Sur chaque jour passé, un bouton « J'ai jeûné » et un bouton « Rattrapage du Ramadan ». Pendant le Ramadan, le second devient « Pas jeûné, à rattraper ». L'onglet **Jeûnes** affiche :
@@ -144,7 +146,7 @@ Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
 index.html                 la page : cadre, menu, chargement des modules
 css/app.css                système graphique « Hilal » (couleurs, police, composants)
 js/app.js                  noyau : état, textes, navigation, registre des modules
-js/modules/                un fichier par fonction : accueil (calendrier et fiche du jour), jeunes, dhikr, noms, avenir, dates, plus
+js/modules/                un fichier par fonction : accueil (calendrier et fiche du jour), jeunes, dhikr, noms, avenir, dates, zakat, plus
 js/noms.js                 les 99 noms d'Allah (arabe, translittération, sens)
 manifest.webmanifest       description de l'application installable
 sw.js                      fonctionnement hors ligne (change VERSION si tu ajoutes un fichier)

@@ -137,6 +137,14 @@ for (const hebdo of [false, true]) {
     assert.ok(fs.existsSync(path.join(__dirname, "..", "ics", pays + l + r + ".ics")), "agenda manquant : " + pays + l + r);
 }
 
+// Agenda personnel (date de zakat)
+{
+  const t = CM.agendaPerso({ id: "zakat", titre: "Zakat à calculer, et à donner", desc: "x".repeat(200), dates: [CM.parse("2027-02-08"), CM.parse("2028-01-28")] });
+  assert.ok(t.includes("DTSTART;VALUE=DATE:20270208\r\nDTEND;VALUE=DATE:20270209") && t.includes("Zakat à calculer\\, et à donner"), "agenda de zakat");
+  assert.ok(t.split("\r\n").every(l => Buffer.byteLength(l) <= 75) && t.match(/BEGIN:VALARM/g).length === 2, "agenda de zakat : lignes et rappels");
+  for (const L of Object.values(CM.LANGUES)) assert.strictEqual(L.ui.zkPoints.length, CM.LANGUES.fr.ui.zkPoints.length, "règles de zakat dans chaque langue");
+}
+
 // Pas de date sans fondement établi (retirées en décembre 2026) ; les nuits impaires restent à égalité
 {
   const retires = ["mawlid", "isra", "bara", "badr", "nouv", "qadr27"];

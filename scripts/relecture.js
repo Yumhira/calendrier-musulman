@@ -73,6 +73,11 @@ for (const [m, nom] of NOTES) {
 l.push("## Rattrapage du Ramadan", "");
 for (const k of ["objAicha", "objAide", "objTrop"]) l.push(`- **Français :** ${L.fr.ui[k]}`, `- **English:** ${L.en.ui[k]}`, `- **العربية:** ${L.ar.ui[k]}`, "");
 l.push("- [ ] Validé", "- Remarque :", "");
+l.push("## Zakat", "");
+l.push("Calcul (`js/modules/zakat.js`) : liquidités, or et argent, marchandises et créances, moins les dettes à payer maintenant ; nissab de 85 g d'or ou 595 g d'argent, au choix ; 2,5 % du total. À vérifier en particulier : le retrait des dettes et l'équivalence en grammes.", "");
+l.push(`- **Français :** ${L.fr.ui.zkSeuilAide}`, `- **English:** ${L.en.ui.zkSeuilAide}`, `- **العربية:** ${L.ar.ui.zkSeuilAide}`, "");
+L.fr.ui.zkPoints.forEach((x, i) => l.push(`${i + 1}. ${x}  `, `   ${L.en.ui.zkPoints[i]}  `, `   ${L.ar.ui.zkPoints[i]}`));
+l.push("", "- [ ] Validé", "- Remarque :", "");
 l.push("## Les 99 noms d'Allah", "");
 l.push("Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Aladhan, corrigés ; la translittération et les sens français et anglais ont été rédigés pour ce projet (fichier [`js/noms.js`](../js/noms.js)). En arabe, l'appli n'affiche que le nom.", "");
 l.push(`- **Introduction :** ${L.fr.ui.nomsIntro}`, `- **Note sur la liste :** ${L.fr.ui.nomsListe}`, "");

@@ -2,7 +2,7 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-22. **78 référence(s) sur 78** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-22. **84 référence(s) sur 84** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
@@ -69,6 +69,12 @@ Dernière vérification : 2026-12-22. **78 référence(s) sur 78** ont un texte 
 | mois | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | صحيح |
 | rattrapage | Aïcha rattrapait ses jours manqués en Cha'bane | [Boukhari 1950](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1950) | ✅ texte conforme | صحيح |
 | rattrapage | Aïcha rattrapait ses jours manqués en Cha'bane | [Muslim 1146](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1146) | ✅ texte conforme | صحيح |
+| zakat | Prise aux plus aisés et rendue aux pauvres | [Boukhari 1395](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1395) | ✅ texte conforme | صحيح |
+| zakat | Prise aux plus aisés et rendue aux pauvres | [Muslim 19](https://bayan.alwa7i.com/hadith/sahih-muslim/n/19) | ✅ texte conforme | صحيح |
+| zakat | Nissab de 20 dinars d'or ou 200 dirhams, après une année | [Abou Dawoud 1573](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1573) | ✅ texte conforme | non indiqué par Bayan |
+| zakat | Pas de zakat sous cinq onces d'argent | [Boukhari 1447](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1447) | ✅ texte conforme | صحيح |
+| zakat | Pas de zakat sous cinq onces d'argent | [Muslim 979](https://bayan.alwa7i.com/hadith/sahih-muslim/n/979) | ✅ texte conforme | صحيح |
+| zakat | Un quarantième sur l'argent | [Boukhari 1454](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1454) | ✅ texte conforme | صحيح |
 | doute | Jeûnez à sa vue et rompez à sa vue ; s'il vous est caché, complétez Cha'bane à trente jours | [Boukhari 1909](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1909) | ✅ texte conforme | صحيح |
 | noms | Allah a quatre-vingt-dix-neuf noms ; celui qui les dénombre entre au Paradis | [Boukhari 2736](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2736) | ✅ texte conforme | صحيح |
 | noms | Même hadith | [Muslim 2677](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2677) | ✅ texte conforme | صحيح |

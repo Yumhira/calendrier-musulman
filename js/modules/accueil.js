@@ -383,6 +383,9 @@ APP.module({
     if (g) { const j = days(T0, g.start); b += `<li><button class="ligne" data-d="${key(g.start)}"><span><b style="--c:var(--c-${g.x.cat})">${fill(j === 1 ? U.bientot1 : U.bientot, { e: `<i>${g.x.gt}</i>`, n: j })}</b><small>${APP.cap(F.J.format(g.start))}${g.x.aConfirmer ? `<span class="conf">, ${U.aConfirmer}</span>` : ""}</small></span></button></li>`; }
     const dt = APP.dette(), ob = APP.objectif();
     if (dt > 0) b += `<li><button class="ligne" data-go2="jeunes"><span><b>${fill(U.detteN, { n: dt })}</b>${ob ? `<small>${ob.phrase}</small>` : ""}</span><span class="q">${APP.ICONES.droite}</span></button></li>`;
+    // Date de zakat personnelle : rappelée un mois avant
+    const zk = APP.zakat && APP.zakat();
+    if (zk && zk.j <= 30) b += `<li><button class="ligne" data-go2="zakat"><span><b>${zk.j ? fill(U.zkAccueil, { n: zk.j }) : U.zkAccueil0}</b><small>${APP.cap(F.J.format(zk.date))}</small></span><span class="q">${APP.ICONES.droite}</span></button></li>`;
     $("bientot").innerHTML = b;
     $("bientot").hidden = !b;
 
