@@ -32,6 +32,8 @@ L'onglet **99 noms** présente les noms d'Allah (liste de Tirmidhi) avec leur tr
 
 En haut de l'accueil, un geste suffit pour noter le jeûne du jour, et le calendrier annonce ce qui arrive le lendemain. Pendant le Ramadan, il suit les dix dernières nuits et les jeûnes notés. La veille du début du Ramadan, de l'Aïd al-Fitr et du mois du Hajj, la **nuit du doute** rappelle de guetter le croissant, et les grandes dates restent marquées « à confirmer » tant qu'aucune annonce n'est enregistrée. À la première ouverture, trois questions règlent la langue, l'annonce suivie et l'agenda.
 
+L'onglet **Dhikr** rassemble les adhkar du matin, du soir, après la prière et au coucher, chacun avec sa source et un compteur.
+
 L'outil **Convertir une date** passe du calendrier grégorien au calendrier hégirien et inversement (1938 à 2076), puis ouvre le jour choisi.
 
 L'outil **Zakat** calcule les 2,5 % à partir du nissab de l'or ou de l'argent, sans enregistrer les montants, et rappelle chaque année sa date hégirienne.

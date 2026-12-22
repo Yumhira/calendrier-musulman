@@ -104,9 +104,12 @@ async def main():
                         await releve(v + " après la prière")
                         # Le compteur passe à la phrase suivante au 33e appui
                         for _ in range(33):
-                            await pg.click("#dhL button.cpt")
+                            await pg.click("#dhL button.cpt[data-id=tasbih]")
                         await pg.wait_for_timeout(80)
                         await releve(v + " après la prière, phrase 2")
+                        await pg.click("#dhSeg button[data-p=n]")
+                        await pg.wait_for_timeout(80)
+                        await releve(v + " coucher")
                     if v == "jour":
                         for i in range(nmois):
                             await pg.click("#nextM")

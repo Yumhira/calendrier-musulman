@@ -95,7 +95,7 @@ const DHIKR = require("../js/dhikr.js");
 const ids = new Set();
 for (const d of DHIKR) {
   assert.ok(!ids.has(d.id), "dhikr " + d.id + " en double"); ids.add(d.id);
-  assert.ok(["m", "s", "ms", "p"].includes(d.quand) && Number.isInteger(d.n) && d.n > 0, "dhikr " + d.id + " : moment et répétitions");
+  assert.ok(["m", "s", "ms", "p", "n"].includes(d.quand) && Number.isInteger(d.n) && d.n > 0, "dhikr " + d.id + " : moment et répétitions");
   if (d.etapes) {
     assert.strictEqual(d.etapes.reduce((t, e) => t + e.n, 0), d.n, "dhikr " + d.id + " : la somme des étapes vaut n");
     for (const e of d.etapes) for (const k of ["ar", "tr", "fr", "en"]) assert.ok(typeof e[k] === "string" && e[k].length > 3, "dhikr " + d.id + " : étape " + k);
@@ -105,6 +105,14 @@ for (const d of DHIKR) {
     assert.ok(typeof v === "string" && v.length > 3, "dhikr " + d.id + " : " + k + " (" + p + ")");
   }
   for (const k of ["fr", "en", "ar"]) assert.ok(d.fadl[k] && d.src[k], "dhikr " + d.id + " : mérite et source en " + k);
+}
+
+// Ordre et nombre de répétitions rapportés par les hadiths
+{
+  const de = q => DHIKR.filter(d => d.quand.includes(q)).map(d => d.id), pas = id => DHIKR.find(d => d.id === id).etapes.map(e => e.n);
+  assert.deepStrictEqual(de("p"), ["salam", "tasbih"], "istighfar avant le tasbih");
+  assert.deepStrictEqual([pas("salam"), pas("tasbih"), pas("fatima")], [[3, 1], [33, 33, 33, 1], [33, 33, 34]], "répétitions");
+  assert.strictEqual(de("n").pop(), "aslamtu", "dernières paroles avant de dormir (Muslim 2710)");
 }
 
 // Chaque pays d'annonce a un nom dans chaque langue et des annonces bien formées

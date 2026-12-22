@@ -2,7 +2,7 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-22. **84 référence(s) sur 84** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-22. **92 référence(s) sur 92** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
@@ -67,6 +67,14 @@ Dernière vérification : 2026-12-22. **84 référence(s) sur 84** ont un texte 
 | jum | Multiplier les salutations sur le Prophète ﷺ le vendredi | [Abou Dawoud 1047](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1047) | ✅ texte conforme | non indiqué par Bayan |
 | jum | L'heure exaucée, la dernière avant le maghrib | [Abou Dawoud 1048](https://bayan.alwa7i.com/hadith/sunan-abi-dawud/n/1048) | ✅ texte conforme | non indiqué par Bayan |
 | mois | Il jeûnait Cha'bane plus que tout autre mois hors Ramadan | [Boukhari 1969](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1969) | ✅ texte conforme | صحيح |
+| dhikr | Après la prière : istighfar trois fois puis Allahoumma anta s-salam, à la fin de la prière | [Muslim 591](https://bayan.alwa7i.com/hadith/sahih-muslim/n/591) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : les trois sourates dans les mains, trois fois | [Boukhari 5017](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/5017) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : le verset du Trône | [Boukhari 2311](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2311) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : 33 tasbih, 33 tahmid, 34 takbir | [Boukhari 5362](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/5362) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : 33 tasbih, 33 tahmid, 34 takbir | [Muslim 2727](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2727) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : Bismika llahoumma amoutou wa ahya | [Boukhari 6324](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/6324) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : Allahoumma inni aslamtou wajhi ilayk, en dernières paroles | [Muslim 2710](https://bayan.alwa7i.com/hadith/sahih-muslim/n/2710) | ✅ texte conforme | صحيح |
+| dhikr | Adhkar : Au coucher : Allahoumma aslamtou wajhi ilayk (formulation proche) | [Boukhari 247](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/247) | ✅ texte conforme | صحيح |
 | rattrapage | Aïcha rattrapait ses jours manqués en Cha'bane | [Boukhari 1950](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1950) | ✅ texte conforme | صحيح |
 | rattrapage | Aïcha rattrapait ses jours manqués en Cha'bane | [Muslim 1146](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1146) | ✅ texte conforme | صحيح |
 | zakat | Prise aux plus aisés et rendue aux pauvres | [Boukhari 1395](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/1395) | ✅ texte conforme | صحيح |
