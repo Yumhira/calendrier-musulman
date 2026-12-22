@@ -144,6 +144,7 @@ sw.js                      fonctionnement hors ligne (change VERSION si tu ajout
 icones/                    icônes de l'application
 js/langues.js              textes en français, anglais et arabe
 js/calendrier.js           dates hégiriennes, événements, export .ics
+polices/                   police Alexandria (licence OFL)
 js/ajustements.js          débuts de mois annoncés, par pays
 scripts/generer-ics.js     génère les agendas du dossier ics/
 scripts/rappel-annonce.js  détecte les veilles de Nuit du doute

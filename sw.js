@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v29";
+const VERSION = "v30";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
@@ -23,6 +23,8 @@ const FICHIERS = [
   "js/modules/noms.js",
   "js/modules/avenir.js",
   "js/modules/plus.js",
+  "polices/alexandria-arabic-wght-normal.woff2",
+  "polices/alexandria-latin-wght-normal.woff2",
   "icones/icone-192.png",
   "icones/icone-512.png",
   "icones/apple-touch-icon.png",
@@ -48,12 +50,11 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  const police = url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com";
-  if (url.origin !== location.origin && !police) return;
+  if (url.origin !== location.origin) return;
 
-  if (police || url.pathname.includes("/icones/")) {
+  if (/\/(polices|icones)\//.test(url.pathname)) {
     e.respondWith(caches.match(req).then(r => r || fetch(req).then(res => {
-      if (res.ok || res.type === "opaque") { const copie = res.clone(); caches.open(CACHE).then(c => c.put(req, copie)); }
+      if (res.ok) { const copie = res.clone(); caches.open(CACHE).then(c => c.put(req, copie)); }
       return res;
     })));
     return;
