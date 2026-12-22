@@ -1,0 +1,53 @@
+name: Tests
+
+# Vérifie chaque pull request : moteur, documents générés, version du cache, puis l'interface.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  moteur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/tests.js
+      - name: Agendas et relecture à jour
+        run: |
+          node scripts/generer-ics.js
+          node scripts/relecture.js
+          if [ -n "$(git status --porcelain ics docs/relecture-textes.md)" ]; then
+            echo "::error::Lance « npm run ics » et « npm run relecture », puis ajoute les fichiers au commit."
+            git status --short; exit 1
+          fi
+      - name: VERSION augmentée dans sw.js
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: node scripts/verifier-version.js "$BASE"
+
+  interface:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - name: Audit de l'interface
+        run: |
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 1
+          python3 scripts/audit.py
