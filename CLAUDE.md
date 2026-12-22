@@ -45,8 +45,10 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** (adhkar du matin 
 | `js/noms.js` | Les 99 noms d'Allah (`CM_NOMS`), liste de Tirmidhi 3507 dans son ordre : `[arabe, translittération, sens fr, sens en]`. Noms arabes repris de l'API Aladhan (`api.aladhan.com/v1/asmaAlHusna`) puis corrigés ; translittération et sens rédigés pour le projet. |
 | `js/dhikr.js` | Les adhkar du matin, du soir et après la prière (`CM_DHIKR`), module UMD : `{id, quand ("m", "s", "ms", "p"), n (répétitions), ar, tr (translittération), fr, en (texte, ou `{m, s}` quand le matin et le soir diffèrent), etapes (facultatif : `[{n, ar, tr, fr, en}]` dites à la suite, somme des `n` = `n`), fadl {fr, en, ar}, src {fr, en, ar}}`. Sourates 112 à 114 copiées depuis api.alquran.cloud (`quran-simple`). |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france` = CFCM, `paris` = Grande Mosquée de Paris, `belgique`, `maroc`, `algerie`, `tunisie`). Seul le CFCM a des dates pour l'instant (Ramadan et Chawwal 1448, communiqué du 16 décembre 2026). |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v29`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v30`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA, et `lune.webp` (image de la Lune). `short_name` vaut « Calendrier musulman ». |
+| `polices/` | Alexandria (arabe et latin, variable, licence OFL dans `OFL.txt`), prise dans le paquet npm `@fontsource-variable/alexandria` 5.3.1. Hébergée ici depuis décembre 2026 : aucune requête vers Google, et elle est gardée hors ligne. |
+| `icones/partage.png` | Image d'aperçu du lien (1200 × 630), générée par `scripts/image-partage.py`. Les balises `og:` sont dans `index.html`. |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
 | `scripts/generer-ics.js` | Régénère les 19 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
 | `scripts/tests.js` | Tests du moteur (dates, événements, ICS). Doit afficher « Tous les tests passent. » |
