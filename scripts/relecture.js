@@ -70,6 +70,9 @@ for (const [m, nom] of NOTES) {
   l.push(`- **Français :** ${L.fr.notes[m]}`, `- **English:** ${L.en.notes[m]}`, `- **العربية:** ${L.ar.notes[m]}`, "");
   l.push("- [ ] Validé", "- Remarque :", "");
 }
+l.push("## Rattrapage du Ramadan", "");
+for (const k of ["objAicha", "objAide", "objTrop"]) l.push(`- **Français :** ${L.fr.ui[k]}`, `- **English:** ${L.en.ui[k]}`, `- **العربية:** ${L.ar.ui[k]}`, "");
+l.push("- [ ] Validé", "- Remarque :", "");
 l.push("## Les 99 noms d'Allah", "");
 l.push("Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Aladhan, corrigés ; la translittération et les sens français et anglais ont été rédigés pour ce projet (fichier [`js/noms.js`](../js/noms.js)). En arabe, l'appli n'affiche que le nom.", "");
 l.push(`- **Introduction :** ${L.fr.ui.nomsIntro}`, `- **Note sur la liste :** ${L.fr.ui.nomsListe}`, "");

@@ -2,6 +2,9 @@
 APP.module({
   id: "jeunes", titre: "tJeunes", icone: "jeunes", place: "principal", ordre: 30,
   css: `
+.obj p{margin:6px 0 0}
+.obj h4{margin:18px 0 0;font-size:17px;font-weight:600}
+.obj .q svg{width:20px;height:20px}
 .jg{display:grid;gap:8px 56px}
 @media(min-width:1100px){.jg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
 .dette{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--trait)}
@@ -28,6 +31,10 @@ APP.module({
    <div class="nb"><button class="ico" id="dMoins" data-ta="moins">−</button><button class="ico" id="dPlus" data-ta="plus">+</button></div>
    <p data-t="aRattraperAide"></p>
   </div>
+  <div class="section obj" id="obj" hidden><h3 data-t="objTitre"></h3>
+   <p id="objP"></p><p class="aide" data-t="objAicha"></p>
+   <h4 id="objT"></h4><ul class="lignes" id="objL"></ul><p class="aide" data-t="objAide"></p>
+  </div>
   <div class="section sauv"><h3 data-t="sauvegarde"></h3><p class="aide" data-t="sauvegardeAide"></p><p class="aide" id="sauvSafari" data-t="sauvSafari" hidden></p>
    <div class="acts"><button class="btn g" id="exp" data-t="exporter"></button><label class="btn g" for="imp"><span data-t="importer"></span><input type="file" id="imp" accept="application/json,.json"></label></div>
    <p class="msg" id="impMsg" aria-live="polite"></p>
@@ -38,6 +45,7 @@ APP.module({
 
   init() {
     const { $, LS, fill, etat: E } = APP;
+    $("objL").addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (b) APP.choisirJour(APP.parse(b.dataset.d)); });
     $("sauvSafari").hidden = !(APP.safari() && !APP.autonome());
     $("dMoins").onclick = () => { if (APP.dette() > 0) { E.dette0--; APP.enregistrerJeunes(); APP.tout(); } };
     $("dPlus").onclick = () => { E.dette0++; APP.enregistrerJeunes(); APP.tout(); };
@@ -78,6 +86,13 @@ APP.module({
   rendre() {
     const { $, C, U, parse, fill, etat: E } = APP;
     $("dette").textContent = APP.dette();
+    const ob = APP.objectif();
+    $("obj").hidden = !ob;
+    if (ob) {
+      $("objP").textContent = APP.cap(ob.phrase) + (/[.]$/.test(ob.phrase) ? "" : ".");
+      $("objT").textContent = ob.lj ? U.objDates : U.objDates2; $("objT").hidden = !ob.dates.length;
+      $("objL").innerHTML = ob.dates.map(d => `<li><button class="ligne" data-d="${APP.key(d)}" aria-haspopup="dialog"><span><b>${APP.cap(APP.F.J.format(d))}</b><small>${APP.hs(C.hij(d))}</small></span><span class="q">${APP.ICONES.droite}</span></button></li>`).join("");
+    }
     const hy = C.hij(E.T0).y, b = { lj: 0, bid: 0, chaw: 0, arafa: 0, achoura: 0, dix: 0, ram: 0, tot: 0 };
     for (const [k, v] of Object.entries(E.S)) {
       if (v !== "j") continue; const d = parse(k); if (C.hij(d).y !== hy) continue;
