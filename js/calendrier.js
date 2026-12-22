@@ -35,6 +35,21 @@
     return r;
   }
 
+  // Date du 1er jour d'un mois selon le calcul seul (mois = année × 12 + mois − 1).
+  const debutsCalcules = new Map();
+  function debutCalcule(i) {
+    if (debutsCalcules.has(i)) return debutsCalcules.get(i);
+    // Estimation à partir du 1er Mouharram 1448 (16 juin 2026), puis correction mois par mois.
+    let d = add(new Date(2026, 5, 16, 12), Math.round((i - 1448 * 12) * 29.530588));
+    for (let k = 0; k < 6; k++) {
+      const b = base(d), ecart = i - (b.y * 12 + b.m - 1);
+      if (!ecart) { d = add(d, 1 - b.d); break; }
+      d = add(d, ecart > 0 ? 31 - b.d : -b.d);
+    }
+    debutsCalcules.set(i, d);
+    return d;
+  }
+
   /**
    * Crée un calendrier.
    * @param {object} o
@@ -45,26 +60,40 @@
   function creer(o = {}) {
     const adj = o.adj || 0;
     const T = LANGUES[o.langue] || LANGUES.fr;
-    // Chaque annonce décale le calcul à partir de sa date, jusqu'à l'annonce suivante.
+    // Débuts de mois. Un mois est repéré par un nombre : année × 12 + (mois − 1).
+    // Seul le mois annoncé change de date ; ses voisins suivent le calcul, sauf quand
+    // il faut les déplacer d'un jour pour que chaque mois garde 29 ou 30 jours.
     const AJ = (o.ajustements || []).map(a => {
       const [Y, M] = a.mois.split("-").map(Number), S = parse(a.debut);
-      let b0 = null;
-      for (let k = -5; k <= 5 && !b0; k++) { const t = add(S, k), b = base(t); if (b.y === Y && b.m === M && b.d === 1) b0 = t; }
-      return b0 ? { Y, M, S, b0, delta: days(b0, S) } : null;
+      const proche = [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5].some(k => { const b = base(add(S, k)); return b.y === Y && b.m === M && b.d === 1; });
+      return proche ? { Y, M, S, i: Y * 12 + M - 1 } : null;
     }).filter(Boolean).sort((a, b) => a.S - b.S);
+
+    const debuts = new Map(AJ.map(a => [a.i, a.S])), annonces = new Set(debuts.keys());
+    const debut = i => debuts.get(i) || debutCalcule(i);
+    for (const a of AJ) {
+      // Vers l'avant : le mois annoncé et les suivants gardent 29 ou 30 jours.
+      for (let i = a.i; !annonces.has(i + 1); i++) {
+        const n = days(debut(i), debut(i + 1));
+        if (n === 29 || n === 30) break;
+        debuts.set(i + 1, add(debut(i), n < 29 ? 29 : 30));
+      }
+      // Vers l'arrière : un Ramadan annoncé un jour plus tard veut dire que Cha'bane avait commencé plus tard.
+      for (let i = a.i - 1; !annonces.has(i); i--) {
+        const n = days(debut(i), debut(i + 1));
+        if (n === 29 || n === 30) break;
+        debuts.set(i, add(debut(i + 1), n < 29 ? -29 : -30));
+      }
+    }
 
     const cache = new Map();
     function core(d) {
-      let shift = 0;
-      for (const a of AJ) if (a.S <= d) shift = a.delta;
-      // Mois annoncé plus tard que le calcul : les jours entre les deux prolongent le mois précédent.
-      for (const a of AJ) {
-        if (a.delta > 0 && a.b0 <= d && d < a.S) {
-          const prev = core(add(a.b0, -1));
-          return { y: prev.y, m: prev.m, d: Math.min(30, prev.d + days(add(a.b0, -1), d)) };
-        }
-      }
-      return base(add(d, -shift));
+      const b = base(d);
+      if (!debuts.size) return b;
+      let i = b.y * 12 + b.m; // le mois suivant : une annonce peut l'avoir avancé
+      while (debut(i) > d) i--;
+      // Deux annonces incompatibles ne doivent jamais afficher de 31e jour.
+      return { y: Math.floor(i / 12), m: i % 12 + 1, d: Math.min(30, days(debut(i), d) + 1) };
     }
     function hij(d) {
       const k = key(d);

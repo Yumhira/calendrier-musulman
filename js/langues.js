@@ -69,7 +69,7 @@
         lj: "Le Prophète ﷺ jeûnait le lundi et le jeudi, jours où les œuvres sont présentées à Allah (Tirmidhi).",
         jum: "Prière du Joumou'a, obligatoire pour les hommes. Lecture recommandée de la sourate al-Kahf. Il est déconseillé de jeûner le vendredi seul."
       },
-      sources: { calcul: "Calcul Umm al-Qura", arabie: "Arabie saoudite", france: "France", belgique: "Belgique", maroc: "Maroc", algerie: "Algérie", tunisie: "Tunisie" },
+      sources: { calcul: "Calcul Umm al-Qura", arabie: "Arabie saoudite", france: "France (CFCM)", paris: "France (Grande Mosquée de Paris)", belgique: "Belgique", maroc: "Maroc", algerie: "Algérie", tunisie: "Tunisie" },
       ui: {
         titre: "Calendrier musulman", auteur: "Créé par Haytham", installer: "Installer", reglages: "Réglages", fermer: "Fermer",
         tJour: "Jour", tMois: "Mois", tJeunes: "Jeûnes", tAvenir: "À venir", tAccueil: "Accueil", tCalendrier: "Calendrier", tPlus: "Plus", outils: "Outils", toutVoir: "Tout voir", prochains: "Prochainement", voirJour: "Ouvrir la journée", jourPrec: "Jour précédent", jourSuiv: "Jour suivant", bientot: "{e} dans {n} jours", bientot1: "{e} demain", detteN: "Jours de Ramadan à rattraper : {n}",
@@ -162,7 +162,7 @@
         lj: "The Prophet ﷺ fasted on Mondays and Thursdays, the days when deeds are presented to Allah (Tirmidhi).",
         jum: "Friday prayer, obligatory for men. Reading Surah al-Kahf is recommended. Singling out Friday alone for fasting is disliked."
       },
-      sources: { calcul: "Umm al-Qura calculation", arabie: "Saudi Arabia", france: "France", belgique: "Belgium", maroc: "Morocco", algerie: "Algeria", tunisie: "Tunisia" },
+      sources: { calcul: "Umm al-Qura calculation", arabie: "Saudi Arabia", france: "France (CFCM)", paris: "France (Grand Mosque of Paris)", belgique: "Belgium", maroc: "Morocco", algerie: "Algeria", tunisie: "Tunisia" },
       ui: {
         titre: "Muslim calendar", auteur: "Created by Haytham", installer: "Install", reglages: "Settings", fermer: "Close",
         tJour: "Day", tMois: "Month", tJeunes: "Fasts", tAvenir: "Upcoming", tAccueil: "Home", tCalendrier: "Calendar", tPlus: "More", outils: "Tools", toutVoir: "See all", prochains: "Coming up", voirJour: "Open today", jourPrec: "Previous day", jourSuiv: "Next day", bientot: "{e} in {n} days", bientot1: "{e} tomorrow", detteN: "Ramadan days to make up: {n}",
@@ -252,7 +252,7 @@
         lj: "كان النبي ﷺ يصوم الاثنين والخميس، وفيهما تُعرض الأعمال على الله (الترمذي).",
         jum: "صلاة الجمعة واجبة على الرجال. تُستحب قراءة سورة الكهف، ويُكره إفراد يوم الجمعة بالصيام."
       },
-      sources: { calcul: "حساب أم القرى", arabie: "السعودية", france: "فرنسا", belgique: "بلجيكا", maroc: "المغرب", algerie: "الجزائر", tunisie: "تونس" },
+      sources: { calcul: "حساب أم القرى", arabie: "السعودية", france: "فرنسا (المجلس الفرنسي للديانة الإسلامية)", paris: "فرنسا (مسجد باريس الكبير)", belgique: "بلجيكا", maroc: "المغرب", algerie: "الجزائر", tunisie: "تونس" },
       ui: {
         titre: "التقويم الإسلامي", auteur: "من إعداد هيثم", installer: "تثبيت", reglages: "الإعدادات", fermer: "إغلاق",
         tJour: "اليوم", tMois: "الشهر", tJeunes: "الصيام", tAvenir: "القادم", tAccueil: "الرئيسية", tCalendrier: "التقويم", tPlus: "المزيد", outils: "الأدوات", toutVoir: "عرض الكل", prochains: "قريبًا", voirJour: "تفاصيل اليوم", jourPrec: "اليوم السابق", jourSuiv: "اليوم التالي", bientot: "{e} بعد {n} يومًا", bientot1: "{e} غدًا", detteN: "أيام رمضان للقضاء: {n}",

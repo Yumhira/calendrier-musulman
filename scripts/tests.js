@@ -20,6 +20,22 @@ const a = s => { const r = A.hij(CM.parse(s)); return r.d + "/" + r.m; };
 assert.strictEqual(a("2027-02-08"), "30/8", "veille décalée = 30 Cha'bane");
 assert.strictEqual(a("2027-02-09"), "1/9", "Ramadan annoncé");
 assert.strictEqual(a("2027-03-10"), "1/10", "Aïd décalé");
+// … mais pas les années suivantes, et la veille n'est jamais un deuxième « 30 »
+assert.strictEqual(a("2028-01-28"), "1/9", "Ramadan 1449 revient au calcul");
+assert.strictEqual(a("2027-05-07"), "1/12", "Dhou al-hijja 1448 revient au calcul");
+assert.strictEqual(a("2027-02-07"), "29/8", "Cha'bane garde 30 jours au plus, sans jour en double");
+for (const aj of [["1448-09", "2027-02-09"], ["1448-09", "2027-02-07"], ["1448-10", "2027-03-10"], ["1448-12", "2027-05-08"]]) {
+  const X = CM.creer({ ajustements: [{ mois: aj[0], debut: aj[1] }] });
+  let long = 0;
+  for (let i = 0; i < 900; i++) {
+    const x = X.hij(CM.add(CM.parse("2026-06-16"), i));
+    if (x.d === 1) { assert.ok(!i || long === 29 || long === 30, "mois de " + long + " jours après l'annonce " + aj); long = 0; }
+    assert.strictEqual(x.d, ++long, "jours qui se suivent après l'annonce " + aj);
+  }
+}
+// Une annonce égale au calcul ne change aucune date
+const EG = CM.creer({ ajustements: [{ mois: "1448-09", debut: "2027-02-08" }] });
+for (let i = 0; i < 900; i++) { const d = CM.add(CM.parse("2026-01-01"), i); assert.deepStrictEqual(EG.hij(d), C.hij(d), "annonce égale au calcul"); }
 
 // Nuit du doute le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da ; grandes dates « à confirmer » sans annonce
 assert.ok(C.evs(CM.parse("2027-02-06")).some(x => x.id === "doute"), "nuit du doute le 29 Cha'bane 1448");

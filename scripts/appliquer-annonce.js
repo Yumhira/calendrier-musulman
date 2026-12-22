@@ -14,7 +14,7 @@ const path = require("path");
 const CM = require("../js/calendrier.js");
 
 const FICHIER = path.join(__dirname, "..", "js", "ajustements.js");
-const PAYS = { "Arabie saoudite": "arabie", "France": "france", "Belgique": "belgique", "Maroc": "maroc", "Algérie": "algerie", "Tunisie": "tunisie" };
+const PAYS = { "Arabie saoudite": "arabie", "France (CFCM)": "france", "France (Grande Mosquée de Paris)": "paris", "Belgique": "belgique", "Maroc": "maroc", "Algérie": "algerie", "Tunisie": "tunisie" };
 const fin = (ok, message) => { console.log(JSON.stringify({ ok, message })); process.exit(0); };
 
 // Le formulaire GitHub produit des sections « ### Titre » suivies de la réponse.
@@ -53,10 +53,14 @@ A[pays] = liste;
 // Réécrit le fichier en gardant son en-tête.
 const texte = fs.readFileSync(FICHIER, "utf8");
 const entete = texte.slice(0, texte.indexOf("  return {"));
+const COMMENTAIRES = {
+  calcul: "« calcul » ne reçoit jamais d'annonce : c'est le calendrier Umm al-Qura brut.",
+  france: "France : le CFCM fixe ses dates à l'avance par le calcul ; la Grande Mosquée de Paris annonce les siennes à la Nuit du doute."
+};
 const ligne = x => `      { mois: ${JSON.stringify(x.mois)}, debut: ${JSON.stringify(x.debut)}, source: ${JSON.stringify(x.source)} }`;
 const blocs = Object.keys(A).map(k => {
   const L = A[k];
-  const com = k === "calcul" ? "    // « calcul » ne reçoit jamais d'annonce : c'est le calendrier Umm al-Qura brut.\n" : "";
+  const com = COMMENTAIRES[k] ? "    // " + COMMENTAIRES[k] + "\n" : "";
   return com + (L.length ? `    ${k}: [\n${L.map(ligne).join(",\n")}\n    ]` : `    ${k}: []`);
 });
 fs.writeFileSync(FICHIER, entete + "  return {\n" + blocs.join(",\n") + "\n  };\n});\n");

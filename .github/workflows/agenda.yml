@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   generer:
@@ -27,6 +28,7 @@ jobs:
           node-version: 22
       - run: node scripts/generer-ics.js
       - name: Enregistrer les agendas
+        id: enregistrer
         run: |
           if [ -n "$(git status --porcelain ics)" ]; then
             git config user.name "github-actions[bot]"
@@ -34,6 +36,15 @@ jobs:
             git add ics
             git commit -m "Agendas .ics mis à jour"
             git push
+            echo "change=oui" >> "$GITHUB_OUTPUT"
           else
             echo "Aucun changement."
           fi
+
+      # Un commit poussé avec GITHUB_TOKEN ne relance pas GitHub Pages : on demande la publication.
+      - name: Publier le site
+        continue-on-error: true
+        if: steps.enregistrer.outputs.change == 'oui' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

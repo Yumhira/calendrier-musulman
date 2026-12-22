@@ -30,7 +30,7 @@ console.log(JSON.stringify({
     `- Sinon : le mois commence le **${iso(apres)}**.`,
     `- Le calcul Umm al-Qura, utilisé par défaut, le fait commencer le **${iso(calcul)}**.`,
     "",
-    "Pour chaque pays dont l'annonce diffère du calcul, ajouter une ligne dans `js/ajustements.js` :",
+    "Pour **chaque pays**, même si la date annoncée est celle du calcul, ajouter une ligne dans `js/ajustements.js` (c'est ce qui retire « date à confirmer ») :",
     "",
     "```js",
     `{ mois: "${a}-${mm}", debut: "AAAA-MM-JJ", source: "…" },`,
