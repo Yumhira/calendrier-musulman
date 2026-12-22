@@ -1,10 +1,10 @@
 /*
- * Calendrier musulman — adhkar du matin et du soir.
+ * Calendrier musulman — adhkar du matin, du soir, d'après la prière et du coucher.
  * Une sélection courte, chaque dhikr avec sa source (vérifiée avec Bayan : sources/hadiths.json).
- * Champs : id ; quand ("m" matin, "s" soir, "ms" les deux, "p" après la prière) ; n (répétitions) ;
+ * Champs : id ; quand ("m" matin, "s" soir, "ms" les deux, "p" après la prière, "n" au coucher) ; n (répétitions) ;
  * etapes (facultatif) : phrases dites à la suite, [{n, ar, tr, fr, en}], dont la somme des n vaut n ;
  * ar, tr (translittération), fr, en (texte ou {m, s} quand le matin et le soir diffèrent) ; fadl (mérite, d'après le hadith) ; src.
- * Sourates 112 à 114 : texte « quran-simple » de api.alquran.cloud. Les traductions sont des traductions
+ * Sourates 112 à 114 et verset du Trône (2:255) : texte « quran-simple » de api.alquran.cloud. Les traductions sont des traductions
  * du sens, rédigées pour le projet, à faire relire (docs/relecture-textes.md).
  * Licence MIT.
  */
@@ -191,6 +191,41 @@
   }
  },
  {
+  "id": "salam",
+  "quand": "p",
+  "n": 4,
+  "ar": "أَسْتَغْفِرُ اللَّهَ\nاللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ",
+  "tr": "Astaghfiru llâh.\nAllâhumma anta s-salâmu wa minka s-salâm, tabârakta dha l-jalâli wa l-ikrâm.",
+  "fr": "3 fois « Je demande pardon à Allah », puis une fois : « Ô Allah, Tu es la Paix et de Toi vient la paix. Béni sois-Tu, Toi qui possèdes la majesté et la générosité. »",
+  "en": "3 times “I ask Allah for forgiveness”, then once: “O Allah, You are Peace and from You comes peace. Blessed are You, Possessor of majesty and generosity.”",
+  "etapes": [
+   {
+    "n": 3,
+    "ar": "أَسْتَغْفِرُ اللَّهَ",
+    "tr": "Astaghfiru llâh.",
+    "fr": "Je demande pardon à Allah.",
+    "en": "I ask Allah for forgiveness."
+   },
+   {
+    "n": 1,
+    "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ",
+    "tr": "Allâhumma anta s-salâmu wa minka s-salâm, tabârakta dha l-jalâli wa l-ikrâm.",
+    "fr": "Ô Allah, Tu es la Paix et de Toi vient la paix. Béni sois-Tu, Toi qui possèdes la majesté et la générosité.",
+    "en": "O Allah, You are Peace and from You comes peace. Blessed are You, Possessor of majesty and generosity."
+   }
+  ],
+  "fadl": {
+   "fr": "Le Prophète ﷺ commençait par ces paroles dès la fin de la prière.",
+   "en": "The Prophet ﷺ began with these words as soon as the prayer ended.",
+   "ar": "كان رسول الله ﷺ إذا انصرف من صلاته استغفر ثلاثًا وقال ذلك."
+  },
+  "src": {
+   "fr": "Muslim 591",
+   "en": "Muslim 591",
+   "ar": "مسلم 591"
+  }
+ },
+ {
   "id": "tasbih",
   "quand": "p",
   "n": 100,
@@ -237,6 +272,124 @@
    "fr": "Muslim 597",
    "en": "Muslim 597",
    "ar": "مسلم 597"
+  }
+ },
+ {
+  "id": "mains",
+  "quand": "n",
+  "n": 3,
+  "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ مِنْ شَرِّ مَا خَلَقَ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ النَّاسِ مَلِكِ النَّاسِ إِلَٰهِ النَّاسِ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ مِنَ الْجِنَّةِ وَالنَّاسِ",
+  "tr": "Bismi llâhi r-rahmâni r-rahîm. Qul huwa llâhu ahad. Allâhu s-samad. Lam yalid wa lam yûlad. Wa lam yakun lahû kufuwan ahad.\nBismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi l-falaq. Min sharri mâ khalaq. Wa min sharri ghâsiqin idhâ waqab. Wa min sharri n-naffâthâti fi l-'uqad. Wa min sharri hâsidin idhâ hasad.\nBismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi n-nâs. Maliki n-nâs. Ilâhi n-nâs. Min sharri l-waswâsi l-khannâs. Alladhî yuwaswisu fî sudûri n-nâs. Mina l-jinnati wa n-nâs.",
+  "fr": "Sourates al-Ikhlas (Dis : Il est Allah, Unique…), al-Falaq (Dis : Je cherche protection auprès du Seigneur de l'aube…) et an-Nas (Dis : Je cherche protection auprès du Seigneur des hommes…).",
+  "en": "Surahs al-Ikhlas (Say: He is Allah, the One…), al-Falaq (Say: I seek refuge in the Lord of daybreak…) and an-Nas (Say: I seek refuge in the Lord of mankind…).",
+  "fadl": {
+   "fr": "Chaque nuit au lit, le Prophète ﷺ joignait les mains, y soufflait et y récitait ces trois sourates, puis les passait sur son corps en commençant par la tête et le visage. Il le faisait trois fois.",
+   "en": "Every night in bed, the Prophet ﷺ cupped his hands, blew into them and recited these three surahs, then wiped them over his body, starting with the head and face. He did this three times.",
+   "ar": "كان النبي ﷺ إذا أوى إلى فراشه كل ليلة جمع كفيه ثم نفث فيهما فقرأ فيهما هذه السور، ثم يمسح بهما ما استطاع من جسده، يبدأ برأسه ووجهه، يفعل ذلك ثلاث مرات."
+  },
+  "src": {
+   "fr": "Boukhari 5017",
+   "en": "Bukhari 5017",
+   "ar": "البخاري 5017"
+  }
+ },
+ {
+  "id": "kursi",
+  "quand": "n",
+  "n": 1,
+  "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+  "tr": "Allâhu lâ ilâha illâ huwa l-hayyu l-qayyûm. Lâ ta'khudhuhû sinatun wa lâ nawm. Lahû mâ fi s-samâwâti wa mâ fi l-ard. Man dha lladhî yashfa'u 'indahû illâ bi idhnih. Ya'lamu mâ bayna aydîhim wa mâ khalfahum, wa lâ yuhîtûna bi shay'in min 'ilmihî illâ bimâ shâ'. Wasi'a kursiyyuhu s-samâwâti wa l-ard, wa lâ ya'ûduhû hifzuhumâ, wa huwa l-'aliyyu l-'azîm.",
+  "fr": "Le verset du Trône (al-Baqara, 255). Allah, il n'y a de divinité que Lui, le Vivant, Celui qui subsiste par Lui-même. Ni somnolence ni sommeil ne Le saisissent. À Lui ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission ? Il sait ce qui est devant eux et derrière eux, et ils n'embrassent de Sa science que ce qu'Il veut. Son Trône s'étend sur les cieux et la terre, et les garder ne Lui pèse pas. Il est le Très-Haut, l'Immense.",
+  "en": "The Verse of the Throne (al-Baqarah, 255). Allah, there is no god but Him, the Living, the Sustainer of all. Neither drowsiness nor sleep overtakes Him. His is what is in the heavens and on the earth. Who can intercede with Him without His permission? He knows what is before them and behind them, and they grasp of His knowledge only what He wills. His Throne extends over the heavens and the earth, and preserving them does not weary Him. He is the Most High, the Immense.",
+  "fadl": {
+   "fr": "Qui la récite au coucher est gardé par Allah, et aucun diable ne l'approche jusqu'au matin.",
+   "en": "Whoever recites it at bedtime is guarded by Allah, and no devil comes near until morning.",
+   "ar": "«لن يزال عليك من الله حافظ، ولا يقربنك شيطان حتى تصبح»"
+  },
+  "src": {
+   "fr": "Boukhari 2311",
+   "en": "Bukhari 2311",
+   "ar": "البخاري 2311"
+  }
+ },
+ {
+  "id": "fatima",
+  "quand": "n",
+  "n": 100,
+  "ar": "سُبْحَانَ اللَّهِ\nالْحَمْدُ لِلَّهِ\nاللَّهُ أَكْبَرُ",
+  "tr": "Subhâna llâh.\nAl-hamdu lillâh.\nAllâhu akbar.",
+  "fr": "33 fois « Gloire à Allah », 33 fois « Louange à Allah », 34 fois « Allah est le plus grand ».",
+  "en": "33 times “Glory be to Allah”, 33 times “Praise be to Allah”, 34 times “Allah is the greatest”.",
+  "etapes": [
+   {
+    "n": 33,
+    "ar": "سُبْحَانَ اللَّهِ",
+    "tr": "Subhâna llâh.",
+    "fr": "Gloire à Allah.",
+    "en": "Glory be to Allah."
+   },
+   {
+    "n": 33,
+    "ar": "الْحَمْدُ لِلَّهِ",
+    "tr": "Al-hamdu lillâh.",
+    "fr": "Louange à Allah.",
+    "en": "Praise be to Allah."
+   },
+   {
+    "n": 34,
+    "ar": "اللَّهُ أَكْبَرُ",
+    "tr": "Allâhu akbar.",
+    "fr": "Allah est le plus grand.",
+    "en": "Allah is the greatest."
+   }
+  ],
+  "fadl": {
+   "fr": "Le Prophète ﷺ l'a enseigné à sa fille Fatima, qui demandait un serviteur, en lui disant que c'était mieux pour elle.",
+   "en": "The Prophet ﷺ taught it to his daughter Fatimah, who was asking for a servant, and told her it was better for her.",
+   "ar": "علّمه النبي ﷺ ابنته فاطمة لما سألته خادمًا: «ألا أخبرك ما هو خير لك منه؟»"
+  },
+  "src": {
+   "fr": "Boukhari 5362, Muslim 2727",
+   "en": "Bukhari 5362, Muslim 2727",
+   "ar": "البخاري 5362، مسلم 2727"
+  }
+ },
+ {
+  "id": "bismika",
+  "quand": "n",
+  "n": 1,
+  "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  "tr": "Bismika llâhumma amûtu wa ahyâ.",
+  "fr": "En Ton nom, ô Allah, je meurs et je vis.",
+  "en": "In Your name, O Allah, I die and I live.",
+  "fadl": {
+   "fr": "Le Prophète ﷺ le disait quand il voulait dormir.",
+   "en": "The Prophet ﷺ said it when he was going to sleep.",
+   "ar": "كان النبي ﷺ يقوله إذا أراد أن ينام."
+  },
+  "src": {
+   "fr": "Boukhari 6324",
+   "en": "Bukhari 6324",
+   "ar": "البخاري 6324"
+  }
+ },
+ {
+  "id": "aslamtu",
+  "quand": "n",
+  "n": 1,
+  "ar": "اللَّهُمَّ إِنِّي أَسْلَمْتُ وَجْهِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+  "tr": "Allâhumma innî aslamtu wajhî ilayk, wa fawwadtu amrî ilayk, wa alja'tu zahrî ilayk, raghbatan wa rahbatan ilayk, lâ malja'a wa lâ manjâ minka illâ ilayk, âmantu bi kitâbika lladhî anzalt, wa bi nabiyyika lladhî arsalt.",
+  "fr": "Ô Allah, je tourne mon visage vers Toi, je Te confie mes affaires et je m'appuie sur Toi, par espoir et par crainte de Toi. Il n'y a de refuge et de salut contre Toi qu'auprès de Toi. Je crois en Ton Livre que Tu as révélé et en Ton Prophète que Tu as envoyé.",
+  "en": "O Allah, I turn my face to You, I entrust my affairs to You and I rely on You, in hope and in fear of You. There is no refuge and no escape from You except with You. I believe in Your Book which You revealed and in Your Prophet whom You sent.",
+  "fadl": {
+   "fr": "À dire en dernier, après les ablutions, couché sur le côté droit : qui meurt cette nuit-là meurt sur la foi naturelle (fitra).",
+   "en": "To be said last, after wudu, lying on the right side: whoever dies that night dies upon the natural faith (fitrah).",
+   "ar": "يُقال آخرًا بعد الوضوء، على الشق الأيمن: «فإن مت من ليلتك مت وأنت على الفطرة»"
+  },
+  "src": {
+   "fr": "Muslim 2710, Boukhari 247",
+   "en": "Muslim 2710, Bukhari 247",
+   "ar": "مسلم 2710، البخاري 247"
   }
  }
 ];

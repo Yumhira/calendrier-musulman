@@ -117,6 +117,7 @@
         zkAgenda: "Ajouter à mon agenda", zkNote: "Date enregistrée.", zkIcsOk: "Fichier prêt : ouvre-le pour ajouter les cinq prochaines dates à ton agenda.", zkProchaine: "Prochaine zakat : {d}, dans {n} j",
         zkAuj: "C'est aujourd'hui, {d}", zkAccueil: "Ta zakat dans {n} jours", zkAccueil0: "Ta zakat est à donner aujourd'hui", zkTitreAgenda: "Zakat à calculer et à donner",
         zkDescAgenda: "Une année lunaire est passée depuis ta dernière date de zakat.", zkRegles: "Les règles en bref", zkPoints: ["La zakat est un pilier de l'islam. Elle est prise aux plus aisés et rendue aux pauvres (Boukhari, Muslim).", "Elle est due quand on possède le nissab et qu'une année lunaire est passée (Abou Dawoud).", "Le nissab est de 20 dinars d'or (Abou Dawoud), soit environ 85 g, ou de cinq onces d'argent, 200 dirhams (Boukhari, Muslim), soit environ 595 g.", "On donne un quarantième, soit 2,5 % (Boukhari).", "Elle revient aux huit catégories citées dans la sourate at-Tawba, verset 60, dont les pauvres et les nécessiteux.", "Les savants ont des avis différents sur les bijoux portés, les dettes longues, les actions et l'épargne bloquée. Pour ces cas, demande à une personne de savoir.", "Ce calcul ne concerne ni la zakat al-fitr, donnée avant la prière de l'Aïd al-Fitr, ni les récoltes et le bétail."],
+        dhCoucher: "Coucher", dhIntroN: "Au lit, avant de dormir. Touche le compteur à chaque répétition.", dhFiniN: "Tout est dit. Bonne nuit.",
         dows: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
       }
     },
@@ -225,6 +226,7 @@
         zkAgenda: "Add to my calendar", zkNote: "Date saved.", zkIcsOk: "File ready: open it to add the next five dates to your calendar.", zkProchaine: "Next zakat: {d}, in {n} d",
         zkAuj: "It is today, {d}", zkAccueil: "Your zakat in {n} days", zkAccueil0: "Your zakat is due today", zkTitreAgenda: "Zakat to work out and give",
         zkDescAgenda: "One lunar year has passed since your last zakat date.", zkRegles: "The rules in short", zkPoints: ["Zakat is a pillar of Islam. It is taken from the well-off and given back to the poor (Bukhari, Muslim).", "It is due when you own the nisab and one lunar year has passed (Abu Dawud).", "The nisab is 20 dinars of gold (Abu Dawud), about 85 g, or five ounces of silver, 200 dirhams (Bukhari, Muslim), about 595 g.", "One fortieth is given, that is 2.5% (Bukhari).", "It goes to the eight categories named in Surah at-Tawbah, verse 60, including the poor and the needy.", "Scholars hold different views on jewellery that is worn, long-term debts, shares and locked savings. For these cases, ask a person of knowledge.", "This calculation covers neither Zakat al-Fitr, given before the Eid al-Fitr prayer, nor crops and livestock."],
+        dhCoucher: "Bedtime", dhIntroN: "In bed, before sleeping. Tap the counter each time you say one.", dhFiniN: "All said. Good night.",
         dows: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
       }
     },
@@ -332,6 +334,7 @@
         zkAgenda: "إضافة إلى تقويمي", zkNote: "حُفظ الموعد.", zkIcsOk: "الملف جاهز: افتحه لإضافة المواعيد الخمسة القادمة إلى تقويمك.", zkProchaine: "الزكاة القادمة: {d}، بعد {n} يوم",
         zkAuj: "الموعد اليوم، {d}", zkAccueil: "زكاتك بعد {n} يومًا", zkAccueil0: "زكاتك تجب اليوم", zkTitreAgenda: "حساب الزكاة وإخراجها",
         zkDescAgenda: "مضى حول قمري على موعد زكاتك السابق.", zkRegles: "الأحكام باختصار", zkPoints: ["الزكاة ركن من أركان الإسلام، تؤخذ من الأغنياء وترد على الفقراء (البخاري ومسلم).", "تجب على من ملك النصاب وحال عليه الحول القمري (أبو داود).", "النصاب عشرون دينارًا من الذهب (أبو داود)، أي نحو 85 غرامًا، أو خمس أواق من الفضة، وهي مئتا درهم (البخاري ومسلم)، أي نحو 595 غرامًا.", "يُخرج ربع العشر، أي 2.5% (البخاري).", "تُصرف للأصناف الثمانية المذكورة في سورة التوبة، الآية 60، ومنهم الفقراء والمساكين.", "للعلماء أقوال مختلفة في الحلي الملبوس والديون الطويلة والأسهم والمدخرات المجمدة. فاسأل أهل العلم في هذه الحالات.", "لا يشمل هذا الحساب زكاة الفطر التي تُخرج قبل صلاة عيد الفطر، ولا زكاة الزروع والأنعام."],
+        dhCoucher: "النوم", dhIntroN: "عند النوم في الفراش. اضغط على العدّاد في كل مرة.", dhFiniN: "تمّت أذكار النوم. ليلة طيبة.",
         dows: ["اثن", "ثلا", "أرب", "خمي", "جمع", "سبت", "أحد"]
       }
     }

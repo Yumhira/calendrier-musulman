@@ -807,12 +807,13 @@ Liste de Tirmidhi (3507), dans son ordre. Les noms arabes viennent de l'API Alad
 - [ ] Validé
 - Remarque :
 
-## Adhkar du matin, du soir et après la prière
+## Adhkar du matin, du soir, après la prière et au coucher
 
-Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : texte « quran-simple » d'api.alquran.cloud. Textes des hadiths comparés à Bayan (`npm run sources`). La translittération, les traductions du sens et les phrases sur le mérite ont été rédigées pour ce projet. À vérifier : le texte arabe et ses voyelles, la translittération, le nombre de répétitions, le moment (matin, soir ou les deux), la traduction et la source.
+Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 et verset du Trône : texte « quran-simple » d'api.alquran.cloud. Textes des hadiths comparés à Bayan (`npm run sources`). La translittération, les traductions du sens et les phrases sur le mérite ont été rédigées pour ce projet. À vérifier : le texte arabe et ses voyelles, la translittération, le nombre de répétitions, le moment (matin, soir ou les deux), la traduction et la source.
 
 - **Introduction :** On dit le plus souvent les adhkar du matin après la prière de l'aube, et ceux du soir après la prière de l'après-midi (al-'asr). Touche le compteur à chaque répétition.
 - **Introduction (après la prière) :** Après chaque prière obligatoire. Touche le compteur à chaque répétition : quand le nombre est atteint, il passe tout seul à la phrase suivante.
+- **Introduction (coucher) :** Au lit, avant de dormir. Touche le compteur à chaque répétition.
 - **Note :** Une sélection courte d'adhkar authentiques, chacun avec sa source. Les compteurs repartent de zéro chaque jour.
 
 ### qul : matin et soir, 3 fois (Abou Dawoud 5082, Tirmidhi 3575)
@@ -945,6 +946,22 @@ Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : tex
 - [ ] Validé
 - Remarque :
 
+### salam : après chaque prière obligatoire, 4 fois (Muslim 591)
+
+- **Arabe :** أَسْتَغْفِرُ اللَّهَ / اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ
+- **Translittération :** Astaghfiru llâh. / Allâhumma anta s-salâmu wa minka s-salâm, tabârakta dha l-jalâli wa l-ikrâm.
+- **Français :** 3 fois « Je demande pardon à Allah », puis une fois : « Ô Allah, Tu es la Paix et de Toi vient la paix. Béni sois-Tu, Toi qui possèdes la majesté et la générosité. »
+- **English:** 3 times “I ask Allah for forgiveness”, then once: “O Allah, You are Peace and from You comes peace. Blessed are You, Possessor of majesty and generosity.”
+
+- **Étapes, dites à la suite :** 3 × Astaghfiru llâh. ; 1 × Allâhumma anta s-salâmu wa minka s-salâm, tabârakta dha l-jalâli wa l-ikrâm.
+
+- **Mérite :** Le Prophète ﷺ commençait par ces paroles dès la fin de la prière.
+- **Merit:** The Prophet ﷺ began with these words as soon as the prayer ended.
+- **الفضل:** كان رسول الله ﷺ إذا انصرف من صلاته استغفر ثلاثًا وقال ذلك.
+
+- [ ] Validé
+- Remarque :
+
 ### tasbih : après chaque prière obligatoire, 100 fois (Muslim 597)
 
 - **Arabe :** سُبْحَانَ اللَّهِ / الْحَمْدُ لِلَّهِ / اللَّهُ أَكْبَرُ / لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
@@ -957,6 +974,78 @@ Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 : tex
 - **Mérite :** Après chaque prière obligatoire : ses péchés sont pardonnés, même s'ils sont aussi nombreux que l'écume de la mer.
 - **Merit:** After every obligatory prayer: his sins are forgiven, even if they are as many as the foam of the sea.
 - **الفضل:** دبر كل صلاة: «غفرت خطاياه وإن كانت مثل زبد البحر»
+
+- [ ] Validé
+- Remarque :
+
+### mains : au coucher, 3 fois (Boukhari 5017)
+
+- **Arabe :** بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ / بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ مِنْ شَرِّ مَا خَلَقَ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ / بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ النَّاسِ مَلِكِ النَّاسِ إِلَٰهِ النَّاسِ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ مِنَ الْجِنَّةِ وَالنَّاسِ
+- **Translittération :** Bismi llâhi r-rahmâni r-rahîm. Qul huwa llâhu ahad. Allâhu s-samad. Lam yalid wa lam yûlad. Wa lam yakun lahû kufuwan ahad. / Bismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi l-falaq. Min sharri mâ khalaq. Wa min sharri ghâsiqin idhâ waqab. Wa min sharri n-naffâthâti fi l-'uqad. Wa min sharri hâsidin idhâ hasad. / Bismi llâhi r-rahmâni r-rahîm. Qul a'ûdhu bi rabbi n-nâs. Maliki n-nâs. Ilâhi n-nâs. Min sharri l-waswâsi l-khannâs. Alladhî yuwaswisu fî sudûri n-nâs. Mina l-jinnati wa n-nâs.
+- **Français :** Sourates al-Ikhlas (Dis : Il est Allah, Unique…), al-Falaq (Dis : Je cherche protection auprès du Seigneur de l'aube…) et an-Nas (Dis : Je cherche protection auprès du Seigneur des hommes…).
+- **English:** Surahs al-Ikhlas (Say: He is Allah, the One…), al-Falaq (Say: I seek refuge in the Lord of daybreak…) and an-Nas (Say: I seek refuge in the Lord of mankind…).
+
+- **Mérite :** Chaque nuit au lit, le Prophète ﷺ joignait les mains, y soufflait et y récitait ces trois sourates, puis les passait sur son corps en commençant par la tête et le visage. Il le faisait trois fois.
+- **Merit:** Every night in bed, the Prophet ﷺ cupped his hands, blew into them and recited these three surahs, then wiped them over his body, starting with the head and face. He did this three times.
+- **الفضل:** كان النبي ﷺ إذا أوى إلى فراشه كل ليلة جمع كفيه ثم نفث فيهما فقرأ فيهما هذه السور، ثم يمسح بهما ما استطاع من جسده، يبدأ برأسه ووجهه، يفعل ذلك ثلاث مرات.
+
+- [ ] Validé
+- Remarque :
+
+### kursi : au coucher, 1 fois (Boukhari 2311)
+
+- **Arabe :** اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ
+- **Translittération :** Allâhu lâ ilâha illâ huwa l-hayyu l-qayyûm. Lâ ta'khudhuhû sinatun wa lâ nawm. Lahû mâ fi s-samâwâti wa mâ fi l-ard. Man dha lladhî yashfa'u 'indahû illâ bi idhnih. Ya'lamu mâ bayna aydîhim wa mâ khalfahum, wa lâ yuhîtûna bi shay'in min 'ilmihî illâ bimâ shâ'. Wasi'a kursiyyuhu s-samâwâti wa l-ard, wa lâ ya'ûduhû hifzuhumâ, wa huwa l-'aliyyu l-'azîm.
+- **Français :** Le verset du Trône (al-Baqara, 255). Allah, il n'y a de divinité que Lui, le Vivant, Celui qui subsiste par Lui-même. Ni somnolence ni sommeil ne Le saisissent. À Lui ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission ? Il sait ce qui est devant eux et derrière eux, et ils n'embrassent de Sa science que ce qu'Il veut. Son Trône s'étend sur les cieux et la terre, et les garder ne Lui pèse pas. Il est le Très-Haut, l'Immense.
+- **English:** The Verse of the Throne (al-Baqarah, 255). Allah, there is no god but Him, the Living, the Sustainer of all. Neither drowsiness nor sleep overtakes Him. His is what is in the heavens and on the earth. Who can intercede with Him without His permission? He knows what is before them and behind them, and they grasp of His knowledge only what He wills. His Throne extends over the heavens and the earth, and preserving them does not weary Him. He is the Most High, the Immense.
+
+- **Mérite :** Qui la récite au coucher est gardé par Allah, et aucun diable ne l'approche jusqu'au matin.
+- **Merit:** Whoever recites it at bedtime is guarded by Allah, and no devil comes near until morning.
+- **الفضل:** «لن يزال عليك من الله حافظ، ولا يقربنك شيطان حتى تصبح»
+
+- [ ] Validé
+- Remarque :
+
+### fatima : au coucher, 100 fois (Boukhari 5362, Muslim 2727)
+
+- **Arabe :** سُبْحَانَ اللَّهِ / الْحَمْدُ لِلَّهِ / اللَّهُ أَكْبَرُ
+- **Translittération :** Subhâna llâh. / Al-hamdu lillâh. / Allâhu akbar.
+- **Français :** 33 fois « Gloire à Allah », 33 fois « Louange à Allah », 34 fois « Allah est le plus grand ».
+- **English:** 33 times “Glory be to Allah”, 33 times “Praise be to Allah”, 34 times “Allah is the greatest”.
+
+- **Étapes, dites à la suite :** 33 × Subhâna llâh. ; 33 × Al-hamdu lillâh. ; 34 × Allâhu akbar.
+
+- **Mérite :** Le Prophète ﷺ l'a enseigné à sa fille Fatima, qui demandait un serviteur, en lui disant que c'était mieux pour elle.
+- **Merit:** The Prophet ﷺ taught it to his daughter Fatimah, who was asking for a servant, and told her it was better for her.
+- **الفضل:** علّمه النبي ﷺ ابنته فاطمة لما سألته خادمًا: «ألا أخبرك ما هو خير لك منه؟»
+
+- [ ] Validé
+- Remarque :
+
+### bismika : au coucher, 1 fois (Boukhari 6324)
+
+- **Arabe :** بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا
+- **Translittération :** Bismika llâhumma amûtu wa ahyâ.
+- **Français :** En Ton nom, ô Allah, je meurs et je vis.
+- **English:** In Your name, O Allah, I die and I live.
+
+- **Mérite :** Le Prophète ﷺ le disait quand il voulait dormir.
+- **Merit:** The Prophet ﷺ said it when he was going to sleep.
+- **الفضل:** كان النبي ﷺ يقوله إذا أراد أن ينام.
+
+- [ ] Validé
+- Remarque :
+
+### aslamtu : au coucher, 1 fois (Muslim 2710, Boukhari 247)
+
+- **Arabe :** اللَّهُمَّ إِنِّي أَسْلَمْتُ وَجْهِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ
+- **Translittération :** Allâhumma innî aslamtu wajhî ilayk, wa fawwadtu amrî ilayk, wa alja'tu zahrî ilayk, raghbatan wa rahbatan ilayk, lâ malja'a wa lâ manjâ minka illâ ilayk, âmantu bi kitâbika lladhî anzalt, wa bi nabiyyika lladhî arsalt.
+- **Français :** Ô Allah, je tourne mon visage vers Toi, je Te confie mes affaires et je m'appuie sur Toi, par espoir et par crainte de Toi. Il n'y a de refuge et de salut contre Toi qu'auprès de Toi. Je crois en Ton Livre que Tu as révélé et en Ton Prophète que Tu as envoyé.
+- **English:** O Allah, I turn my face to You, I entrust my affairs to You and I rely on You, in hope and in fear of You. There is no refuge and no escape from You except with You. I believe in Your Book which You revealed and in Your Prophet whom You sent.
+
+- **Mérite :** À dire en dernier, après les ablutions, couché sur le côté droit : qui meurt cette nuit-là meurt sur la foi naturelle (fitra).
+- **Merit:** To be said last, after wudu, lying on the right side: whoever dies that night dies upon the natural faith (fitrah).
+- **الفضل:** يُقال آخرًا بعد الوضوء، على الشق الأيمن: «فإن مت من ليلتك مت وأنت على الفطرة»
 
 - [ ] Validé
 - Remarque :
