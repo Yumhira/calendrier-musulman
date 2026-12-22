@@ -7,7 +7,7 @@ Parcourt plusieurs largeurs d'écran, les deux thèmes, toutes les vues et
   - le débordement horizontal de la page,
   - les cibles tactiles trop petites,
   - les erreurs JavaScript.
-Nécessite Playwright (pip install playwright && playwright install chromium).
+Nécessite Playwright (pip install -r scripts/audit-requirements.txt && playwright install chromium).
 """
 import asyncio, json, sys
 from playwright.async_api import async_playwright

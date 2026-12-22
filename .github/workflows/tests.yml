@@ -33,9 +33,10 @@ jobs:
           fi
       - name: VERSION augmentée dans sw.js
         if: github.event_name == 'pull_request'
+        shell: bash
         env:
           BASE: origin/${{ github.base_ref }}
-        run: node scripts/verifier-version.js "$BASE"
+        run: git diff -U0 "$BASE...HEAD" -- . ':!ics' | node scripts/verifier-version.js
 
   interface:
     runs-on: ubuntu-latest
@@ -45,7 +46,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install playwright && playwright install --with-deps chromium
+      - name: Installer Playwright (versions verrouillées)
+        run: |
+          pip install --only-binary :all: --require-hashes -r scripts/audit-requirements.txt
+          playwright install --with-deps chromium
       - name: Audit de l'interface
         run: |
           python3 -m http.server 8765 >/dev/null 2>&1 &

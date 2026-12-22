@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v35";
+const VERSION = "v36";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
@@ -46,6 +46,14 @@ self.addEventListener("activate", e => {
   );
 });
 
+// Garde une copie de la réponse. waitUntil laisse le temps de finir l'écriture ; si elle échoue
+// (stockage plein, par exemple), la page s'affiche quand même.
+function garder(e, res) {
+  if (!res.ok) return;
+  const copie = res.clone();
+  e.waitUntil(caches.open(CACHE).then(c => c.put(e.request, copie)).catch(() => {}));
+}
+
 // Réseau d'abord pour la page, les scripts et les agendas (les annonces arrivent vite),
 // cache d'abord pour les polices et les icônes.
 self.addEventListener("fetch", e => {
@@ -56,7 +64,7 @@ self.addEventListener("fetch", e => {
 
   if (/\/(polices|icones)\//.test(url.pathname)) {
     e.respondWith(caches.match(req).then(r => r || fetch(req).then(res => {
-      if (res.ok) { const copie = res.clone(); caches.open(CACHE).then(c => c.put(req, copie)); }
+      garder(e, res);
       return res;
     })));
     return;
@@ -64,7 +72,7 @@ self.addEventListener("fetch", e => {
 
   e.respondWith(
     fetch(req).then(res => {
-      if (res.ok) { const copie = res.clone(); caches.open(CACHE).then(c => c.put(req, copie)); }
+      garder(e, res);
       return res;
     }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || (req.mode === "navigate" ? caches.match("index.html") : undefined)))
   );
