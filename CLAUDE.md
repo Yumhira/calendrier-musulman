@@ -45,12 +45,12 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** (adhkar du matin 
 | `js/noms.js` | Les 99 noms d'Allah (`CM_NOMS`), liste de Tirmidhi 3507 dans son ordre : `[arabe, translittération, sens fr, sens en]`. Noms arabes repris de l'API Aladhan (`api.aladhan.com/v1/asmaAlHusna`) puis corrigés ; translittération et sens rédigés pour le projet. |
 | `js/dhikr.js` | Les adhkar du matin, du soir et après la prière (`CM_DHIKR`), module UMD : `{id, quand ("m", "s", "ms", "p"), n (répétitions), ar, tr (translittération), fr, en (texte, ou `{m, s}` quand le matin et le soir diffèrent), etapes (facultatif : `[{n, ar, tr, fr, en}]` dites à la suite, somme des `n` = `n`), fadl {fr, en, ar}, src {fr, en, ar}}`. Sourates 112 à 114 copiées depuis api.alquran.cloud (`quran-simple`). |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france` = CFCM, `paris` = Grande Mosquée de Paris, `belgique`, `maroc`, `algerie`, `tunisie`). Seul le CFCM a des dates pour l'instant (Ramadan et Chawwal 1448, communiqué du 16 décembre 2026). |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v30`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v31`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA, et `lune.webp` (image de la Lune). `short_name` vaut « Calendrier musulman ». |
 | `polices/` | Alexandria (arabe et latin, variable, licence OFL dans `OFL.txt`), prise dans le paquet npm `@fontsource-variable/alexandria` 5.3.1. Hébergée ici depuis décembre 2026 : aucune requête vers Google, et elle est gardée hors ligne. |
 | `icones/partage.png` | Image d'aperçu du lien (1200 × 630), générée par `scripts/image-partage.py`. Les balises `og:` sont dans `index.html`. |
-| `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
-| `scripts/generer-ics.js` | Régénère les 19 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
+| `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes) en français, `<pays>-en…` et `<pays>-ar…` en anglais et en arabe, plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
+| `scripts/generer-ics.js` | Régénère les 51 fichiers `.ics` (8 sources × 3 langues × 2, plus 3 anciennes adresses). La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
 | `scripts/tests.js` | Tests du moteur (dates, événements, ICS). Doit afficher « Tous les tests passent. » |
 | `scripts/audit.py` | Audit visuel Playwright : textes coupés, éléments hors écran, erreurs JS. Il faut un serveur local sur le port 8765. |
 | `scripts/relecture.js` | Génère `docs/relecture-textes.md`, qui rassemble tous les textes religieux dans les trois langues pour une relecture par une personne de savoir. |
@@ -92,7 +92,7 @@ Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régé
   - `DTSTAMP` en UTC (suffixe `Z`).
   - Événements sur la journée entière, avec `TRANSP:TRANSPARENT`.
   - Alarme `VALARM` 4 h avant (la veille à 20 h), seulement dans les fichiers `-rappels` ; 17 h le jour même pour la nuit du doute et les nuits impaires.
-  - `X-WR-CALNAME` vaut « Calendrier musulman ». `REFRESH-INTERVAL` et `X-PUBLISHED-TTL` valent 12 h.
+  - `X-WR-CALNAME` vaut « Calendrier musulman » (traduit dans les agendas anglais et arabe). `REFRESH-INTERVAL` et `X-PUBLISHED-TTL` valent 12 h.
   - **Les UID sont stables** : `id-année-mois(-AAAAMMJJ pour les événements hebdomadaires)@calendrier-musulman`. Ne change jamais leur format. Les agendas abonnés y verraient de nouveaux événements et garderaient les anciens en double.
   - **Emoji en tête de titre.** Les agendas ignorent la couleur par événement, donc un emoji la remplace : 🌙 Ramadan, 🎉 Aïd, ✅ jeûne recommandé et lundi/jeudi, ⛔ jeûne interdit, ✨ nuits, 🕌 vendredi, 🔭 nuit du doute. Le tableau est dans `calendrier.js` (`EMOJI_ID`, `EMOJI_CAT`).
   - La description contient l'explication, puis la liste « À faire », puis la date hégirienne.
@@ -104,7 +104,7 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 - La section Réglages, « Agenda du téléphone », contient :
   - l'option « Rappel la veille », qui choisit le fichier `-rappels` ;
   - un bouton « Ajouter à Google Agenda », qui ouvre `https://calendar.google.com/calendar/r?cid=<webcal encodé>` ;
-  - l'adresse `https://…/ics/<pays>(-rappels).ics` avec un bouton Copier.
+  - l'adresse `https://…/ics/<pays>(-en|-ar)(-rappels).ics` avec un bouton Copier. Elle suit la langue de l'application (décembre 2026) ; le français garde l'adresse sans langue pour les abonnés déjà en place.
 - Le bouton webcal « Ajouter à mon agenda » a été **retiré à la demande de Haytham**. Sur iPhone, Mac et Outlook, l'utilisateur copie l'adresse et l'ajoute comme calendrier avec abonnement.
 - Limites connues de Google Agenda :
   - Le lien `cid` ne fonctionne que **depuis un ordinateur**. L'appli mobile n'ajoute rien.

@@ -98,6 +98,10 @@ Les adresses suivent ce modèle, `<pays>` étant `calcul`, `arabie`, `france` (C
 |---|---|
 | `ics/<pays>.ics` | Tous les événements |
 | `ics/<pays>-rappels.ics` | Pareil, avec un rappel la veille à 20 h pour les jours de jeûne et les grands événements |
+| `ics/<pays>-en.ics`, `ics/<pays>-en-rappels.ics` | En anglais |
+| `ics/<pays>-ar.ics`, `ics/<pays>-ar-rappels.ics` | En arabe |
+
+Le site propose l'adresse qui correspond à la langue choisie.
 
 Exemple pour une autre application : `https://yumhira.github.io/calendrier-musulman/ics/france-rappels.ics`. Les anciennes adresses (`ics/calendrier-musulman.ics`…) restent valables.
 

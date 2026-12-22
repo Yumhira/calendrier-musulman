@@ -4,7 +4,8 @@
  * Lancé par GitHub Actions à chaque modification de js/ajustements.js
  * et chaque mois. Usage local : node scripts/generer-ics.js
  *
- * Pour chaque pays d'annonce : ics/<pays>.ics et ics/<pays>-rappels.ics,
+ * Pour chaque pays d'annonce : ics/<pays>.ics et ics/<pays>-rappels.ics (en français),
+ * puis ics/<pays>-en(-rappels).ics et ics/<pays>-ar(-rappels).ics,
  * avec tous les événements (lundis, jeudis et vendredis compris).
  * Les fichiers ne changent que si les dates changent (période fixée à
  * l'année civile), pour éviter un commit à chaque exécution.
@@ -33,12 +34,15 @@ function ecrire(fichier, txt) {
 }
 
 for (const pays of Object.keys(ANNONCES)) {
-  const C = CM.creer({ ajustements: ANNONCES[pays], langue: "fr" });
-  const nom = "Calendrier musulman";
   // Tous les événements, jours de la semaine compris ; avec ou sans rappel la veille.
-  for (const [suffixe, op] of [["", {}], ["-rappels", { rappel: true }]]) {
-    ecrire(pays + suffixe + ".ics", C.ics(debut, n, Object.assign({ stamp, on: tout, nom, hebdo: true }, op)));
+  // Le français garde l'adresse sans langue, pour les abonnés déjà en place.
+  for (const langue of Object.keys(CM.LANGUES)) {
+    const X = CM.creer({ ajustements: ANNONCES[pays], langue });
+    for (const [suffixe, op] of [["", {}], ["-rappels", { rappel: true }]]) {
+      ecrire(pays + (langue === "fr" ? "" : "-" + langue) + suffixe + ".ics", X.ics(debut, n, Object.assign({ stamp, on: tout, nom: X.T.ui.titre, hebdo: true }, op)));
+    }
   }
+  const C = CM.creer({ ajustements: ANNONCES[pays], langue: "fr" }), nom = "Calendrier musulman";
   if (pays === "calcul") {
     // Anciennes adresses, gardées pour les abonnements déjà en place.
     ecrire("calendrier-musulman.ics", C.ics(debut, n, { stamp, on: tout, nom, hebdo: true }));
