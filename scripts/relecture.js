@@ -14,7 +14,7 @@ const L = require("../js/langues.js");
 const ENTREES = [
   ["ram", "Tout le mois de Ramadan", "Obligation du jeûne et ses conditions ; rattrapage pour malades et voyageurs."],
   ["dixn", "Du 21 Ramadan à la fin du mois", "Effort redoublé et i'tikaf du Prophète ﷺ (Boukhari, Muslim) ; la 21e nuit commence au coucher du soleil le 20."],
-  ["qadr", "Nuits impaires des dix derniers jours (21, 23, 25, 27, 29)", "Sourate 97 ; recherche dans les nuits impaires ; la nuit commence la veille au soir."],
+  ["qadr", "Nuits impaires des dix derniers jours (21, 23, 25, 27, 29)", "Sourate 97 ; recherche dans les nuits impaires ; chaque nuit est annoncée le jour où elle commence, au coucher du soleil (la 27e nuit : le soir du 26)."],
   ["fitr", "1 Chawwal", "Zakat al-fitr avant la prière ; interdiction de jeûner."],
   ["chaw", "2 au 7 Chawwal (proposés)", "Hadith des six jours (Muslim) ; consécutifs ou non ; à partir du 2."],
   ["dix", "1 au 8 Dhou al-hijja", "Meilleurs jours (Boukhari) ; jeûne recommandé du 1er au 9."],

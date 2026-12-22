@@ -166,6 +166,7 @@ APP.module({
   <p class="hj"><span class="n num" id="cN"></span><span class="mo" id="cMo"></span></p>
   <p class="ar" id="cAr"></p>
   <p class="auj" id="cAuj"></p>
+  <p class="auj" id="cSoir" hidden></p>
   <p class="dem" id="cDem" hidden></p>
   <p class="ramp" id="cRam" hidden></p>
   <div class="gestes"><div id="cNoter" role="group"></div><button class="btn ouvrir" id="ajd" data-t="voirJour"></button></div>
@@ -320,9 +321,14 @@ APP.module({
     $("cAr").textContent = E.lang === "ar" ? "" : h.d + " " + CM.LANGUES.ar.mois[h.m - 1] + " " + h.y;
     $("cAr").hidden = E.lang === "ar";
     // En Ramadan, la grande date dit déjà « Ramadan » : on n'affiche que le reste.
-    const Ev = C.evs(T0, E.on).filter(x => !(h.m === 9 && x.cat === "ram"));
+    const Ev = C.evs(T0, E.on).filter(x => !x.soir && !(h.m === 9 && x.cat === "ram"));
     $("cAuj").innerHTML = Ev.length ? `${U.aujourdhui} : <b>${Ev.map(x => x.t).join(", ")}</b>` : "";
     $("cAuj").hidden = !Ev.length;
+    // Nuit impaire : elle commence ce soir. Entre minuit et 5 h, c'est encore celle de la veille au soir.
+    const nuit = new Date().getHours() < 5;
+    const So = C.evs(nuit ? add(T0, -1) : T0, E.on).find(x => x.soir);
+    $("cSoir").innerHTML = So ? fill(nuit ? U.cetteNuit : U.ceSoir, { e: `<b>${fill(T.ev.nuit[2], { n: So.n })}</b>` }) : "";
+    $("cSoir").hidden = !So;
     $("lune").innerHTML = APP.lune(h);
     // Rappel du lendemain (jeûne, fête, nuit du doute), sauf la suite du Ramadan
     const Dm = C.evs(add(T0, 1), E.on).filter(x => x.id !== "jum" && !(h.m === 9 && x.cat === "ram") && (x.jeune || !x.minor || x.rappel));

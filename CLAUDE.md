@@ -45,7 +45,7 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** (adhkar du matin 
 | `js/noms.js` | Les 99 noms d'Allah (`CM_NOMS`), liste de Tirmidhi 3507 dans son ordre : `[arabe, translittération, sens fr, sens en]`. Noms arabes repris de l'API Aladhan (`api.aladhan.com/v1/asmaAlHusna`) puis corrigés ; translittération et sens rédigés pour le projet. |
 | `js/dhikr.js` | Les adhkar du matin, du soir et après la prière (`CM_DHIKR`), module UMD : `{id, quand ("m", "s", "ms", "p"), n (répétitions), ar, tr (translittération), fr, en (texte, ou `{m, s}` quand le matin et le soir diffèrent), etapes (facultatif : `[{n, ar, tr, fr, en}]` dites à la suite, somme des `n` = `n`), fadl {fr, en, ar}, src {fr, en, ar}}`. Sourates 112 à 114 copiées depuis api.alquran.cloud (`quran-simple`). |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france` = CFCM, `paris` = Grande Mosquée de Paris, `belgique`, `maroc`, `algerie`, `tunisie`). Seul le CFCM a des dates pour l'instant (Ramadan et Chawwal 1448, communiqué du 16 décembre 2026). |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v27`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v28`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA, et `lune.webp` (image de la Lune). `short_name` vaut « Calendrier musulman ». |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
 | `scripts/generer-ics.js` | Régénère les 19 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
@@ -82,14 +82,14 @@ Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régé
   - Catégories : `ram`, `fete`, `sun` (jeûne recommandé), `int` (jeûne interdit), `nuit`, `heb` (lundi, jeudi, vendredi).
   - `rappel` vaut vrai pour la **nuit du doute** (`doute`, le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da) : elle apparaît dans « Prochainement » et « À venir », et son alarme ICS sonne le jour même à 17 h (`TRIGGER:PT17H`).
   - `aConfirmer` vaut vrai pour le Ramadan, l'Aïd al-Fitr, Arafat et l'Aïd al-Adha tant qu'aucune annonce n'est enregistrée pour leur mois dans la source choisie. L'interface affiche alors « date à confirmer » (seulement si le mois n'a pas commencé), et la description ICS ajoute une phrase sur la vue du croissant (seulement pour les dates futures).
-  - Les nuits impaires des dix derniers jours (21, 23, 25, 27, 29) sont toutes au même niveau (`nuit`, mineures) : aucune n'est mise en avant.
+  - Les nuits impaires des dix derniers jours (21, 23, 25, 27, 29) sont toutes au même niveau (`nuit`, mineures) : aucune n'est mise en avant. Elles portent `soir: true` et `n` (numéro de la nuit) et sont placées **le jour où elles commencent** : la 27e nuit est annoncée le 26, au coucher du soleil. Avant décembre 2026, elles s'affichaient un soir trop tard. Le ciel dit « Ce soir : nuit du 27 » (`#cSoir`), puis « Cette nuit » entre minuit et 5 h (pas d'heures de prière dans l'appli) ; l'agenda sonne à 17 h ce jour-là.
   - Les jours blancs et le jeûne du lundi et du jeudi ne sont jamais proposés pendant le Ramadan ni les jours où le jeûne est interdit.
 - **Groupes.** `groups()` réunit les jours consécutifs d'un même événement (par exemple tout le Ramadan). La clé de groupe est `g = id(+"-"+n)+"|"+année+"|"+mois`.
 - **ICS (RFC 5545).**
   - Lignes repliées à 75 octets, en coupant par caractère et jamais au milieu d'un emoji.
   - `DTSTAMP` en UTC (suffixe `Z`).
   - Événements sur la journée entière, avec `TRANSP:TRANSPARENT`.
-  - Alarme `VALARM` 4 h avant (la veille à 20 h), seulement dans les fichiers `-rappels` ; 17 h le jour même pour la nuit du doute.
+  - Alarme `VALARM` 4 h avant (la veille à 20 h), seulement dans les fichiers `-rappels` ; 17 h le jour même pour la nuit du doute et les nuits impaires.
   - `X-WR-CALNAME` vaut « Calendrier musulman ». `REFRESH-INTERVAL` et `X-PUBLISHED-TTL` valent 12 h.
   - **Les UID sont stables** : `id-année-mois(-AAAAMMJJ pour les événements hebdomadaires)@calendrier-musulman`. Ne change jamais leur format. Les agendas abonnés y verraient de nouveaux événements et garderaient les anciens en double.
   - **Emoji en tête de titre.** Les agendas ignorent la couleur par événement, donc un emoji la remplace : 🌙 Ramadan, 🎉 Aïd, ✅ jeûne recommandé et lundi/jeudi, ⛔ jeûne interdit, ✨ nuits, 🕌 vendredi, 🔭 nuit du doute. Le tableau est dans `calendrier.js` (`EMOJI_ID`, `EMOJI_CAT`).

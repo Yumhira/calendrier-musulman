@@ -261,8 +261,9 @@ APP.demarrer = () => {
   APP.preparer(); APP.textes(); APP.tout(); APP.va(APP.vue, true); lireAdresse();
   if (APP.nouveau && !location.hash && APP.bienvenue) APP.bienvenue();
   addEventListener("hashchange", lireAdresse);
-  // Changement de jour à minuit, sans recharger la page.
-  setInterval(() => { const d = midi(new Date()); if (key(d) !== key(E.T0)) { const suivre = APP.isT(E.sel); E.T0 = d; if (suivre) E.sel = new Date(E.T0); APP.tout(); } }, 60000);
+  // Changement de jour à minuit, sans recharger la page. À 5 h, l'accueil passe de « cette nuit » à « ce soir ».
+  let heure = new Date().getHours();
+  setInterval(() => { const d = midi(new Date()), hh = new Date().getHours(); if (heure < 5 && hh >= 5) APP.tout(); heure = hh; if (key(d) !== key(E.T0)) { const suivre = APP.isT(E.sel); E.T0 = d; if (suivre) E.sel = new Date(E.T0); APP.tout(); } }, 60000);
 };
 
 window.APP = APP;
