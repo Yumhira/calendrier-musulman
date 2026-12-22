@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v32";
+const VERSION = "v33";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
@@ -22,6 +22,7 @@ const FICHIERS = [
   "js/modules/dhikr.js",
   "js/modules/noms.js",
   "js/modules/avenir.js",
+  "js/modules/dates.js",
   "js/modules/plus.js",
   "polices/alexandria-arabic-wght-normal.woff2",
   "polices/alexandria-latin-wght-normal.woff2",

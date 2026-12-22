@@ -37,6 +37,15 @@ for (const aj of [["1448-09", "2027-02-09"], ["1448-09", "2027-02-07"], ["1448-1
 const EG = CM.creer({ ajustements: [{ mois: "1448-09", debut: "2027-02-08" }] });
 for (let i = 0; i < 900; i++) { const d = CM.add(CM.parse("2026-01-01"), i); assert.deepStrictEqual(EG.hij(d), C.hij(d), "annonce égale au calcul"); }
 
+// Conversion dans les deux sens, y compris avec une annonce
+for (const X of [C, A, CM.creer({ adj: 1 })]) for (let i = 0; i < 1500; i += 7) {
+  const d = CM.add(CM.parse("2025-01-01"), i), x = X.hij(d);
+  assert.strictEqual(CM.key(X.jour(x.y, x.m, x.d)), CM.key(d), "aller-retour hégirien du " + CM.key(d));
+}
+assert.strictEqual(CM.key(C.jour(1448, 9, 1)), "2027-2-8", "1er Ramadan 1448 en grégorien");
+assert.strictEqual(C.jour(1448, 9, 30), null, "Ramadan 1448 compte 29 jours selon le calcul");
+for (const [y, m] of [[1357, 1], [1400, 6], [1500, 12]]) { const d = C.jour(y, m, 1), x = C.hij(d); assert.deepStrictEqual([x.y, x.m, x.d], [y, m, 1], "début de " + m + "/" + y); }
+
 // Nuit du doute le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da ; grandes dates « à confirmer » sans annonce
 assert.ok(C.evs(CM.parse("2027-02-06")).some(x => x.id === "doute"), "nuit du doute le 29 Cha'bane 1448");
 assert.ok(C.evs(CM.parse("2027-02-08")).find(x => x.id === "ram").aConfirmer, "Ramadan à confirmer sans annonce");

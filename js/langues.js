@@ -105,6 +105,9 @@
         objPlus: "compte {k} jours par semaine", objTrop: "il reste moins de jours que de jeûnes à rattraper. Rattrape ce que tu peux, le reste se fait après le Ramadan", objAicha: "Aïcha rattrapait ses jours manqués en Cha'bane, le mois qui précède le Ramadan (Boukhari, Muslim).", objDates: "Les prochains lundis et jeudis",
         objDates2: "Les prochains jours possibles", objAide: "C'est un repère : tous les jours conviennent, sauf ceux où le jeûne est interdit.",
         objVite: "rattrape dès maintenant les jours que tu peux",
+        tDates: "Convertir une date", allerDate: "Aller à une date", cvVersH: "Vers le calendrier hégirien", cvVersG: "Vers le calendrier grégorien",
+        cvDate: "Date grégorienne", cvJour: "Jour", cvMois: "Mois", cvAnnee: "Année",
+        cvOuvrir: "Ouvrir ce jour", cv29: "Ce mois n'a que 29 jours.", cvHors: "Choisis une date entre 1938 et 2076 (1357 à 1500 de l'hégire).", cvNote: "La journée hégirienne commence au coucher du soleil : une naissance le soir compte pour le lendemain. Pour une date passée, le mois a pu commencer un jour plus tôt ou plus tard selon le pays.",
         dows: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
       }
     },
@@ -201,6 +204,9 @@
         objPlus: "plan on {k} days a week", objTrop: "there are fewer days left than fasts to make up. Make up what you can, the rest can be done after Ramadan", objAicha: "Aisha made up her missed days in Sha'ban, the month before Ramadan (Bukhari, Muslim).", objDates: "The next Mondays and Thursdays",
         objDates2: "The next possible days", objAide: "This is a guide: any day will do, except the days when fasting is forbidden.",
         objVite: "make up what you can from now on",
+        tDates: "Convert a date", allerDate: "Go to a date", cvVersH: "To the Hijri calendar", cvVersG: "To the Gregorian calendar",
+        cvDate: "Gregorian date", cvJour: "Day", cvMois: "Month", cvAnnee: "Year",
+        cvOuvrir: "Open this day", cv29: "This month has only 29 days.", cvHors: "Choose a date between 1938 and 2076 (1357 to 1500 AH).", cvNote: "The Hijri day begins at sunset: a birth in the evening counts for the next day. For a past date, the month may have started a day earlier or later depending on the country.",
         dows: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
       }
     },
@@ -296,6 +302,9 @@
         objPlus: "خطط لصيام {k} أيام في الأسبوع", objTrop: "الأيام الباقية أقل من أيام القضاء. اقضِ ما استطعت، والباقي بعد رمضان", objAicha: "كانت عائشة رضي الله عنها تقضي ما عليها من رمضان في شعبان (البخاري ومسلم).", objDates: "أيام الاثنين والخميس القادمة",
         objDates2: "الأيام القادمة الممكنة", objAide: "هذه أيام مقترحة: يصح القضاء في أي يوم إلا الأيام التي يحرم صيامها.",
         objVite: "ابدأ القضاء من الآن بما تستطيع",
+        tDates: "تحويل التاريخ", allerDate: "الانتقال إلى تاريخ", cvVersH: "إلى التاريخ الهجري", cvVersG: "إلى التاريخ الميلادي",
+        cvDate: "التاريخ الميلادي", cvJour: "اليوم", cvMois: "الشهر", cvAnnee: "السنة",
+        cvOuvrir: "فتح هذا اليوم", cv29: "هذا الشهر 29 يومًا فقط.", cvHors: "اختر تاريخًا بين 1938 و2076 (1357 إلى 1500 هـ).", cvNote: "يبدأ اليوم الهجري بغروب الشمس: فالولادة مساءً تُحسب لليوم التالي. وبالنسبة لتاريخ ماضٍ، قد يكون الشهر بدأ قبل يوم أو بعده حسب البلد.",
         dows: ["اثن", "ثلا", "أرب", "خمي", "جمع", "سبت", "أحد"]
       }
     }
