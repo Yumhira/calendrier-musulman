@@ -28,7 +28,7 @@ APP.module({
    <div class="nb"><button class="ico" id="dMoins" data-ta="moins">−</button><button class="ico" id="dPlus" data-ta="plus">+</button></div>
    <p data-t="aRattraperAide"></p>
   </div>
-  <div class="section sauv"><h3 data-t="sauvegarde"></h3><p class="aide" data-t="sauvegardeAide"></p>
+  <div class="section sauv"><h3 data-t="sauvegarde"></h3><p class="aide" data-t="sauvegardeAide"></p><p class="aide" id="sauvSafari" data-t="sauvSafari" hidden></p>
    <div class="acts"><button class="btn g" id="exp" data-t="exporter"></button><label class="btn g" for="imp"><span data-t="importer"></span><input type="file" id="imp" accept="application/json,.json"></label></div>
    <p class="msg" id="impMsg" aria-live="polite"></p>
   </div>
@@ -38,6 +38,7 @@ APP.module({
 
   init() {
     const { $, LS, fill, etat: E } = APP;
+    $("sauvSafari").hidden = !(APP.safari() && !APP.autonome());
     $("dMoins").onclick = () => { if (APP.dette() > 0) { E.dette0--; APP.enregistrerJeunes(); APP.tout(); } };
     $("dPlus").onclick = () => { E.dette0++; APP.enregistrerJeunes(); APP.tout(); };
     $("exp").onclick = async () => {
