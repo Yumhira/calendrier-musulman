@@ -207,6 +207,18 @@
   const EMOJI_CAT = { ram: "🌙", fete: "🎉", sun: "✅", heb: "✅", int: "⛔", nuit: "✨" };
   function emoji(x) { return EMOJI_ID[x.id] || EMOJI_CAT[x.cat] || "•"; }
 
+  // Petit agenda personnel : un même événement à plusieurs dates, avec un rappel la veille à 20 h.
+  function agendaPerso(o) {
+    const esc = s => s.replace(/\\/g, "\\\\").replace(/[,;]/g, c => "\\" + c).replace(/\n/g, "\\n");
+    const stamp = (o.stamp || new Date()).toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+    const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Haytham//Calendrier musulman//FR", "CALSCALE:GREGORIAN"];
+    for (const d of o.dates) L.push("BEGIN:VEVENT", "UID:" + o.id + "-" + ymd(d) + "@calendrier-musulman", "DTSTAMP:" + stamp,
+      "DTSTART;VALUE=DATE:" + ymd(d), "DTEND;VALUE=DATE:" + ymd(add(d, 1)), "SUMMARY:" + esc(o.titre), "DESCRIPTION:" + esc(o.desc), "TRANSP:TRANSPARENT",
+      "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(o.titre), "TRIGGER:-PT4H", "END:VALARM", "END:VEVENT");
+    L.push("END:VCALENDAR");
+    return L.map(fold).join("\r\n") + "\r\n";
+  }
+
   // Lignes repliées à 75 octets (RFC 5545).
   function fold(line) {
     const enc = typeof TextEncoder !== "undefined" ? new TextEncoder() : null;
@@ -221,5 +233,5 @@
     return out.join("\r\n ");
   }
 
-  return { CATS, LANGUES, add, key, days, parse, ymd, fill, creer, calendrier: calName };
+  return { CATS, LANGUES, add, key, days, parse, ymd, fill, creer, agendaPerso, calendrier: calName };
 });

@@ -87,10 +87,14 @@ async def main():
                 await pg.wait_for_timeout(250)
                 await releve("fiche")
                 await pg.evaluate("document.getElementById('fiche').close()")
-                for v in ["jour", "jeunes", "dhikr", "noms", "avenir", "dates", "plus"]:
+                for v in ["jour", "jeunes", "dhikr", "noms", "avenir", "dates", "zakat", "plus"]:
                     await pg.evaluate(f"APP.va('{v}')")
                     await pg.wait_for_timeout(150)
                     await releve(v)
+                    if v == "zakat":
+                        await pg.evaluate("for (const [k, x] of [['zkPrix', '110'], ['zkEspeces', '125 000,50']]) { const e = document.getElementById(k); e.value = x; e.dispatchEvent(new Event('input')); } document.getElementById('zkOk').click()")
+                        await pg.wait_for_timeout(80)
+                        await releve(v + " calculée")
                     if v == "dhikr":
                         await pg.click("#dhSeg button[data-p=s]")
                         await pg.wait_for_timeout(80)

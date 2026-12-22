@@ -108,6 +108,15 @@
         tDates: "Convertir une date", allerDate: "Aller à une date", cvVersH: "Vers le calendrier hégirien", cvVersG: "Vers le calendrier grégorien",
         cvDate: "Date grégorienne", cvJour: "Jour", cvMois: "Mois", cvAnnee: "Année",
         cvOuvrir: "Ouvrir ce jour", cv29: "Ce mois n'a que 29 jours.", cvHors: "Choisis une date entre 1938 et 2076 (1357 à 1500 de l'hégire).", cvNote: "La journée hégirienne commence au coucher du soleil : une naissance le soir compte pour le lendemain. Pour une date passée, le mois a pu commencer un jour plus tôt ou plus tard selon le pays.",
+        tZakat: "Zakat", zkCalcul: "Calculer", zkPrive: "Tes montants ne sont ni enregistrés ni envoyés. Écris-les tous dans la même monnaie.", zkNissab: "Seuil (nissab)",
+        zkOr: "Seuil de l'or", zkArgent: "Seuil de l'argent", zkSeuilAide: "Le nissab est le seuil à partir duquel la zakat est due : 85 g d'or ou 595 g d'argent. Pour l'épargne en monnaie, les savants prennent l'un ou l'autre : suis l'avis de ta mosquée. Aujourd'hui, le seuil de l'argent est le plus bas.", zkPrixOr: "Prix d'un gramme d'or pur (24 carats) aujourd'hui",
+        zkPrixArgent: "Prix d'un gramme d'argent pur aujourd'hui", zkEspeces: "Argent liquide et comptes", zkMetaux: "Or et argent, en valeur", zkStock: "Marchandises à vendre, si tu fais du commerce",
+        zkCreances: "Argent qu'on te doit et que tu vas récupérer", zkDettes: "Dettes à payer maintenant (à retirer)", zkManque: "Indique le prix du gramme pour connaître ton seuil.", zkIllisible: "Un montant n'est pas lisible : écris seulement des chiffres.",
+        zkADonner: "Zakat à donner (2,5 %)", zkSous: "Tu es sous le nissab : la zakat n'est pas obligatoire.", zkDetail: "Ton total : {t}. Le nissab : {n}.", zkSiAn: "Elle est due si tu as gardé au moins le nissab pendant une année lunaire.",
+        zkDate: "Ta date de zakat", zkDateAide: "Choisis le jour hégirien où ton argent a atteint le nissab. L'accueil te le rappelle chaque année, un mois avant.", zkEnregistrer: "Enregistrer la date", zkRetirer: "Retirer",
+        zkAgenda: "Ajouter à mon agenda", zkNote: "Date enregistrée.", zkIcsOk: "Fichier prêt : ouvre-le pour ajouter les cinq prochaines dates à ton agenda.", zkProchaine: "Prochaine zakat : {d}, dans {n} j",
+        zkAuj: "C'est aujourd'hui, {d}", zkAccueil: "Ta zakat dans {n} jours", zkAccueil0: "Ta zakat est à donner aujourd'hui", zkTitreAgenda: "Zakat à calculer et à donner",
+        zkDescAgenda: "Une année lunaire est passée depuis ta dernière date de zakat.", zkRegles: "Les règles en bref", zkPoints: ["La zakat est un pilier de l'islam. Elle est prise aux plus aisés et rendue aux pauvres (Boukhari, Muslim).", "Elle est due quand on possède le nissab et qu'une année lunaire est passée (Abou Dawoud).", "Le nissab est de 20 dinars d'or (Abou Dawoud), soit environ 85 g, ou de cinq onces d'argent, 200 dirhams (Boukhari, Muslim), soit environ 595 g.", "On donne un quarantième, soit 2,5 % (Boukhari).", "Elle revient aux huit catégories citées dans la sourate at-Tawba, verset 60, dont les pauvres et les nécessiteux.", "Les savants ont des avis différents sur les bijoux portés, les dettes longues, les actions et l'épargne bloquée. Pour ces cas, demande à une personne de savoir.", "Ce calcul ne concerne ni la zakat al-fitr, donnée avant la prière de l'Aïd al-Fitr, ni les récoltes et le bétail."],
         dows: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
       }
     },
@@ -207,6 +216,15 @@
         tDates: "Convert a date", allerDate: "Go to a date", cvVersH: "To the Hijri calendar", cvVersG: "To the Gregorian calendar",
         cvDate: "Gregorian date", cvJour: "Day", cvMois: "Month", cvAnnee: "Year",
         cvOuvrir: "Open this day", cv29: "This month has only 29 days.", cvHors: "Choose a date between 1938 and 2076 (1357 to 1500 AH).", cvNote: "The Hijri day begins at sunset: a birth in the evening counts for the next day. For a past date, the month may have started a day earlier or later depending on the country.",
+        tZakat: "Zakat", zkCalcul: "Work it out", zkPrive: "Your amounts are neither saved nor sent. Enter them all in the same currency.", zkNissab: "Threshold (nisab)",
+        zkOr: "Gold threshold", zkArgent: "Silver threshold", zkSeuilAide: "The nisab is the amount from which zakat is due: 85 g of gold or 595 g of silver. For savings in currency, scholars use one or the other: follow your mosque. Today the silver threshold is the lower one.", zkPrixOr: "Price of one gram of pure gold (24 carat) today",
+        zkPrixArgent: "Price of one gram of pure silver today", zkEspeces: "Cash and bank accounts", zkMetaux: "Gold and silver, by value", zkStock: "Goods for sale, if you trade",
+        zkCreances: "Money owed to you that you will get back", zkDettes: "Debts due now (to subtract)", zkManque: "Enter the price per gram to find your threshold.", zkIllisible: "One amount cannot be read: use digits only.",
+        zkADonner: "Zakat to give (2.5%)", zkSous: "You are below the nisab: zakat is not obligatory.", zkDetail: "Your total: {t}. The nisab: {n}.", zkSiAn: "It is due if you have kept at least the nisab for one lunar year.",
+        zkDate: "Your zakat date", zkDateAide: "Choose the Hijri day when your money reached the nisab. The home page reminds you every year, a month ahead.", zkEnregistrer: "Save the date", zkRetirer: "Remove",
+        zkAgenda: "Add to my calendar", zkNote: "Date saved.", zkIcsOk: "File ready: open it to add the next five dates to your calendar.", zkProchaine: "Next zakat: {d}, in {n} d",
+        zkAuj: "It is today, {d}", zkAccueil: "Your zakat in {n} days", zkAccueil0: "Your zakat is due today", zkTitreAgenda: "Zakat to work out and give",
+        zkDescAgenda: "One lunar year has passed since your last zakat date.", zkRegles: "The rules in short", zkPoints: ["Zakat is a pillar of Islam. It is taken from the well-off and given back to the poor (Bukhari, Muslim).", "It is due when you own the nisab and one lunar year has passed (Abu Dawud).", "The nisab is 20 dinars of gold (Abu Dawud), about 85 g, or five ounces of silver, 200 dirhams (Bukhari, Muslim), about 595 g.", "One fortieth is given, that is 2.5% (Bukhari).", "It goes to the eight categories named in Surah at-Tawbah, verse 60, including the poor and the needy.", "Scholars hold different views on jewellery that is worn, long-term debts, shares and locked savings. For these cases, ask a person of knowledge.", "This calculation covers neither Zakat al-Fitr, given before the Eid al-Fitr prayer, nor crops and livestock."],
         dows: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
       }
     },
@@ -305,6 +323,15 @@
         tDates: "تحويل التاريخ", allerDate: "الانتقال إلى تاريخ", cvVersH: "إلى التاريخ الهجري", cvVersG: "إلى التاريخ الميلادي",
         cvDate: "التاريخ الميلادي", cvJour: "اليوم", cvMois: "الشهر", cvAnnee: "السنة",
         cvOuvrir: "فتح هذا اليوم", cv29: "هذا الشهر 29 يومًا فقط.", cvHors: "اختر تاريخًا بين 1938 و2076 (1357 إلى 1500 هـ).", cvNote: "يبدأ اليوم الهجري بغروب الشمس: فالولادة مساءً تُحسب لليوم التالي. وبالنسبة لتاريخ ماضٍ، قد يكون الشهر بدأ قبل يوم أو بعده حسب البلد.",
+        tZakat: "الزكاة", zkCalcul: "الحساب", zkPrive: "لا تُحفظ مبالغك ولا تُرسل. أدخلها كلها بالعملة نفسها.", zkNissab: "النصاب",
+        zkOr: "نصاب الذهب", zkArgent: "نصاب الفضة", zkSeuilAide: "النصاب هو الحد الذي تجب عنده الزكاة: 85 غرامًا من الذهب أو 595 غرامًا من الفضة. وفي النقود يأخذ العلماء بأحدهما، فاتبع رأي مسجدك. ونصاب الفضة هو الأدنى اليوم.", zkPrixOr: "سعر غرام الذهب الخالص (عيار 24) اليوم",
+        zkPrixArgent: "سعر غرام الفضة الخالصة اليوم", zkEspeces: "النقود والحسابات البنكية", zkMetaux: "قيمة الذهب والفضة", zkStock: "عروض التجارة إن كنت تاجرًا",
+        zkCreances: "ديون لك ترجو استردادها", zkDettes: "ديون عليك حالّة (تُخصم)", zkManque: "أدخل سعر الغرام لمعرفة النصاب.", zkIllisible: "أحد المبالغ غير مقروء: اكتب أرقامًا فقط.",
+        zkADonner: "الزكاة الواجبة (2.5%)", zkSous: "مالك دون النصاب: لا تجب الزكاة.", zkDetail: "مجموع مالك: {t}. النصاب: {n}.", zkSiAn: "تجب إذا بلغ مالك النصاب وحال عليه الحول القمري.",
+        zkDate: "موعد زكاتك", zkDateAide: "اختر اليوم الهجري الذي بلغ فيه مالك النصاب. تذكّرك الصفحة الرئيسية به كل سنة قبل شهر.", zkEnregistrer: "حفظ الموعد", zkRetirer: "حذف",
+        zkAgenda: "إضافة إلى تقويمي", zkNote: "حُفظ الموعد.", zkIcsOk: "الملف جاهز: افتحه لإضافة المواعيد الخمسة القادمة إلى تقويمك.", zkProchaine: "الزكاة القادمة: {d}، بعد {n} يوم",
+        zkAuj: "الموعد اليوم، {d}", zkAccueil: "زكاتك بعد {n} يومًا", zkAccueil0: "زكاتك تجب اليوم", zkTitreAgenda: "حساب الزكاة وإخراجها",
+        zkDescAgenda: "مضى حول قمري على موعد زكاتك السابق.", zkRegles: "الأحكام باختصار", zkPoints: ["الزكاة ركن من أركان الإسلام، تؤخذ من الأغنياء وترد على الفقراء (البخاري ومسلم).", "تجب على من ملك النصاب وحال عليه الحول القمري (أبو داود).", "النصاب عشرون دينارًا من الذهب (أبو داود)، أي نحو 85 غرامًا، أو خمس أواق من الفضة، وهي مئتا درهم (البخاري ومسلم)، أي نحو 595 غرامًا.", "يُخرج ربع العشر، أي 2.5% (البخاري).", "تُصرف للأصناف الثمانية المذكورة في سورة التوبة، الآية 60، ومنهم الفقراء والمساكين.", "للعلماء أقوال مختلفة في الحلي الملبوس والديون الطويلة والأسهم والمدخرات المجمدة. فاسأل أهل العلم في هذه الحالات.", "لا يشمل هذا الحساب زكاة الفطر التي تُخرج قبل صلاة عيد الفطر، ولا زكاة الزروع والأنعام."],
         dows: ["اثن", "ثلا", "أرب", "خمي", "جمع", "سبت", "أحد"]
       }
     }
