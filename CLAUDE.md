@@ -45,7 +45,7 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** et le **calcul de
 | `js/noms.js` | Les 99 noms d'Allah (`CM_NOMS`), liste de Tirmidhi 3507 dans son ordre : `[arabe, translittération, sens fr, sens en]`. Noms arabes repris de l'API Aladhan (`api.aladhan.com/v1/asmaAlHusna`) puis corrigés ; translittération et sens rédigés pour le projet. |
 | `js/dhikr.js` | Les adhkar du matin, du soir, après la prière et au coucher (`CM_DHIKR`), module UMD : `{id, quand ("m", "s", "ms", "p", "n"), n (répétitions), ar, tr (translittération), fr, en (texte, ou `{m, s}` quand le matin et le soir diffèrent), etapes (facultatif : `[{n, ar, tr, fr, en}]` dites à la suite, somme des `n` = `n`), fadl {fr, en, ar}, src {fr, en, ar}}`. Sourates 112 à 114 et verset du Trône copiés depuis api.alquran.cloud (`quran-simple`). |
 | `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france` = CFCM, `paris` = Grande Mosquée de Paris, `belgique`, `maroc`, `algerie`, `tunisie`). Seul le CFCM a des dates pour l'instant (Ramadan et Chawwal 1448, communiqué du 16 décembre 2026). |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v35`). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v36`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA, et `lune.webp` (image de la Lune). `short_name` vaut « Calendrier musulman ». |
 | `polices/` | Alexandria (arabe et latin, variable, licence OFL dans `OFL.txt`), prise dans le paquet npm `@fontsource-variable/alexandria` 5.3.1. Hébergée ici depuis décembre 2026 : aucune requête vers Google, et elle est gardée hors ligne. |
 | `icones/partage.png` | Image d'aperçu du lien (1200 × 630), générée par `scripts/image-partage.py`. Les balises `og:` sont dans `index.html`. |
@@ -56,7 +56,8 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** et le **calcul de
 | `scripts/relecture.js` | Génère `docs/relecture-textes.md`, qui rassemble tous les textes religieux dans les trois langues pour une relecture par une personne de savoir. |
 | `scripts/verifier-sources.js`, `sources/hadiths.json` | Vérification des hadiths cités avec l'API [Bayan](https://bayan.alwa7i.com) (sans clé, 120 requêtes par minute). `hadiths.json` relie chaque affirmation à un livre et un numéro, avec des mots arabes attendus (`cle`) et, si plusieurs hadiths partagent le numéro, leur position (`seq`). Le script écrit `docs/verification-sources.md`. |
 | `scripts/rappel-annonce.js`, `scripts/appliquer-annonce.js` | Automatisation des annonces de début de mois (voir plus bas). |
-| `scripts/verifier-version.js` | Vérifie que `VERSION` a augmenté dans `sw.js` quand un fichier en cache a changé, et que la liste `FICHIERS` est complète. |
+| `scripts/verifier-version.js` | Vérifie que `VERSION` a augmenté dans `sw.js` quand un fichier en cache a changé, et que la liste `FICHIERS` est complète. Il lit un `git diff` sur son entrée et ne lance aucune commande lui-même : passe par `npm run version-cache`. |
+| `scripts/audit-requirements.txt` | Versions et empreintes verrouillées de Playwright, pour `tests.yml`. |
 | `.github/workflows/` | `tests.yml` vérifie chaque pull request (moteur, agendas et relecture à jour, `VERSION`, audit de l'interface). `agenda.yml` régénère les `.ics` (à chaque push qui touche le moteur ou les textes, chaque mois, ou à la main). `rappel-annonce.yml` et `appliquer-annonce.yml` gèrent les annonces. |
 | `.github/ISSUE_TEMPLATE/annonce.yml` | Formulaire d'issue « Annonce d'un début de mois ». |
 | `CONTRIBUTING.md` | Guide pour les membres de l'équipe et les contributeurs : installation, façon de travailler, règles. |
@@ -69,12 +70,12 @@ node scripts/tests.js          # npm test
 node scripts/generer-ics.js    # npm run ics
 node scripts/relecture.js      # npm run relecture
 node scripts/verifier-sources.js # npm run sources (accès réseau requis)
-node scripts/verifier-version.js # npm run version-cache : VERSION augmentée par rapport à origin/main
+npm run version-cache          # VERSION augmentée par rapport à origin/main (après le commit)
 python3 -m http.server 8765 &  # puis :
 python3 scripts/audit.py       # npm run audit (Playwright requis) : bienvenue, fiche du jour, puis les 8 pages avec APP.va() (dhikr : matin, soir, après la prière, passage à la phrase suivante après 33 appuis, coucher)
 ```
 
-Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régénère les `.ics`, lance l'audit (qui doit afficher « 0 problème(s) ») et incrémente `VERSION` dans `sw.js`. Sans ce dernier point, les utilisateurs installés garderont l'ancienne version en cache. Le workflow `tests.yml` refait ces vérifications sur chaque pull request : attends qu'il soit vert avant de fusionner.
+Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régénère les `.ics`, lance l'audit (qui doit afficher « 0 problème(s) ») et incrémente `VERSION` dans `sw.js`. Sans ce dernier point, les utilisateurs installés garderont l'ancienne version en cache. Le workflow `tests.yml` refait ces vérifications sur chaque pull request : attends qu'il soit vert avant de fusionner. Regarde aussi SonarCloud, relié au dépôt, qui analyse chaque pull request.
 
 ## Fonctionnement du moteur
 

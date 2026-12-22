@@ -11,7 +11,7 @@
     "relecture": "node scripts/relecture.js",
     "audit": "python3 scripts/audit.py",
     "sources": "node scripts/verifier-sources.js",
-    "version-cache": "node scripts/verifier-version.js"
+    "version-cache": "git diff -U0 origin/main...HEAD -- . :!ics | node scripts/verifier-version.js"
   },
   "engines": {
     "node": ">=18"

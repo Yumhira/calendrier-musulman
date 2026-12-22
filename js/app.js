@@ -87,7 +87,7 @@ APP.plage = (a, b) => {
 APP.dette = () => { let n = E.dette0; for (const v of Object.values(E.S)) { if (v === "m") n++; if (v === "r") n--; } return Math.max(0, n); };
 APP.enregistrerJeunes = () => { LS.set("jeunes", E.S); LS.set("dette0", E.dette0); APP.proteger(); };
 // Demande au navigateur de ne pas effacer les données de lui-même (une fois par visite, sans fenêtre dans la plupart des cas).
-APP.proteger = () => { if (APP._protege) return; APP._protege = true; try { navigator.storage && navigator.storage.persist && navigator.storage.persist().catch(() => {}); } catch (e) {} };
+APP.proteger = () => { if (APP._protege) return; APP._protege = true; navigator.storage?.persist?.().catch(() => {}); };
 // Safari efface les données d'un site non installé après sept jours d'utilisation sans y revenir.
 APP.autonome = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 APP.safari = () => /^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
