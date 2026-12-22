@@ -10,6 +10,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
 
 concurrency:
   group: annonces
@@ -48,6 +49,13 @@ jobs:
           if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
           git commit -m "Annonce enregistrée (issue #$NUMERO)"
           git push
+      # Un commit poussé avec GITHUB_TOKEN ne relance pas GitHub Pages : on demande la publication.
+      - name: Publier le site
+        continue-on-error: true
+        if: steps.annonce.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
       - name: Répondre dans l'issue
         if: always()
         env:

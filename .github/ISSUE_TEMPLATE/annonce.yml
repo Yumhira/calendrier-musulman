@@ -13,7 +13,8 @@ body:
       label: Pays
       options:
         - Arabie saoudite
-        - France
+        - France (CFCM)
+        - France (Grande Mosquée de Paris)
         - Belgique
         - Maroc
         - Algérie

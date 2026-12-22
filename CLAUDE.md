@@ -44,11 +44,11 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** (adhkar du matin 
 | `js/langues.js` | Tous les textes en fr, en et ar : `mois`, `notes`, `cats`, `ev` (titres), `court`, `desc` (explications), `faire` (listes « À faire »), `sources`, `ui`. |
 | `js/noms.js` | Les 99 noms d'Allah (`CM_NOMS`), liste de Tirmidhi 3507 dans son ordre : `[arabe, translittération, sens fr, sens en]`. Noms arabes repris de l'API Aladhan (`api.aladhan.com/v1/asmaAlHusna`) puis corrigés ; translittération et sens rédigés pour le projet. |
 | `js/dhikr.js` | Les adhkar du matin, du soir et après la prière (`CM_DHIKR`), module UMD : `{id, quand ("m", "s", "ms", "p"), n (répétitions), ar, tr (translittération), fr, en (texte, ou `{m, s}` quand le matin et le soir diffèrent), etapes (facultatif : `[{n, ar, tr, fr, en}]` dites à la suite, somme des `n` = `n`), fadl {fr, en, ar}, src {fr, en, ar}}`. Sourates 112 à 114 copiées depuis api.alquran.cloud (`quran-simple`). |
-| `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie`, `tunisie`). Toutes les listes sont vides pour l'instant. |
-| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v26`). |
+| `js/ajustements.js` | Débuts de mois annoncés par pays (`calcul`, `arabie`, `france` = CFCM, `paris` = Grande Mosquée de Paris, `belgique`, `maroc`, `algerie`, `tunisie`). Seul le CFCM a des dates pour l'instant (Ramadan et Chawwal 1448, communiqué du 16 décembre 2026). |
+| `sw.js` | Service worker, avec un cache versionné par `VERSION` (actuellement `v27`). |
 | `manifest.webmanifest`, `icones/` | Manifest et icônes de la PWA, et `lune.webp` (image de la Lune). `short_name` vaut « Calendrier musulman ». |
 | `ics/` | Agendas générés, à ne jamais modifier à la main. Pour chaque pays, `<pays>.ics` et `<pays>-rappels.ics` (avec alarmes), plus d'anciens fichiers `calendrier-musulman*.ics` gardés pour la compatibilité. |
-| `scripts/generer-ics.js` | Régénère les 17 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
+| `scripts/generer-ics.js` | Régénère les 19 fichiers `.ics`. La période couvre l'année précédente et les années suivantes, environ cinq ans (par exemple 2025–2029). |
 | `scripts/tests.js` | Tests du moteur (dates, événements, ICS). Doit afficher « Tous les tests passent. » |
 | `scripts/audit.py` | Audit visuel Playwright : textes coupés, éléments hors écran, erreurs JS. Il faut un serveur local sur le port 8765. |
 | `scripts/relecture.js` | Génère `docs/relecture-textes.md`, qui rassemble tous les textes religieux dans les trois langues pour une relecture par une personne de savoir. |
@@ -77,7 +77,7 @@ Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régé
 ## Fonctionnement du moteur
 
 - **Dates hégiriennes.** Le moteur utilise `Intl.DateTimeFormat` avec le calendrier `islamic-umalqura`. Il applique ensuite les ajustements du pays choisi et le décalage personnel de l'utilisateur (`adj`, de −2 à +2 jours).
-- **Ajustements.** Une entrée `{mois: "1448-09", debut: "2027-02-09", source: "…"}` décale les dates à partir de ce jour. Le jour du mois est plafonné à 30 : on n'affiche jamais de « 31 Cha'bane ».
+- **Ajustements.** Une entrée `{mois: "1448-09", debut: "2027-02-09", source: "…"}` fixe le début de **ce mois seulement**. Les mois voisins suivent le calcul, sauf s'il faut les déplacer d'un jour pour garder 29 ou 30 jours (`debuts` dans `creer`). Avant décembre 2026, une annonce décalait toutes les dates jusqu'à la suivante, années suivantes comprises. Enregistre donc une annonce même si elle est égale au calcul : elle retire « date à confirmer ».
 - **Événements.** `evs(date)` renvoie les objets `{id, cat, t, gt, desc, faire, g, major, minor, grille, jeune}`.
   - Catégories : `ram`, `fete`, `sun` (jeûne recommandé), `int` (jeûne interdit), `nuit`, `heb` (lundi, jeudi, vendredi).
   - `rappel` vaut vrai pour la **nuit du doute** (`doute`, le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da) : elle apparaît dans « Prochainement » et « À venir », et son alarme ICS sonne le jour même à 17 h (`TRIGGER:PT17H`).
@@ -115,7 +115,10 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 
 1. Le 29 de Cha'bane, de Ramadan et de Dhou al-qi'da, `rappel-annonce.yml` ouvre une issue de rappel qui mentionne `@Yumhira`.
 2. Tout le monde peut proposer une annonce avec le formulaire d'issue `annonce.yml`. La source est obligatoire.
-3. Quand Haytham ajoute le label **`validée`**, `appliquer-annonce.yml` lance `scripts/appliquer-annonce.js`. Le script lit le formulaire, valide les données, réécrit `js/ajustements.js` et commit. `agenda.yml` régénère ensuite les `.ics`.
+3. Quand Haytham ajoute le label **`validée`**, `appliquer-annonce.yml` lance `scripts/appliquer-annonce.js`. Le script lit le formulaire, valide les données, réécrit `js/ajustements.js`, régénère les `.ics` et commit.
+4. **Publication.** Un commit poussé avec `GITHUB_TOKEN` ne relance ni GitHub Pages ni les autres workflows. `appliquer-annonce.yml` et `agenda.yml` demandent donc eux-mêmes la publication (`POST /pages/builds`, permission `pages: write`). Lancer `agenda.yml` à la main republie aussi le site.
+
+**France : deux sources (décembre 2026).** Le CFCM fixe ses dates à l'avance par le calcul ; la Grande Mosquée de Paris annonce les siennes à la Nuit du doute. Elles peuvent différer, donc chacune a sa liste. `france` garde son nom de fichier pour les abonnés.
 
 ## Contenu religieux : règles à respecter
 
@@ -164,5 +167,5 @@ L'utilisateur **s'abonne à un lien**, il n'importe pas un fichier. Haytham y ti
 ## Pistes envisagées, non faites
 
 - Un abonnement par catégorie (fêtes, jeûnes, nuits, etc.) pour que chaque catégorie ait sa propre couleur dans l'agenda. Proposé, mais Haytham a choisi les emojis dans un seul lien.
-- Remplir `js/ajustements.js` au fil des annonces réelles, à commencer par le Ramadan 1448 (février 2027).
+- Remplir `js/ajustements.js` au fil des annonces réelles : Grande Mosquée de Paris, Maroc, etc. pour le Ramadan 1448 (nuit du doute le 6 ou 7 février 2027).
 - Faire relire `docs/relecture-textes.md` par un imam ou un enseignant.

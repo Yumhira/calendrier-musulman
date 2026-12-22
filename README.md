@@ -53,7 +53,7 @@ Le site est une application web installable (PWA). Elle s'ouvre en plein écran 
 
 Le calendrier calcule les dates avec le calendrier **Umm al-Qura**. Dans beaucoup de pays, le début du Ramadan, de Chawwal et de Dhou al-hijja est fixé par l'**observation du croissant**, annoncée la veille au soir.
 
-Dans les réglages, « Annonces suivies » permet de choisir son pays : Arabie saoudite, France, Belgique, Maroc, Algérie, Tunisie, ou le calcul seul. Chaque pays a sa liste d'annonces dans [`js/ajustements.js`](js/ajustements.js). Tant qu'aucune annonce n'est enregistrée pour un pays, ses dates suivent le calcul.
+Dans les réglages, « Annonces suivies » permet de choisir son pays : Arabie saoudite, France (CFCM ou Grande Mosquée de Paris), Belgique, Maroc, Algérie, Tunisie, ou le calcul seul. Chaque pays a sa liste d'annonces dans [`js/ajustements.js`](js/ajustements.js). Tant qu'aucune annonce n'est enregistrée pour un pays, ses dates suivent le calcul. Une annonce ne change que son mois (et un mois voisin d'un jour, si c'est nécessaire pour garder 29 ou 30 jours) : les années suivantes reviennent au calcul.
 
 Le réglage « Décalage personnel » (un jour avant ou après) reste disponible pour suivre sa mosquée.
 
@@ -63,10 +63,12 @@ Le réglage « Décalage personnel » (un jour avant ou après) reste disponible
 - **Directement :** une ligne dans la liste du pays, dans `js/ajustements.js` :
 
   ```js
-  france: [
+  paris: [
     { mois: "1448-09", debut: "2027-02-09", source: "Grande Mosquée de Paris, Nuit du doute, https://…" },
   ],
   ```
+
+  Enregistre l'annonce même si elle tombe à la date du calcul : la mention « date à confirmer » disparaît.
 
 Dès que la modification arrive sur `main`, GitHub Actions régénère les agendas `.ics` : les abonnés reçoivent la correction, et le site l'affiche aussitôt.
 
@@ -90,7 +92,7 @@ Dans les réglages du site, rubrique « Agenda du téléphone » :
 
 C'est un abonnement, pas un import : l'agenda reste relié au calendrier. Il contient **tous les événements**, lundis, jeudis et vendredis compris, et les dates corrigées après l'observation du croissant y arrivent toutes seules. L'option « Rappel la veille à 20 h » choisit la version avec rappels.
 
-Les adresses suivent ce modèle, `<pays>` étant `calcul`, `arabie`, `france`, `belgique`, `maroc`, `algerie` ou `tunisie` :
+Les adresses suivent ce modèle, `<pays>` étant `calcul`, `arabie`, `france` (CFCM), `paris` (Grande Mosquée), `belgique`, `maroc`, `algerie` ou `tunisie` :
 
 | Agenda | Contenu |
 |---|---|
