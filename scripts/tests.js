@@ -117,6 +117,17 @@ for (const hebdo of [false, true]) {
   assert.strictEqual(/Joumou'a/.test(ics), hebdo, "vendredis seulement si demandés");
 }
 
+// Agenda dans chaque langue : mêmes événements et mêmes identifiants, titres traduits, et un fichier pour chaque adresse proposée
+{
+  const uid = t => t.match(/^UID:.*$/gm).join("\n");
+  const A3 = ["fr", "en", "ar"].map(langue => CM.creer({ langue }).ics(CM.parse("2027-01-01"), 365, { hebdo: true }));
+  assert.ok(A3.every(t => uid(t) === uid(A3[0])), "mêmes événements dans les trois langues");
+  assert.ok(/Last ten nights/.test(A3[1]) && /رمضان/.test(A3[2]), "titres traduits dans l'agenda");
+  const fs = require("fs"), path = require("path");
+  for (const pays of Object.keys(ANNONCES)) for (const l of ["", "-en", "-ar"]) for (const r of ["", "-rappels"])
+    assert.ok(fs.existsSync(path.join(__dirname, "..", "ics", pays + l + r + ".ics")), "agenda manquant : " + pays + l + r);
+}
+
 // Pas de date sans fondement établi (retirées en décembre 2026) ; les nuits impaires restent à égalité
 {
   const retires = ["mawlid", "isra", "bara", "badr", "nouv", "qadr27"];

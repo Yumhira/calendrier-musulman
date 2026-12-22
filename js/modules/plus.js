@@ -97,7 +97,7 @@ APP.module({
   // les autres agendas utilisent l'adresse copiée.
   abonnement() {
     const { $, etat: E } = APP;
-    const url = APP.base + "ics/" + E.src + ($("alm").checked ? "-rappels" : "") + ".ics", webcal = url.replace(/^https?:/, "webcal:");
+    const url = APP.base + "ics/" + E.src + (E.lang === "fr" ? "" : "-" + E.lang) + ($("alm").checked ? "-rappels" : "") + ".ics", webcal = url.replace(/^https?:/, "webcal:");
     $("abo").value = url;
     $("aboGoogle").href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal);
   },
