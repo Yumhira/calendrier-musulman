@@ -168,3 +168,5 @@ Ce projet est un outil d'aide. Les textes rappellent l'avis le plus répandu et 
 ## Licence
 
 [MIT](LICENSE) : libre d'utiliser, de modifier et de redistribuer.
+
+Image de la Lune (`icones/lune.webp`) : NASA/Goddard Scientific Visualization Studio, [CGI Moon Kit](https://svs.gsfc.nasa.gov/4720).

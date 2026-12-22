@@ -119,11 +119,20 @@ APP.rejouer = (el, cls) => {
 
 APP.categorie = (Ev) => APP.PRIO.find(c => Ev.some(e => e.cat === c));
 
-// La Lune du jour, à sa phase.
+// La Lune du jour, à sa phase : l'image de la NASA, éclairée seulement du côté du Soleil.
+// La partie dans l'ombre reste à peine visible (lumière cendrée). Le masque dépasse du disque (R > r)
+// pour que son flou adoucisse la limite de l'ombre sans ternir le bord. Si l'image manque, le disque uni reste.
 APP.lune = h => {
-  const ph = ((h.d - 1) + .5) / 29.53, r = 46, c = 50, k = Math.cos(ph * 2 * Math.PI), rx = Math.abs(k) * r, wax = ph < .5, gib = k < 0;
-  const p = `M${c} ${c - r}A${r} ${r} 0 0 1 ${c} ${c + r}A${rx} ${r} 0 0 ${gib ? 1 : 0} ${c} ${c - r}Z`;
-  return `<svg viewBox="0 0 100 100" role="img" aria-label="${esc(APP.U.lune)}"><circle cx="50" cy="50" r="${r}" class="lune-fond"/><path d="${p}" class="lune-clair" transform="${wax ? "" : "translate(100 0) scale(-1 1)"}"/></svg>`;
+  const ph = ((h.d - 1) + .5) / 29.53, r = 46, R = 60, c = 50, k = Math.cos(ph * 2 * Math.PI), rx = Math.abs(k) * r, wax = ph < .5, gib = k < 0;
+  const p = `M${c} ${c - R}A${R} ${R} 0 0 1 ${c} ${c + R}V${c + r}A${rx} ${r} 0 0 ${gib ? 1 : 0} ${c} ${c - r}Z`;
+  const id = "lune" + (APP._lune = (APP._lune || 0) + 1);
+  const img = cls => `<image href="icones/lune.webp" x="${c - r}" y="${c - r}" width="${2 * r}" height="${2 * r}" class="${cls}"/>`;
+  return `<svg viewBox="0 0 100 100" role="img" aria-label="${esc(APP.U.lune)}"><defs>`
+    + `<clipPath id="${id}c"><circle cx="${c}" cy="${c}" r="${r}"/></clipPath>`
+    + `<filter id="${id}f" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.1"/></filter>`
+    + `<mask id="${id}m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><path d="${p}" fill="#fff" filter="url(#${id}f)" transform="${wax ? "" : "translate(100 0) scale(-1 1)"}"/></mask></defs>`
+    + `<g clip-path="url(#${id}c)"><circle cx="${c}" cy="${c}" r="${r}" class="lune-fond"/>${img("lune-ombre")}`
+    + `<g mask="url(#${id}m)"><circle cx="${c}" cy="${c}" r="${r}" class="lune-clair"/>${img("")}</g></g></svg>`;
 };
 
 // Choisit pour chaque libellé [data-l] la forme la plus longue qui tient, puis une taille

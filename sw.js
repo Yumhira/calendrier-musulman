@@ -4,7 +4,7 @@
  * en cache, et mis à jour dès qu'une connexion est disponible.
  * Change VERSION à chaque publication qui modifie la liste des fichiers.
  */
-const VERSION = "v25";
+const VERSION = "v26";
 const CACHE = "calendrier-" + VERSION;
 const FICHIERS = [
   "./",
@@ -26,7 +26,8 @@ const FICHIERS = [
   "icones/icone-192.png",
   "icones/icone-512.png",
   "icones/apple-touch-icon.png",
-  "icones/favicon-32.png"
+  "icones/favicon-32.png",
+  "icones/lune.webp"
 ];
 
 self.addEventListener("install", e => {
