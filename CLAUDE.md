@@ -54,7 +54,8 @@ Le projet ne restera pas seulement un calendrier. Le **dhikr** (adhkar du matin 
 | `scripts/relecture.js` | Génère `docs/relecture-textes.md`, qui rassemble tous les textes religieux dans les trois langues pour une relecture par une personne de savoir. |
 | `scripts/verifier-sources.js`, `sources/hadiths.json` | Vérification des hadiths cités avec l'API [Bayan](https://bayan.alwa7i.com) (sans clé, 120 requêtes par minute). `hadiths.json` relie chaque affirmation à un livre et un numéro, avec des mots arabes attendus (`cle`) et, si plusieurs hadiths partagent le numéro, leur position (`seq`). Le script écrit `docs/verification-sources.md`. |
 | `scripts/rappel-annonce.js`, `scripts/appliquer-annonce.js` | Automatisation des annonces de début de mois (voir plus bas). |
-| `.github/workflows/` | `agenda.yml` régénère les `.ics` (à chaque push qui touche le moteur ou les textes, chaque mois, ou à la main). `rappel-annonce.yml` et `appliquer-annonce.yml` gèrent les annonces. |
+| `scripts/verifier-version.js` | Vérifie que `VERSION` a augmenté dans `sw.js` quand un fichier en cache a changé, et que la liste `FICHIERS` est complète. |
+| `.github/workflows/` | `tests.yml` vérifie chaque pull request (moteur, agendas et relecture à jour, `VERSION`, audit de l'interface). `agenda.yml` régénère les `.ics` (à chaque push qui touche le moteur ou les textes, chaque mois, ou à la main). `rappel-annonce.yml` et `appliquer-annonce.yml` gèrent les annonces. |
 | `.github/ISSUE_TEMPLATE/annonce.yml` | Formulaire d'issue « Annonce d'un début de mois ». |
 | `CONTRIBUTING.md` | Guide pour les membres de l'équipe et les contributeurs : installation, façon de travailler, règles. |
 | `.github/pull_request_template.md` | Liste de vérifications proposée à chaque pull request. |
@@ -66,11 +67,12 @@ node scripts/tests.js          # npm test
 node scripts/generer-ics.js    # npm run ics
 node scripts/relecture.js      # npm run relecture
 node scripts/verifier-sources.js # npm run sources (accès réseau requis)
+node scripts/verifier-version.js # npm run version-cache : VERSION augmentée par rapport à origin/main
 python3 -m http.server 8765 &  # puis :
 python3 scripts/audit.py       # npm run audit (Playwright requis) : bienvenue, fiche du jour, puis les 6 pages avec APP.va() (dhikr : matin, soir, après la prière, puis passage à la phrase 2 après 33 appuis)
 ```
 
-Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régénère les `.ics`, lance l'audit (qui doit afficher « 0 problème(s) ») et incrémente `VERSION` dans `sw.js`. Sans ce dernier point, les utilisateurs installés garderont l'ancienne version en cache.
+Avant chaque commit qui touche l'interface ou le moteur, lance les tests, régénère les `.ics`, lance l'audit (qui doit afficher « 0 problème(s) ») et incrémente `VERSION` dans `sw.js`. Sans ce dernier point, les utilisateurs installés garderont l'ancienne version en cache. Le workflow `tests.yml` refait ces vérifications sur chaque pull request : attends qu'il soit vert avant de fusionner.
 
 ## Fonctionnement du moteur
 
