@@ -111,13 +111,13 @@
     function evs(dt, on) {
       const h = hij(dt), m = h.m, d = h.d, wd = dt.getDay(), L = [];
       const e = (id, cat, op = {}) => {
-        const tx = T.ev[id], v = { d, y: h.y };
+        const tx = T.ev[id], v = { d, y: h.y, n: op.n };
         const t = fill(tx[0], v), gt = fill(tx[1] || tx[0], v).replace(/ \{y\}$/, "");
         L.push({
           id, cat, t, gt, desc: T.desc[op.desc || id],
           faire: id === "interdit" ? [] : (T.faire && T.faire[op.desc || id]) || [],
           g: id + (op.n ? "-" + op.n : "") + "|" + h.y + "|" + m,
-          major: !!op.major, minor: !!op.minor, grille: op.grille !== false, rappel: !!op.rappel,
+          major: !!op.major, minor: !!op.minor, grille: op.grille !== false, rappel: !!op.rappel, soir: !!op.soir, n: op.n,
           // Grandes dates qui dépendent de la vue du croissant : à confirmer tant qu'aucune annonce n'est enregistrée.
           aConfirmer: !!op.conf && !AJ.some(a => a.Y === h.y && a.M === m),
           jeune: cat === "ram" || cat === "sun" || cat === "heb" && id !== "jum"
@@ -127,7 +127,8 @@
         e("ram", "ram", { major: true, conf: true });
         if (d >= 21) e("dixn", "nuit", { major: d === 21 });
         // Nuits impaires, toutes à égalité : la date exacte de Laylat al-Qadr n'est pas connue.
-        if ([21, 23, 25, 27, 29].includes(d)) e("nuit", "nuit", { desc: "qadr", n: d, minor: true, grille: false });
+        // La nuit précède le jour : la 27e nuit commence au coucher du soleil du 26, c'est donc le 26 qu'on l'annonce.
+        if ([21, 23, 25, 27, 29].includes(d + 1)) e("nuit", "nuit", { desc: "qadr", n: d + 1, soir: true, minor: true, grille: false });
       }
       if (m === 10) {
         if (d === 1) { e("fitr", "fete", { major: true, conf: true }); e("interdit", "int", { desc: "fitr", n: "fitr", minor: true }); }
@@ -183,9 +184,9 @@
         L.push("BEGIN:VEVENT", "UID:" + uid + "@calendrier-musulman", "DTSTAMP:" + stamp,
           "DTSTART;VALUE=DATE:" + ymd(g.start), "DTEND;VALUE=DATE:" + ymd(add(g.end, 1)),
           "SUMMARY:" + esc(emoji(g.x) + " " + g.x.gt), "DESCRIPTION:" + esc(g.x.desc + (g.x.faire.length ? "\n\n" + T.ui.aFaire + "\n" + g.x.faire.map(f => f.startsWith("§ ") ? "\n" + f.slice(2) : "• " + f).join("\n") : "") + (g.x.aConfirmer && g.start > st ? "\n\n" + T.ui.aConfirmerLong : "") + "\n\n" + h.d + " " + T.mois[h.m - 1] + " " + h.y), "TRANSP:TRANSPARENT");
-        // Rappel la veille à 20 h ; pour la nuit du doute, le jour même à 17 h, avant le coucher du soleil.
-        if (op.rappel && (!g.x.minor || g.x.jeune || g.x.rappel) && g.x.cat !== "int")
-          L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:" + (g.x.id === "doute" ? "PT17H" : "-PT4H"), "END:VALARM");
+        // Rappel la veille à 20 h ; pour la nuit du doute et les nuits impaires, le jour même à 17 h, avant le coucher du soleil.
+        if (op.rappel && (!g.x.minor || g.x.jeune || g.x.rappel || g.x.soir) && g.x.cat !== "int")
+          L.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(g.x.gt), "TRIGGER:" + (g.x.id === "doute" || g.x.soir ? "PT17H" : "-PT4H"), "END:VALARM");
         L.push("END:VEVENT");
       }
       L.push("END:VCALENDAR");

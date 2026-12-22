@@ -125,8 +125,12 @@ for (const hebdo of [false, true]) {
   for (const r of retires) assert.ok(!ids.has(r), "événement retiré : " + r);
   for (const l of ["fr", "en", "ar"]) for (const r of retires) assert.ok(!(r in CM.LANGUES[l].ev), "texte retiré (" + l + ") : " + r);
   assert.ok(!CM.CATS.includes("disc"), "plus de catégorie « commémorations discutées »");
-  const n27 = C.evs(CM.parse("2027-03-06")).find(x => x.desc === C.T.desc.qadr);
-  assert.ok(n27 && n27.id === "nuit" && n27.minor, "27e nuit traitée comme les autres nuits impaires");
+  // La nuit précède le jour : les nuits impaires sont annoncées la veille, le 20, 22, 24, 26 et 28
+  const soirs = [];
+  for (let i = 0; i < 29; i++) { const d = CM.add(CM.parse("2027-02-08"), i), x = C.evs(d).find(x => x.soir); if (x) { assert.ok(x.id === "nuit" && x.minor, "nuits impaires à égalité"); soirs.push(C.hij(d).d + ">" + x.n); } }
+  assert.deepStrictEqual(soirs, ["20>21", "22>23", "24>25", "26>27", "28>29"], "nuits impaires annoncées le bon soir");
+  const ev27 = C.ics(CM.parse("2027-01-01"), 365, { rappel: true }).split("BEGIN:VEVENT").find(v => v.includes("UID:nuit-27-1448-9@"));
+  assert.ok(ev27 && ev27.includes("DTSTART;VALUE=DATE:20270305") && ev27.includes("TRIGGER:PT17H"), "27e nuit dans l'agenda : le 5 mars au soir, avec un rappel à 17 h");
 }
 
 console.log("Tous les tests passent.");

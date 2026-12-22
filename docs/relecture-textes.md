@@ -117,11 +117,11 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 
 **Affiché :** Nuits impaires des dix derniers jours (21, 23, 25, 27, 29)
 
-**À vérifier :** Sourate 97 ; recherche dans les nuits impaires ; la nuit commence la veille au soir.
+**À vérifier :** Sourate 97 ; recherche dans les nuits impaires ; chaque nuit est annoncée le jour où elle commence, au coucher du soleil (la 27e nuit : le soir du 26).
 
-- **Français :** Laylat al-Qadr est « meilleure que mille mois » (sourate 97). On la recherche dans les nuits impaires des dix derniers jours ; chaque nuit commence au coucher du soleil la veille.
-- **English:** Laylat al-Qadr is "better than a thousand months" (Surah 97). It is sought in the odd nights of the last ten days; each night begins at sunset the evening before.
-- **العربية:** ليلة القدر خير من ألف شهر (سورة القدر). تُلتمس في الليالي الوترية من العشر الأواخر، وتبدأ كل ليلة بغروب شمس اليوم الذي قبلها.
+- **Français :** Laylat al-Qadr est « meilleure que mille mois » (sourate 97). On la recherche dans les nuits impaires des dix derniers jours. La nuit précède la journée : elle commence ce soir, au coucher du soleil.
+- **English:** Laylat al-Qadr is "better than a thousand months" (Surah 97). It is sought in the odd nights of the last ten days. The night comes before the day: it begins this evening, at sunset.
+- **العربية:** ليلة القدر خير من ألف شهر (سورة القدر). تُلتمس في الليالي الوترية من العشر الأواخر. والليل يسبق النهار، فتبدأ هذه الليلة مساء اليوم بغروب الشمس.
 
 **À faire :**
 
