@@ -32,6 +32,8 @@ L'onglet **99 noms** présente les noms d'Allah (liste de Tirmidhi) avec leur tr
 
 En haut de l'accueil, un geste suffit pour noter le jeûne du jour, et le calendrier annonce ce qui arrive le lendemain. Pendant le Ramadan, il suit les dix dernières nuits et les jeûnes notés. La veille du début du Ramadan, de l'Aïd al-Fitr et du mois du Hajj, la **nuit du doute** rappelle de guetter le croissant, et les grandes dates restent marquées « à confirmer » tant qu'aucune annonce n'est enregistrée. À la première ouverture, trois questions règlent la langue, l'annonce suivie et l'agenda.
 
+L'outil **Convertir une date** passe du calendrier grégorien au calendrier hégirien et inversement (1938 à 2076), puis ouvre le jour choisi.
+
 ## Suivre ses jeûnes
 
 Sur chaque jour passé, un bouton « J'ai jeûné » et un bouton « Rattrapage du Ramadan ». Pendant le Ramadan, le second devient « Pas jeûné, à rattraper ». L'onglet **Jeûnes** affiche :
@@ -142,7 +144,7 @@ Il n'y a aucune dépendance à installer : Node 18 ou plus suffit.
 index.html                 la page : cadre, menu, chargement des modules
 css/app.css                système graphique « Hilal » (couleurs, police, composants)
 js/app.js                  noyau : état, textes, navigation, registre des modules
-js/modules/                un fichier par fonction : accueil (calendrier et fiche du jour), jeunes, noms, avenir, plus
+js/modules/                un fichier par fonction : accueil (calendrier et fiche du jour), jeunes, dhikr, noms, avenir, dates, plus
 js/noms.js                 les 99 noms d'Allah (arabe, translittération, sens)
 manifest.webmanifest       description de l'application installable
 sw.js                      fonctionnement hors ligne (change VERSION si tu ajoutes un fichier)

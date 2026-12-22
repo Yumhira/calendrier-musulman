@@ -193,6 +193,7 @@ APP.module({
   <div class="dows" id="dows" aria-hidden="true"></div>
   <div class="mos" id="grid"></div>
   <div class="leg" id="leg"></div>
+  <button class="btn g" id="allerDate" style="margin-top:18px">${APP.ICONES.dates}<span data-t="allerDate"></span></button>
  </div>
  <aside class="cote">
   <div class="section"><h3 data-t="ceMois"></h3><ul class="lignes" id="mlist"></ul></div>
@@ -244,6 +245,7 @@ APP.module({
     for (const id of ["grid", "mlist", "prochains", "strip"]) $(id).addEventListener("click", ouvrirDe);
     $("bientot").addEventListener("click", e => { const b = e.target.closest("[data-d],[data-go2]"); if (!b) return; if (b.dataset.go2) APP.va(b.dataset.go2); else APP.ouvrirJour(parse(b.dataset.d)); });
     $("ajd").onclick = () => APP.ouvrirJour(new Date(E.T0));
+    $("allerDate").onclick = () => APP.va("dates");
     $("toutVoir").onclick = () => APP.va("avenir");
 
     const moisDe = n => { E.view = new Date(E.view.getFullYear(), E.view.getMonth() + n, 1, 12); this.mois(); APP.rejouer($("grid"), n > 0 ? "suiv" : "prec"); };

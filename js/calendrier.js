@@ -103,6 +103,12 @@
       return r;
     }
 
+    // Date grégorienne d'un jour hégirien, ou null si le mois n'a que 29 jours.
+    function jour(y, m, d) {
+      const i = y * 12 + m - 1, s = debut(i);
+      return d >= 1 && d <= days(s, debut(i + 1)) ? add(s, d - 1 + adj) : null;
+    }
+
     /*
      * Événements d'un jour. Chaque événement a un identifiant stable (id),
      * une catégorie, un titre et une explication dans la langue choisie,
@@ -193,7 +199,7 @@
       return L.map(fold).join("\r\n") + "\r\n";
     }
 
-    return { hij, evs, groups, ics, adj, T };
+    return { hij, jour, evs, groups, ics, adj, T };
   }
 
   // Les agendas ignorent la couleur par événement : un emoji en tête du titre la remplace.
