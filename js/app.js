@@ -28,6 +28,7 @@ const ICONES = {
   plus: svg('<circle cx="5.5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18.5" cy="12" r="1.6"/>'),
   installer: svg('<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>'),
   partager: svg('<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>'),
+  cible: svg('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/>'),
   gauche: svg('<path d="M15 5l-7 7 7 7"/>', ' class="sens"'),
   droite: svg('<path d="M9 5l7 7-7 7"/>', ' class="sens"'),
   check: '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.3l2.3 2.3 4.7-4.9"/></svg>'
@@ -82,7 +83,12 @@ APP.plage = (a, b) => {
   return a.getMonth() === b.getMonth() ? a.getDate() + "–" + fb : fa + " – " + fb;
 };
 APP.dette = () => { let n = E.dette0; for (const v of Object.values(E.S)) { if (v === "m") n++; if (v === "r") n--; } return Math.max(0, n); };
-APP.enregistrerJeunes = () => { LS.set("jeunes", E.S); LS.set("dette0", E.dette0); };
+APP.enregistrerJeunes = () => { LS.set("jeunes", E.S); LS.set("dette0", E.dette0); APP.proteger(); };
+// Demande au navigateur de ne pas effacer les données de lui-même (une fois par visite, sans fenêtre dans la plupart des cas).
+APP.proteger = () => { if (APP._protege) return; APP._protege = true; try { navigator.storage && navigator.storage.persist && navigator.storage.persist().catch(() => {}); } catch (e) {} };
+// Safari efface les données d'un site non installé après sept jours d'utilisation sans y revenir.
+APP.autonome = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+APP.safari = () => /^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
 APP.toast = t => { const e = $("toast"); e.textContent = t; e.hidden = false; clearTimeout(APP.toast.h); APP.toast.h = setTimeout(() => { e.hidden = true; }, 2200); };
 // Suivi des jeûnes : jour notable ? quels choix ? noter ou effacer.
 APP.peutNoter = d => days(E.T0, d) <= 0 && !APP.C.evs(d).some(x => x.cat === "int");
@@ -225,7 +231,7 @@ APP.enregistrer = async (nom, txt, type) => {
 
 // ---- Installation (PWA) ----
 function installation() {
-  const autonome = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const autonome = APP.autonome();
   if (APP.hebergee && "serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const recent = Date.now() - LS.get("inst-ignore", 0) < 14 * 864e5;

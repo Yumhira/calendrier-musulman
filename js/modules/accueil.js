@@ -18,10 +18,12 @@ APP.module({
 .ciel .dem,.ciel .ramp{margin:8px 0 0;font-size:16px;color:var(--sur-nuit-doux)}
 .ciel .dem b,.ciel .ramp b{color:var(--sur-nuit);font-weight:500}
 .ciel .gestes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+@media(max-width:599px){.ciel{padding-block:16px 14px}.ciel .n{font-size:clamp(68px,19vw,84px)}.ciel .gestes,.ciel .gestes .choix{gap:8px}.ciel .gestes button{padding-inline:15px;font-size:15px}.ciel .grad{margin-top:16px}}
 .ciel .choix button{background:none;border-color:color-mix(in srgb,var(--sur-nuit) 40%,transparent);color:var(--sur-nuit)}
 .ciel .choix button[aria-pressed=true]{background:var(--lune);border-color:var(--lune);color:var(--nuit)}
 .ciel .ouvrir{background:var(--sur-nuit);color:var(--nuit)}
-.ciel .lune{width:clamp(84px,24vw,140px);aspect-ratio:1;grid-row:1/span 5;grid-column:2;align-self:start}
+.ciel .lune{width:clamp(84px,24vw,140px);aspect-ratio:1;grid-column:2;align-self:start}
+.ciel .infos{grid-column:1/-1}
 .ciel .lune svg{width:100%;height:100%;display:block}
 .grad{grid-column:1/-1;margin-top:22px}
 .grad .rang{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;align-items:end;height:34px}
@@ -51,7 +53,7 @@ APP.module({
 .notes b{color:var(--encre);font-weight:500}
 .dows,.mos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .dow{font-size:13px;color:var(--doux);text-align:center;padding-bottom:8px;white-space:nowrap;overflow:hidden}
-.c{position:relative;height:80px;border:0;border-top:1px solid var(--trait);background:none;padding:8px 2px 0;text-align:center;color:var(--encre);display:flex;flex-direction:column;align-items:center;gap:1px}
+.c{position:relative;height:84px;border:0;border-top:1px solid var(--trait);background:none;padding:8px 2px 0;text-align:center;color:var(--encre);display:flex;flex-direction:column;align-items:center;gap:1px}
 .c:hover{background:var(--voile)}
 .c .g{font-size:18px;font-weight:500;line-height:1;width:34px;height:34px;display:grid;place-items:center;border-radius:17px;position:relative}
 .c .hd{font-size:12px;color:var(--doux);line-height:1;white-space:nowrap}
@@ -86,6 +88,11 @@ APP.module({
  .c .lab.w{white-space:normal;line-height:1.1;display:flex;align-items:center}
  .c .lab.lbj{display:block;color:var(--doux);bottom:34px;height:20px;line-height:20px;inset-inline-start:22px;padding:0;font-size:12px;width:calc(100% - 26px)}
 }
+/* Téléphone : le nom du mois et les flèches sur la même ligne */
+@media(max-width:599px){.acc{margin-top:18px}.mh{gap:8px;flex-wrap:nowrap;align-items:flex-start}.mh>div:first-child{flex:1 1 0}.nav{gap:6px}.nav button{padding:0}.nav #tod span{display:none}}
+@media(max-width:379px){.mh h2{font-size:20px}}
+@media(min-width:600px){.nav #tod svg{display:none}}
+.nav #tod.ici{opacity:.4}
 .leg{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:16px;font-size:14px;color:var(--doux)}
 .leg span{display:inline-flex;align-items:center;gap:8px}
 .leg .pt{width:7px;height:7px;border-radius:4px;background:var(--c-heb)}
@@ -165,20 +172,22 @@ APP.module({
   <p class="gd" id="cGd"></p>
   <p class="hj"><span class="n num" id="cN"></span><span class="mo" id="cMo"></span></p>
   <p class="ar" id="cAr"></p>
+ </div>
+ <div class="lune" id="lune"></div>
+ <div class="infos">
   <p class="auj" id="cAuj"></p>
   <p class="auj" id="cSoir" hidden></p>
   <p class="dem" id="cDem" hidden></p>
   <p class="ramp" id="cRam" hidden></p>
   <div class="gestes"><div id="cNoter" role="group"></div><button class="btn ouvrir" id="ajd" data-t="voirJour"></button></div>
  </div>
- <div class="lune" id="lune"></div>
  <div class="grad" id="bande"><div class="rang" id="strip"></div><div class="ax"><span id="sa"></span><span id="sb"></span></div></div>
 </section>
 <ul class="lignes bientot" id="bientot"></ul>
 <div class="acc">
  <div>
   <div class="mh"><div><h2 id="mt" aria-live="polite"></h2><p id="hs"></p></div>
-   <div class="nav"><button id="prev" data-ta="moisPrec">${APP.ICONES.gauche}</button><button id="tod" data-t="aujourdhui"></button><button id="nextM" data-ta="moisSuiv">${APP.ICONES.droite}</button></div>
+   <div class="nav"><button id="prev" data-ta="moisPrec">${APP.ICONES.gauche}</button><button id="tod" data-ta="aujourdhui">${APP.ICONES.cible}<span data-t="aujourdhui"></span></button><button id="nextM" data-ta="moisSuiv">${APP.ICONES.droite}</button></div>
   </div>
   <p class="notes" id="notes"></p>
   <div class="dows" id="dows" aria-hidden="true"></div>
@@ -385,6 +394,8 @@ APP.module({
     const { $, C, T, U, F, esc, key, add, days, etat: E } = APP;
     const y = E.view.getFullYear(), mo = E.view.getMonth();
     $("mt").textContent = APP.cap(F.M.format(E.view));
+    // « Aujourd'hui » est pâli quand le mois affiché est déjà le mois en cours.
+    $("tod").classList.toggle("ici", y === E.T0.getFullYear() && mo === E.T0.getMonth());
     const first = new Date(y, mo, 1, 12), last = new Date(y, mo + 1, 0, 12), a = C.hij(first), b = C.hij(last);
     $("hs").textContent = a.m === b.m ? T.mois[a.m - 1] + " " + a.y : T.mois[a.m - 1] + (a.y !== b.y ? " " + a.y : "") + " " + U.et + " " + T.mois[b.m - 1] + " " + b.y;
     const ms = [...new Set([a.m, b.m])].filter(m => T.notes[m]);
