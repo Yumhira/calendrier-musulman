@@ -1599,6 +1599,18 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1447-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:📅 Nouvel an hégirien 1447
+DESCRIPTION:1er Mouharram\, premier jour de l'année hégirienne. Les compa
+ gnons ont compté les années à partir de l'arrivée du Prophète ﷺ à 
+ Médine (Boukhari). C'est un repère de date\, pas une fête : aucun acte
+  particulier n'est prescrit pour ce jour.\n\n1 Mouharram 1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1447-1-20250626@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250626
@@ -4660,6 +4672,20 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1448-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:📅 Nouvel an hégirien 1448
+DESCRIPTION:1er Mouharram\, premier jour de l'année hégirienne. Les compa
+ gnons ont compté les années à partir de l'arrivée du Prophète ﷺ à 
+ Médine (Boukhari). C'est un repère de date\, pas une fête : aucun acte
+  particulier n'est prescrit pour ce jour.\n\nDate calculée\, à confirmer
+  à la vue du croissant : elle peut changer d'un jour.\n\n1 Mouharram 144
+ 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1448-1-20260618@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260618
@@ -7705,6 +7731,20 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1449-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:📅 Nouvel an hégirien 1449
+DESCRIPTION:1er Mouharram\, premier jour de l'année hégirienne. Les compa
+ gnons ont compté les années à partir de l'arrivée du Prophète ﷺ à 
+ Médine (Boukhari). C'est un repère de date\, pas une fête : aucun acte
+  particulier n'est prescrit pour ce jour.\n\nDate calculée\, à confirmer
+  à la vue du croissant : elle peut changer d'un jour.\n\n1 Mouharram 144
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lundi-1449-1-20270607@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -10743,6 +10783,20 @@ DESCRIPTION:Le Prophète ﷺ jeûnait le lundi et le jeudi\, jours où les
  r de sa naissance et du début de la révélation (Muslim)\n• Pour ce je
  ûne surérogatoire\, l'intention peut être prise dans la matinée si l'o
  n n'a rien mangé depuis l'aube (Muslim)\n\n27 Dhou al-hijja 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1450-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:📅 Nouvel an hégirien 1450
+DESCRIPTION:1er Mouharram\, premier jour de l'année hégirienne. Les compa
+ gnons ont compté les années à partir de l'arrivée du Prophète ﷺ à 
+ Médine (Boukhari). C'est un repère de date\, pas une fête : aucun acte
+  particulier n'est prescrit pour ce jour.\n\nDate calculée\, à confirmer
+  à la vue du croissant : elle peut changer d'un jour.\n\n1 Mouharram 145
+ 0
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13804,6 +13858,20 @@ DESCRIPTION:Prière du Joumou'a\, obligatoire pour les hommes. Lecture reco
  lutations sur le Prophète ﷺ (Abou Dawoud)\n• Chercher l'heure où l'i
  nvocation est exaucée\, surtout la dernière heure avant le maghrib (Abou
   Dawoud)\n\n27 Dhou al-hijja 1450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1451-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:📅 Nouvel an hégirien 1451
+DESCRIPTION:1er Mouharram\, premier jour de l'année hégirienne. Les compa
+ gnons ont compté les années à partir de l'arrivée du Prophète ﷺ à 
+ Médine (Boukhari). C'est un repère de date\, pas une fête : aucun acte
+  particulier n'est prescrit pour ce jour.\n\nDate calculée\, à confirmer
+  à la vue du croissant : elle peut changer d'un jour.\n\n1 Mouharram 145
+ 1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

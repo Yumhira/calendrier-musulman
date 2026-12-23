@@ -427,6 +427,19 @@ Les dates elles-mêmes (Umm al-Qura, annonces par pays) ne sont pas l'objet de c
 - [ ] Validé
 - Remarque :
 
+### Nouvel an hégirien
+
+**Affiché :** 1 Mouharram
+
+**À vérifier :** Années comptées depuis l'arrivée du Prophète ﷺ à Médine (Boukhari 3934) ; simple repère de date, aucun acte prescrit.
+
+- **Français :** 1er Mouharram, premier jour de l'année hégirienne. Les compagnons ont compté les années à partir de l'arrivée du Prophète ﷺ à Médine (Boukhari). C'est un repère de date, pas une fête : aucun acte particulier n'est prescrit pour ce jour.
+- **English:** 1 Muharram, the first day of the Hijri year. The companions counted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is a date marker, not a festival: no particular act is prescribed for this day.
+- **العربية:** الأول من محرم، أول أيام السنة الهجرية. عدّ الصحابة السنين من مقدم النبي ﷺ المدينة (البخاري). وهو معلَم للتاريخ وليس عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.
+
+- [ ] Validé
+- Remarque :
+
 ### Tassou'a
 
 **Affiché :** 9 Mouharram
@@ -1054,7 +1067,7 @@ Sélection du fichier [`js/dhikr.js`](../js/dhikr.js). Sourates 112 à 114 et ve
 
 Ces choix ne sont pas des textes mais engagent aussi le contenu :
 
-- Aucune date sans fondement établi n'est proposée : le Mawlid, l'Isra wal-Mi'raj, la mi-Cha'bane, l'anniversaire de Badr, le nouvel an hégirien et une 27e nuit mise en avant ont été retirés en décembre 2026. Les cinq nuits impaires sont présentées à égalité.
+- Aucune commémoration sans fondement établi n'est proposée : le Mawlid, l'Isra wal-Mi'raj, la mi-Cha'bane, l'anniversaire de Badr et une 27e nuit mise en avant ont été retirés en décembre 2026. Le nouvel an hégirien est affiché comme simple repère de date, sans acte associé. Les cinq nuits impaires sont présentées à égalité.
 - Le 13 Dhou al-hijja n'est pas compté parmi les jours blancs, puisqu'il fait partie des jours de Tachriq.
 - Les jours blancs et les lundis et jeudis ne sont pas proposés pendant le Ramadan ni les jours où le jeûne est interdit.
 - Les six jours de Chawwal sont affichés du 2 au 7, à titre indicatif : ils peuvent être jeûnés à d'autres dates du mois.

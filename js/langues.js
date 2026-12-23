@@ -22,7 +22,7 @@
         fitr: ["Aïd al-Fitr"], interdit: ["Jeûne interdit"],
         chaw: ["6 jours de Chawwal"], dix: ["Dix premiers jours"], tarw: ["Yawm at-Tarwiya"], arafa: ["Jour de Arafat"],
         adha: ["Aïd al-Adha"], tach: ["Jours de Tachriq"],
-        tasua: ["Tassou'a"], achoura: ["Achoura"],
+        nouv: ["Nouvel an hégirien {y}"], tasua: ["Tassou'a"], achoura: ["Achoura"],
         bid: ["Jour blanc", "Jours blancs (13, 14, 15)"], lundi: ["Jeûne du lundi"], jeudi: ["Jeûne du jeudi"], jum: ["Joumou'a"]
       },
       court: {
@@ -31,7 +31,7 @@
         bid: ["Jours blancs (13, 14, 15)", "Jours blancs", "Blancs"], chaw: ["6 jours de Chawwal", "6 jours", "6 j."],
         dix: ["Dix premiers jours", "10 premiers jours", "10 jours", "10 j."], dixn: ["Dix dernières nuits", "10 dernières nuits", "10 nuits"],
         tach: ["Jours de Tachriq", "Tachriq"],
-        tasua: ["Tassou'a", "Tass."], achoura: ["Achoura", "Ach."],
+        nouv: ["Nouvel an hégirien", "Nouvel an"], tasua: ["Tassou'a", "Tass."], achoura: ["Achoura", "Ach."],
         lundi: ["Jeûne du lundi", "Jeûne lundi", "Jeûne"], jeudi: ["Jeûne du jeudi", "Jeûne jeudi", "Jeûne"]
       },
       faire: {
@@ -63,6 +63,7 @@
         arafa: "Pour qui n'est pas en pèlerinage, ce jeûne expie les péchés de l'année passée et de l'année à venir (Muslim). Meilleur jour pour l'invocation.",
         adha: "Fête du sacrifice. Prière de l'Aïd, puis sacrifice (oudhiya) possible jusqu'au coucher du soleil du 13. Jeûner ce jour est interdit.",
         tach: "Jours de Tachriq : « jours où l'on mange, boit et évoque Allah » (Muslim). Jeûne interdit. Takbir après les prières.",
+        nouv: "1er Mouharram, premier jour de l'année hégirienne. Les compagnons ont compté les années à partir de l'arrivée du Prophète ﷺ à Médine (Boukhari). C'est un repère de date, pas une fête : aucun acte particulier n'est prescrit pour ce jour.",
         tasua: "Tassou'a : il est recommandé de jeûner le 9 avec Achoura, pour se distinguer (Muslim).",
         achoura: "Le jeûne d'Achoura expie les péchés de l'année passée (Muslim). Jour où Allah sauva Moïse de Pharaon.",
         bid: "Les jours blancs : jeûner trois jours par mois équivaut à jeûner toute l'année ; le Prophète ﷺ recommandait les 13, 14 et 15 (Nasa'i, Tirmidhi).",
@@ -133,7 +134,7 @@
         fitr: ["Eid al-Fitr"], interdit: ["Fasting forbidden"],
         chaw: ["Six days of Shawwal"], dix: ["First ten days"], tarw: ["Day of Tarwiyah"], arafa: ["Day of Arafah"],
         adha: ["Eid al-Adha"], tach: ["Days of Tashriq"],
-        tasua: ["Tasu'a"], achoura: ["Ashura"],
+        nouv: ["Hijri new year {y}"], tasua: ["Tasu'a"], achoura: ["Ashura"],
         bid: ["White day", "White days (13, 14, 15)"], lundi: ["Monday fast"], jeudi: ["Thursday fast"], jum: ["Jumu'ah"]
       },
       court: {
@@ -142,7 +143,7 @@
         bid: ["White days (13, 14, 15)", "White days", "White"], chaw: ["Six days of Shawwal", "6 days", "6 d."],
         dix: ["First ten days", "10 days", "10 d."], dixn: ["Last ten nights", "10 nights"],
         tach: ["Days of Tashriq", "Tashriq"],
-        tasua: ["Tasu'a"], achoura: ["Ashura"],
+        nouv: ["Hijri new year", "New year"], tasua: ["Tasu'a"], achoura: ["Ashura"],
         lundi: ["Monday fast", "Fast"], jeudi: ["Thursday fast", "Fast"]
       },
       faire: {
@@ -174,6 +175,7 @@
         arafa: "For those not on pilgrimage, this fast expiates the sins of the past year and the coming year (Muslim). The best day for supplication.",
         adha: "Festival of sacrifice. Eid prayer, then the sacrifice (udhiyah) may be made until sunset on the 13th. Fasting on this day is forbidden.",
         tach: "Days of Tashriq: \"days of eating, drinking and remembering Allah\" (Muslim). Fasting is forbidden. Takbir after the prayers.",
+        nouv: "1 Muharram, the first day of the Hijri year. The companions counted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is a date marker, not a festival: no particular act is prescribed for this day.",
         tasua: "Tasu'a: it is recommended to fast the 9th together with Ashura, to differ from others (Muslim).",
         achoura: "Fasting Ashura expiates the sins of the past year (Muslim). The day Allah saved Moses from Pharaoh.",
         bid: "The white days: fasting three days a month is like fasting the whole year; the Prophet ﷺ recommended the 13th, 14th and 15th (Nasa'i, Tirmidhi).",
@@ -242,7 +244,7 @@
         fitr: ["عيد الفطر"], interdit: ["يحرم الصيام"],
         chaw: ["ست من شوال"], dix: ["عشر ذي الحجة"], tarw: ["يوم التروية"], arafa: ["يوم عرفة"],
         adha: ["عيد الأضحى"], tach: ["أيام التشريق"],
-        tasua: ["تاسوعاء"], achoura: ["عاشوراء"],
+        nouv: ["رأس السنة الهجرية {y}"], tasua: ["تاسوعاء"], achoura: ["عاشوراء"],
         bid: ["من الأيام البيض", "الأيام البيض"], lundi: ["صيام الاثنين"], jeudi: ["صيام الخميس"], jum: ["الجمعة"]
       },
       court: {
@@ -250,7 +252,7 @@
         ram: ["رمضان"], fitr: ["عيد الفطر", "العيد"], adha: ["عيد الأضحى", "العيد"], arafa: ["يوم عرفة", "عرفة"],
         bid: ["الأيام البيض", "البيض"], chaw: ["ست من شوال", "ست شوال"], dix: ["عشر ذي الحجة", "العشر"], dixn: ["العشر الأواخر", "العشر"],
         tach: ["أيام التشريق", "التشريق"],
-        tasua: ["تاسوعاء"], achoura: ["عاشوراء"],
+        nouv: ["رأس السنة الهجرية", "رأس السنة"], tasua: ["تاسوعاء"], achoura: ["عاشوراء"],
         lundi: ["صيام الاثنين", "صيام"], jeudi: ["صيام الخميس", "صيام"]
       },
       faire: {
@@ -282,6 +284,7 @@
         arafa: "صيام يوم عرفة لغير الحاج يكفّر السنة الماضية والباقية (رواه مسلم). وهو أفضل أيام الدعاء.",
         adha: "عيد الأضحى. صلاة العيد ثم الأضحية حتى غروب شمس اليوم الثالث عشر. يحرم صيام هذا اليوم.",
         tach: "أيام التشريق «أيام أكل وشرب وذكر لله» (رواه مسلم). يحرم صيامها، ويُسن التكبير بعد الصلوات.",
+        nouv: "الأول من محرم، أول أيام السنة الهجرية. عدّ الصحابة السنين من مقدم النبي ﷺ المدينة (البخاري). وهو معلَم للتاريخ وليس عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.",
         tasua: "تاسوعاء: يُستحب صيام التاسع مع عاشوراء مخالفةً لأهل الكتاب (رواه مسلم).",
         achoura: "صيام عاشوراء يكفّر السنة الماضية (رواه مسلم). وهو اليوم الذي نجّى الله فيه موسى من فرعون.",
         bid: "الأيام البيض: صيام ثلاثة أيام من كل شهر كصيام الدهر، وكان النبي ﷺ يوصي بالثالث عشر والرابع عشر والخامس عشر (النسائي والترمذي).",

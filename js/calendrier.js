@@ -148,6 +148,8 @@
         if (d >= 11 && d <= 13) e("tach", "int");
       }
       if (m === 1) {
+        // Simple repère de date : ni « majeur », ni jeûne, ni liste « À faire ».
+        if (d === 1) e("nouv", "nuit", { conf: true });
         if (d === 9) e("tasua", "sun", { minor: true });
         if (d === 10) e("achoura", "sun", { major: true });
       }
@@ -203,7 +205,7 @@
   }
 
   // Les agendas ignorent la couleur par événement : un emoji en tête du titre la remplace.
-  const EMOJI_ID = { doute: "🔭", ram: "🌙", jum: "🕌" };
+  const EMOJI_ID = { doute: "🔭", ram: "🌙", jum: "🕌", nouv: "📅" };
   const EMOJI_CAT = { ram: "🌙", fete: "🎉", sun: "✅", heb: "✅", int: "⛔", nuit: "✨" };
   function emoji(x) { return EMOJI_ID[x.id] || EMOJI_CAT[x.cat] || "•"; }
 

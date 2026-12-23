@@ -1863,6 +1863,23 @@ TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1447-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:📅 Hijri new year 1447
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\n1 Muharram 1447
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hijri new year 1447
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1447-1-20250626@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250626
@@ -5452,6 +5469,24 @@ TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1448-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:📅 Hijri new year 1448
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1448
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hijri new year 1448
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1448-1-20260618@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260618
@@ -9016,6 +9051,24 @@ DESCRIPTION:Friday prayer\, obligatory for men. Reading Surah al-Kahf is re
  ication is answered\, especially the last hour before maghrib (Abu Dawud)\
  n\n29 Dhu al-Hijjah 1448
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1449-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:📅 Hijri new year 1449
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1449
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hijri new year 1449
+TRIGGER:-PT4H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lundi-1449-1-20270607@calendrier-musulman
@@ -12584,6 +12637,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Monday fast
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1450-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:📅 Hijri new year 1450
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1450
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hijri new year 1450
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -16175,6 +16246,24 @@ DESCRIPTION:Friday prayer\, obligatory for men. Reading Surah al-Kahf is re
  ication is answered\, especially the last hour before maghrib (Abu Dawud)\
  n\n27 Dhu al-Hijjah 1450
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1451-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:📅 Hijri new year 1451
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1451
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hijri new year 1451
+TRIGGER:-PT4H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lundi-1451-1-20290514@calendrier-musulman

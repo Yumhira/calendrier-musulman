@@ -2048,6 +2048,24 @@ TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1447-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:📅 رأس السنة الهجرية 1447
+DESCRIPTION:الأول من محرم، أول أيام السنة الهج
+ رية. عدّ الصحابة السنين من مقدم النبي ﷺ ا
+ لمدينة (البخاري). وهو معلَم للتاريخ وليس 
+ عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.\n\n1
+  محرم 1447
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:رأس السنة الهجرية 1447
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1447-1-20250626@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250626
@@ -5991,6 +6009,25 @@ TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1448-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:📅 رأس السنة الهجرية 1448
+DESCRIPTION:الأول من محرم، أول أيام السنة الهج
+ رية. عدّ الصحابة السنين من مقدم النبي ﷺ ا
+ لمدينة (البخاري). وهو معلَم للتاريخ وليس 
+ عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.\n\n
+ تاريخ محسوب يُؤكَّد برؤية الهلال، وقد يت
+ غير بيوم واحد.\n\n1 محرم 1448
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:رأس السنة الهجرية 1448
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1448-1-20260618@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260618
@@ -9911,6 +9948,25 @@ DESCRIPTION:صلاة الجمعة واجبة على الرجال. تُست
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1449-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:📅 رأس السنة الهجرية 1449
+DESCRIPTION:الأول من محرم، أول أيام السنة الهج
+ رية. عدّ الصحابة السنين من مقدم النبي ﷺ ا
+ لمدينة (البخاري). وهو معلَم للتاريخ وليس 
+ عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.\n\n
+ تاريخ محسوب يُؤكَّد برؤية الهلال، وقد يت
+ غير بيوم واحد.\n\n1 محرم 1449
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:رأس السنة الهجرية 1449
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lundi-1449-1-20270607@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -13828,6 +13884,25 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:صيام الاثنين
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1450-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:📅 رأس السنة الهجرية 1450
+DESCRIPTION:الأول من محرم، أول أيام السنة الهج
+ رية. عدّ الصحابة السنين من مقدم النبي ﷺ ا
+ لمدينة (البخاري). وهو معلَم للتاريخ وليس 
+ عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.\n\n
+ تاريخ محسوب يُؤكَّد برؤية الهلال، وقد يت
+ غير بيوم واحد.\n\n1 محرم 1450
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:رأس السنة الهجرية 1450
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
@@ -17772,6 +17847,25 @@ DESCRIPTION:صلاة الجمعة واجبة على الرجال. تُست
  ابة، وخاصة آخر ساعة قبل المغرب (أبو داود)\
  n\n27 ذو الحجة 1450
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1451-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:📅 رأس السنة الهجرية 1451
+DESCRIPTION:الأول من محرم، أول أيام السنة الهج
+ رية. عدّ الصحابة السنين من مقدم النبي ﷺ ا
+ لمدينة (البخاري). وهو معلَم للتاريخ وليس 
+ عيدًا، ولم يُشرع لهذا اليوم عمل مخصوص.\n\n
+ تاريخ محسوب يُؤكَّد برؤية الهلال، وقد يت
+ غير بيوم واحد.\n\n1 محرم 1451
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:رأس السنة الهجرية 1451
+TRIGGER:-PT4H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lundi-1451-1-20290514@calendrier-musulman

@@ -1553,6 +1553,18 @@ DESCRIPTION:The Prophet ﷺ fasted on Mondays and Thursdays\, the days when
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1447-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:📅 Hijri new year 1447
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\n1 Muharram 1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1447-1-20250626@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20250626
@@ -4537,6 +4549,19 @@ DESCRIPTION:The Prophet ﷺ fasted on Mondays and Thursdays\, the days when
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1448-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:📅 Hijri new year 1448
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeudi-1448-1-20260618@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260618
@@ -7503,6 +7528,19 @@ DESCRIPTION:Friday prayer\, obligatory for men. Reading Surah al-Kahf is re
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nouv-1449-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:📅 Hijri new year 1449
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lundi-1449-1-20270607@calendrier-musulman
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -10465,6 +10503,19 @@ DESCRIPTION:The Prophet ﷺ fasted on Mondays and Thursdays\, the days when
  y revelation began (Muslim)\n• For this voluntary fast\, the intention c
  an be made in the morning if you have eaten nothing since dawn (Muslim)\n\
  n27 Dhu al-Hijjah 1449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1450-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:📅 Hijri new year 1450
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1450
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13449,6 +13500,19 @@ DESCRIPTION:Friday prayer\, obligatory for men. Reading Surah al-Kahf is re
  any blessings on the Prophet ﷺ (Abu Dawud)\n• Seek the hour when suppl
  ication is answered\, especially the last hour before maghrib (Abu Dawud)\
  n\n27 Dhu al-Hijjah 1450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nouv-1451-1@calendrier-musulman
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:📅 Hijri new year 1451
+DESCRIPTION:1 Muharram\, the first day of the Hijri year. The companions co
+ unted the years from the Prophet's ﷺ arrival in Madinah (Bukhari). It is
+  a date marker\, not a festival: no particular act is prescribed for this 
+ day.\n\nCalculated date\, to be confirmed by the moon sighting: it may mov
+ e by one day.\n\n1 Muharram 1451
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

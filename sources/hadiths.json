@@ -42,6 +42,7 @@
     {"evenements": ["adha"], "affirmation": "Ne pas payer le boucher avec le sacrifice", "livre": "sahih-muslim", "numero": 1317, "cle": "الجزار"},
     {"evenements": ["tach"], "affirmation": "Jours où l'on mange, boit et évoque Allah", "livre": "sahih-muslim", "numero": 1141, "cle": "أكل وشرب"},
     {"evenements": ["mois"], "affirmation": "Mouharram, le meilleur mois pour jeûner après le Ramadan", "livre": "sahih-muslim", "numero": 1163, "cle": "المحرم"},
+    {"evenements": ["nouv"], "affirmation": "Les compagnons ont compté les années à partir de l'arrivée du Prophète à Médine", "livre": "sahih-al-bukhari", "numero": 3934, "cle": "مقدمه المدينة"},
     {"evenements": ["tasua"], "affirmation": "Intention de jeûner aussi le 9", "livre": "sahih-muslim", "numero": 1134, "cle": "التاسع"},
     {"evenements": ["achoura"], "affirmation": "Moïse jeûnait Achoura par gratitude", "livre": "sahih-al-bukhari", "numero": 2004, "cle": "موسى"},
     {"evenements": ["achoura"], "affirmation": "Moïse jeûnait Achoura par gratitude", "livre": "sahih-muslim", "numero": 1130, "cle": "موسى"},
