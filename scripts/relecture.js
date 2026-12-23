@@ -22,6 +22,7 @@ const ENTREES = [
   ["arafa", "9 Dhou al-hijja", "Expiation de deux années (Muslim) ; pour qui n'est pas pèlerin."],
   ["adha", "10 Dhou al-hijja", "Sacrifice possible jusqu'au coucher du soleil du 13 ; interdiction de jeûner."],
   ["tach", "11 au 13 Dhou al-hijja", "« Jours où l'on mange, boit et évoque Allah » (Muslim) ; jeûne interdit ; takbir."],
+  ["nouv", "1 Mouharram", "Années comptées depuis l'arrivée du Prophète ﷺ à Médine (Boukhari 3934) ; simple repère de date, aucun acte prescrit."],
   ["tasua", "9 Mouharram", "Jeûner le 9 avec le 10 (Muslim)."],
   ["achoura", "10 Mouharram", "Expiation de l'année passée (Muslim) ; Moïse sauvé de Pharaon."],
   ["bid", "13, 14 et 15 de chaque mois (sauf Ramadan et le 13 Dhou al-hijja)", "Trois jours par mois comme toute l'année ; les 13, 14, 15 (Nasa'i, Tirmidhi)."],
@@ -102,7 +103,7 @@ for (const d of require("../js/dhikr.js")) {
 }
 l.push("## Choix de classement", "");
 l.push("Ces choix ne sont pas des textes mais engagent aussi le contenu :", "");
-l.push("- Aucune date sans fondement établi n'est proposée : le Mawlid, l'Isra wal-Mi'raj, la mi-Cha'bane, l'anniversaire de Badr, le nouvel an hégirien et une 27e nuit mise en avant ont été retirés en décembre 2026. Les cinq nuits impaires sont présentées à égalité.");
+l.push("- Aucune commémoration sans fondement établi n'est proposée : le Mawlid, l'Isra wal-Mi'raj, la mi-Cha'bane, l'anniversaire de Badr et une 27e nuit mise en avant ont été retirés en décembre 2026. Le nouvel an hégirien est affiché comme simple repère de date, sans acte associé. Les cinq nuits impaires sont présentées à égalité.");
 l.push("- Le 13 Dhou al-hijja n'est pas compté parmi les jours blancs, puisqu'il fait partie des jours de Tachriq.");
 l.push("- Les jours blancs et les lundis et jeudis ne sont pas proposés pendant le Ramadan ni les jours où le jeûne est interdit.");
 l.push("- Les six jours de Chawwal sont affichés du 2 au 7, à titre indicatif : ils peuvent être jeûnés à d'autres dates du mois.", "");

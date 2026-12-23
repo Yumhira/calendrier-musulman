@@ -153,14 +153,21 @@ for (const hebdo of [false, true]) {
   for (const L of Object.values(CM.LANGUES)) assert.strictEqual(L.ui.zkPoints.length, CM.LANGUES.fr.ui.zkPoints.length, "règles de zakat dans chaque langue");
 }
 
-// Pas de date sans fondement établi (retirées en décembre 2026) ; les nuits impaires restent à égalité
+// Pas de commémoration sans fondement établi (retirées en décembre 2026) ; les nuits impaires restent à égalité
 {
-  const retires = ["mawlid", "isra", "bara", "badr", "nouv", "qadr27"];
+  const retires = ["mawlid", "isra", "bara", "badr", "qadr27"];
   const ids = new Set();
   for (let i = 0; i < 400; i++) for (const x of C.evs(CM.add(CM.parse("2027-01-01"), i))) ids.add(x.id);
   for (const r of retires) assert.ok(!ids.has(r), "événement retiré : " + r);
   for (const l of ["fr", "en", "ar"]) for (const r of retires) assert.ok(!(r in CM.LANGUES[l].ev), "texte retiré (" + l + ") : " + r);
   assert.ok(!CM.CATS.includes("disc"), "plus de catégorie « commémorations discutées »");
+  // Le nouvel an hégirien est un simple repère : un jour, sans jeûne, sans mise en avant ni liste « À faire »
+  for (const [an, date] of [[1449, "2027-06-06"], [1450, "2028-05-25"]]) {
+    const x = C.evs(CM.parse(date)).find(x => x.id === "nouv");
+    assert.ok(x && x.t.includes(an) && !x.major && !x.jeune && !x.faire.length && x.aConfirmer, "nouvel an hégirien " + an);
+    assert.ok(!C.evs(CM.add(CM.parse(date), 1)).some(x => x.id === "nouv"), "nouvel an : un seul jour");
+  }
+  assert.ok(C.ics(CM.parse("2027-01-01"), 365).includes("UID:nouv-1449-1@calendrier-musulman"), "nouvel an dans l'agenda");
   // La nuit précède le jour : les nuits impaires sont annoncées la veille, le 20, 22, 24, 26 et 28
   const soirs = [];
   for (let i = 0; i < 29; i++) { const d = CM.add(CM.parse("2027-02-08"), i), x = C.evs(d).find(x => x.soir); if (x) { assert.ok(x.id === "nuit" && x.minor, "nuits impaires à égalité"); soirs.push(C.hij(d).d + ">" + x.n); } }

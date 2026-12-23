@@ -2,7 +2,7 @@
 
 Fichier généré par `node scripts/verifier-sources.js` à partir de `sources/hadiths.json`, avec l'API [Bayan](https://bayan.alwa7i.com) (textes OpenITI, CC BY-NC-SA 4.0). Ne pas modifier à la main.
 
-Dernière vérification : 2026-12-22. **92 référence(s) sur 92** ont un texte conforme au numéro indiqué.
+Dernière vérification : 2026-12-23. **93 référence(s) sur 93** ont un texte conforme au numéro indiqué.
 
 « Texte conforme » veut dire que le hadith à ce numéro contient bien les mots attendus. Cela ne remplace pas la relecture par une personne de savoir : elle vérifie aussi que le texte du calendrier rend fidèlement le sens du hadith.
 
@@ -49,6 +49,7 @@ Dernière vérification : 2026-12-22. **92 référence(s) sur 92** ont un texte 
 | adha | Ne pas payer le boucher avec le sacrifice | [Muslim 1317](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1317) | ✅ texte conforme | صحيح |
 | tach | Jours où l'on mange, boit et évoque Allah | [Muslim 1141](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1141) | ✅ texte conforme | صحيح |
 | mois | Mouharram, le meilleur mois pour jeûner après le Ramadan | [Muslim 1163](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1163) | ✅ texte conforme | صحيح |
+| nouv | Les compagnons ont compté les années à partir de l'arrivée du Prophète à Médine | [Boukhari 3934](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/3934) | ✅ texte conforme | صحيح |
 | tasua | Intention de jeûner aussi le 9 | [Muslim 1134](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1134) | ✅ texte conforme | صحيح |
 | achoura | Moïse jeûnait Achoura par gratitude | [Boukhari 2004](https://bayan.alwa7i.com/hadith/sahih-al-bukhari/n/2004) | ✅ texte conforme | صحيح |
 | achoura | Moïse jeûnait Achoura par gratitude | [Muslim 1130](https://bayan.alwa7i.com/hadith/sahih-muslim/n/1130) | ✅ texte conforme | صحيح |
